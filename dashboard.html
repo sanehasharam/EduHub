@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | EduHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      color: #2c3e50;
+      padding-top: 80px;
+    }
+    .nav {
+      background-color: #2c3e50;
+      border-radius: 16px;
+      padding: 10px 24px;
+      margin: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 96%;
+      z-index: 1000;
+      min-height: 65px;
+      height: 65px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-brand img {
+      border-radius: 50%;
+      height: 50px;
+      width: 50px;
+    }
+
+    .nav-brand .tit {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+      line-height: 50px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .nav a:hover {
+      background-color: #3498db;
+    }
+
+    .logout-btn {
+      background-color: #e74c3c;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+      background-color: #c0392b;
+    }
+    .welcome-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 40px;
+      margin: 20px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .welcome-section h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .welcome-section p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    .dashboard-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      margin: 0 20px;
+    }
+
+    .dashboard-card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .dashboard-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .dashboard-card .icon {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .dashboard-card h3 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .dashboard-card p {
+      color: #7f8c8d;
+      font-size: 14px;
+    }
+    .mentoring-section {
+      background: white;
+      margin: 20px;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .mentoring-section h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .mentor-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .mentor-card {
+      background: #f8f9fa;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      border: 2px solid #e0e0e0;
+      transition: 0.3s;
+    }
+
+    .mentor-card:hover {
+      border-color: #3498db;
+      transform: scale(1.02);
+    }
+
+    .mentor-card .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      margin: 0 auto 15px;
+    }
+
+    .mentor-card h4 {
+      color: #2c3e50;
+      margin-bottom: 5px;
+    }
+
+    .mentor-card .subject {
+      color: #3498db;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .mentor-card .rating {
+      color: #f39c12;
+      margin-bottom: 15px;
+    }
+
+    .mentor-card button {
+      background: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .mentor-card button:hover {
+      background: #2980b9;
+    }
+    .quick-actions {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px;
+    }
+
+    .action-btn {
+      background: white;
+      border: 2px solid #3498db;
+      color: #3498db;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .action-btn:hover {
+      background: #3498db;
+      color: white;
+    }
+    .progress-section {
+      background: white;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .progress-section h2 {
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .progress-item {
+      margin-bottom: 20px;
+    }
+
+    .progress-item label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    .progress-bar {
+      height: 20px;
+      background: #e0e0e0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+      border-radius: 10px;
+      transition: width 0.5s ease;
+    }
+
+    .mark-complete-btn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+
+    .mark-complete-btn:hover {
+      background: #219a52;
+      transform: translateY(-2px);
+    }
+
+    .reset-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+
+    .reset-btn:hover {
+      background: #c0392b;
+    }
+    .books-section {
+      background: white;
+      margin: 20px;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .books-section h2 {
+      margin-bottom: 15px;
+      color: #2c3e50;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .books-section p {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #7f8c8d;
+    }
+
+    .book-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .book-card {
+      background: #f8f9fa;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 calc(33.333% - 13.33px);
+      max-width: calc(33.333% - 13.33px);
+      min-width: 240px;
+    }
+
+    .book-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .book-card img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      min-height: 260px;
+    }
+
+    .book-details {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .book-details h4 {
+      color: #2c3e50;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .book-details p {
+      color: #7f8c8d;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .book-details .price {
+      font-weight: 700;
+      color: #3498db;
+      margin-bottom: 15px;
+    }
+
+    .buy-now-btn {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background1 0.3s;
+      width: 100%;
+    }
+
+    .buy-now-btn:hover {
+      background: linear-gradient(135deg, #5a6ddb 0%, #5f3d9a 100%);
+    }
+
+    .resources-section {
+      background: white;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .resources-section h2 {
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .resource-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .resource-item {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .resource-item:hover {
+      background: #e8f4f8;
+      transform: scale(1.02);
+    }
+
+    .resource-item .icon {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+      }
+      
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+      }
+      
+      .dashboard-container {
+        grid-template-columns: 1fr;
+      }
+
+      .book-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-brand">
+      <img src="https://sanehaproject.shop/logoo.png" alt="EduHub Logo">
+      <span class="tit">EduHub</span>
+    </div>
+    <div class="nav-links">
+     <a href="index.html">Home</a>
+      <a href="startt.html#about">About</a>
+      <a href="startt.html#physics">Physics</a>
+      <a href="startt.html#chemistry">Chemistry</a>
+      <a href="startt.html#mathematics">Math</a>
+      <a href="startt.html#marks">Marks Prediction</a>
+      <a href="#mentoring">Mentoring</a>
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </div>
+  </nav>
+  <section class="welcome-section" id="home">
+    <h1>Welcome to Your Dashboard, <span id="user-name">Student</span>! 👋</h1>
+    <p>Your personalized learning hub with all the tools you need to excel in Class 12</p>
+  </section>
+  <div class="quick-actions">
+    <a href="startt.html#physics" class="action-btn">📚 Study Notes</a>
+    <a href="predict-marks.html" class="action-btn">📊 Predict Marks</a>
+    <a href="#mentoring" class="action-btn">🎯 Get Mentor</a>
+    <a href="#resources" class="action-btn">📁 My Resources</a>
+    <a href="#progress" class="action-btn">📈 Track Progress</a>
+  </div>
+  <div class="dashboard-container">
+    <div class="dashboard-card" onclick="location.href='startt.html#physics'">
+      <div class="icon">📐</div>
+      <h3>Physics Notes</h3>
+      <p>Access comprehensive Class 12 Physics notes, formulas, and derivations</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='startt.html#chemistry'">
+      <div class="icon">🧪</div>
+      <h3>Chemistry Notes</h3>
+      <p>Explore organic, inorganic, and physical chemistry concepts</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='startt.html#mathematics'">
+      <div class="icon">📈</div>
+      <h3>Mathematics Notes</h3>
+      <p>Practice calculus, algebra, and geometry with detailed solutions</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='predict-marks.html'">
+      <div class="icon">🎯</div>
+      <h3>Marks Predictor</h3>
+      <p>Predict your board exam marks based on your performance</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='#mentoring'">
+      <div class="icon">👨‍🏫</div>
+      <h3>1-on-1 Mentoring</h3>
+      <p>Get personalized guidance from expert mentors</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='#resources'">
+      <div class="icon">📚</div>
+      <h3>Study Resources</h3>
+      <p>Access sample papers, previous year questions, and more</p>
+    </div>
+
+    <div class="dashboard-card" onclick="location.href='#progress'">
+      <div class="icon">📊</div>
+      <h3>Progress Tracker</h3>
+      <p>Track your study progress and identify areas for improvement</p>
+    </div>
+  </div>
+  <section class="mentoring-section" id="mentoring">
+    <h2>🎯 Expert Mentors</h2>
+    <p style="text-align: center; margin-bottom: 30px; color: #7f8c8d;">Connect with experienced mentors for personalized guidance</p>
+    
+    <div class="mentor-grid">
+      <div class="mentor-card">
+        <div class="avatar">DR</div>
+        <h4>Dr. Rahul Sharma</h4>
+        <p class="subject">Physics Expert</p>
+        <p class="rating">⭐⭐⭐⭐⭐ (4.9)</p>
+        <p style="font-size: 13px; color: #7f8c8d; margin-bottom: 15px;">15+ years experience, IIT Delhi</p>
+        <button onclick="bookSession('Dr. Rahul Sharma')">Book Session</button>
+      </div>
+
+      <div class="mentor-card">
+        <div class="avatar">SP</div>
+        <h4>Ms. Sarah Patel</h4>
+        <p class="subject">Chemistry Expert</p>
+        <p class="rating">⭐⭐⭐⭐⭐ (4.8)</p>
+        <p style="font-size: 13px; color: #7f8c8d; margin-bottom: 15px;">10+ years experience, PhD Chemistry</p>
+        <button onclick="bookSession('Ms. Sarah Patel')">Book Session</button>
+      </div>
+
+      <div class="mentor-card">
+        <div class="avatar">AK</div>
+        <h4>Mr. Amit Kumar</h4>
+        <p class="subject">Mathematics Expert</p>
+        <p class="rating">⭐⭐⭐⭐⭐ (4.9)</p>
+        <p style="font-size: 13px; color: #7f8c8d; margin-bottom: 15px;">12+ years experience, IIM Ahmedabad</p>
+        <button onclick="bookSession('Mr. Amit Kumar')">Book Session</button>
+      </div>
+
+      <div class="mentor-card">
+        <div class="avatar">VK</div>
+        <h4>Mrs. Vidya Krishnan</h4>
+        <p class="subject">Career Counselor</p>
+        <p class="rating">⭐⭐⭐⭐⭐ (4.7)</p>
+        <p style="font-size: 13px; color: #7f8c8d; margin-bottom: 15px;">8+ years in career guidance</p>
+        <button onclick="bookSession('Mrs. Vidya Krishnan')">Book Session</button>
+      </div>
+    </div>
+  </section>
+  <section class="books-section" id="favorite-books">
+    <h2>⭐ Most Preferred Books</h2>
+    <p>Shop top recommended study guides and receive order tracking for delivery to your address.</p>
+    <div class="book-grid">
+      <div class="book-card">
+        <img src="https://store.pw.live/_next/image?url=https%3A%2F%2Fstatic.pw.live%2F5eb393ee95fab7468a79d189%2FPW_STORE%2Fe4d63567-bfa9-4dc3-9024-4a6905d56eee.png&w=1920&q=75" alt="Physics Mastery">
+        <div class="book-details">
+          <div>
+            <h4>Physics Mastery</h4>
+           <p> CBSE Question & Concept Bank (QCB) Class 12 Physics Chapter-wise and Topic-wise Solved Questions By Rakshak Sir For 2027 Board Exams with 50% Competency Based Question</p>
+          </div>
+          <div>
+            <div class="price">₹499</div>
+            <button class="buy-now-btn" data-book="Physics Mastery" data-price="499" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-card">
+        <img src="https://static.pw.live/5eb393ee95fab7468a79d189/PW_STORE/99afd78f-1876-42ce-a609-cecebfa2ff5f.png">
+        <div class="book-details">
+          <div>
+            <h4>Chemistry Essentials</h4>
+            <p>CBSE Question & Concept Bank (QCB) Class 12 Chemistry Chapter-wise and Topic-wise Solved Questions By Shourya Mam & Aakash Sir For 2027 Board Exams with 50% Competency Based Question</p>
+          </div>
+          <div>
+            <div class="price">₹549</div>
+            <button class="buy-now-btn" data-book="Chemistry Essentials" data-price="549" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-card">
+        <img src="https://static.pw.live/5eb393ee95fab7468a79d189/PW_STORE/72d0528d-8d22-43b4-b317-4e1651bb4f4c.png">
+        <div class="book-details">
+          <div>
+            <h4>Mathematics Complete</h4>
+            <p>CBSE Question & Concept Bank (QCB) Class 12 Mathematics Chapter-wise and Topic-wise Solved Questions By Deepak Sir For 2027 Board Exams with 50% Competency Based Question</p>
+          </div>
+          <div>
+            <div class="price">₹529</div>
+            <button class="buy-now-btn" data-book="Mathematics Complete" data-price="529" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-card">
+        <img src="https://static.pw.live/5eb393ee95fab7468a79d189/PW_STORE/37546441-fe49-4525-b7aa-9f9674e70a31.png" alt="Biology Booster">
+        <div class="book-details">
+          <div>
+            <h4>PYQ'S</h4>
+            <p>CBSE Class 12 PYQs - Past 10 Years Solved Papers For 2027 Board Exams | Delhi & Outside Delhi Papers Covered | Physics, Chemistry, Biology, English</p>
+          </div>
+          <div>
+            <div class="price">₹479</div>
+            <button class="buy-now-btn" data-book="Biology Booster" data-price="479" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-card">
+        <img src="https://store.pw.live/_next/image?url=https%3A%2F%2Fd2bps9p1kiy4ka.cloudfront.net%2F5eb393ee95fab7468a79d189%2Fa27b3686-b3de-4e25-86aa-f49530f25460.png&w=1920&q=75" alt="Exam Success">
+        <div class="book-details">
+          <div>
+            <h4>Exam Success</h4>
+            <p>CBSE Class 12 Competency Based Question Bank For Board Exams l Physics, Chemistry, Mathematics</p>
+          </div>
+          <div>
+            <div class="price">₹399</div>
+            <button class="buy-now-btn" data-book="Exam Success" data-price="399" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="book-card">
+        <img src="https://static.pw.live/5eb393ee95fab7468a79d189/PW_STORE/d9921857-eb72-4e64-9561-c22090cf2dd4.png" alt="Study Companion">
+        <div class="book-details">
+          <div>
+            <h4>Study Companion</h4>
+            <p>Master the 2026 Class 12 Board Exam with 12 top-notch Sample Papers!</p>
+          </div>
+          <div>
+            <div class="price">₹459</div>
+            <button class="buy-now-btn" data-book="Study Companion" data-price="459" onclick="buyBook(this)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="progress-section" id="progress">
+    <h2>📈 Your Progress</h2>
+    <p style="text-align: center; margin-bottom: 20px; color: #7f8c8d;">Click "Mark Complete" after studying each chapter to track your progress</p>
+    <div class="progress-item">
+      <label>Physics - Completed: <span id="phy-progress">0</span>%</label>
+      <div class="progress-bar">
+        <div class="progress-fill" id="phy-bar" style="width: 0%"></div>
+      </div>
+      <button class="mark-complete-btn" onclick="markComplete('physics')">+ Mark Chapter Complete (+10%)</button>
+    </div>
+    <div class="progress-item">
+      <label>Chemistry - Completed: <span id="chem-progress">0</span>%</label>
+      <div class="progress-bar">
+        <div class="progress-fill" id="chem-bar" style="width: 0%"></div>
+      </div>
+      <button class="mark-complete-btn" onclick="markComplete('chemistry')">+ Mark Chapter Complete (+10%)</button>
+    </div>
+    <div class="progress-item">
+      <label>Mathematics - Completed: <span id="math-progress">0</span>%</label>
+      <div class="progress-bar">
+        <div class="progress-fill" id="math-bar" style="width: 0%"></div>
+      </div>
+      <button class="mark-complete-btn" onclick="markComplete('mathematics')">+ Mark Chapter Complete (+10%)</button>
+    </div>
+    <div class="progress-item">
+      <label>Overall Score: <span id="overall-progress">0</span>%</label>
+      <div class="progress-bar">
+        <div class="progress-fill" id="overall-bar" style="width: 0%"></div>
+      </div>
+    </div>
+    <button class="reset-btn" onclick="resetProgress()">🔄 Reset Progress</button>
+  </section>
+  <section class="resources-section" id="resources">
+    <h2>📁 Study Resources</h2>
+    <div class="resource-list">
+      <div class="resource-item">
+        <a href="startt.html#marks">
+        <div class="icon">📝</div></a>
+        <h4>Sample Papers</h4>
+        <p>CBSE Sample Papers</p>
+      </div>
+      <div class="resource-item">
+      <a href="https://www.selfstudys.com/books/cbse-prev-paper/english/class-12th#google_vignette">
+        <div class="icon">📋</div></a>
+        <h4>Previous Year Papers</h4>
+        <p>Last 5 years papers</p>
+      </div>
+      <div class="resource-item">
+        <a href="https://www.learncbse.in/ncert-solutions-for-class-12/">
+        <div class="icon">📖</div></a>
+        <h4>NCERT Solutions</h4>
+        <p>Chapter-wise solutions</p>
+      </div>
+      <div class="resource-item">
+        <a href="startt.html#mathematics">
+        <div class="icon">🎬</div></a>
+        <h4>Video Lectures</h4>
+        <p>Expert explanations</p>
+      </div>
+      <div class="resource-item">
+        <a href="quiz.html">
+        <div class="icon">✏️</div></a>
+        <h4>MCQ Tests</h4>
+        <p>Practice quizzes</p>
+      </div>
+      <div class="resource-item">
+        
+        <a href="https://www.scribd.com/document/634987849/Class-12-Physics-Formula-Sheet"><div class="icon">📊</div></a>
+        <h4>Formula Sheets</h4>
+        <p>Quick revision notes</p>
+      </div>
+    </div>
+  </section>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const currentUser = JSON.parse(localStorage.getItem('eduHubCurrentUser'));
+      if (currentUser && currentUser.name) {
+        document.getElementById('user-name').textContent = currentUser.name;
+      }
+      loadProgress();
+   document.getElementById('logout-btn').addEventListener('click', logout);
+    });
+    function logout() {
+      localStorage.removeItem('eduHubCurrentUser');
+      // Also clear legacy keys if they exist
+      localStorage.removeItem('eduHubUserName');
+      localStorage.removeItem('eduHubUserEmail');
+      // Redirect to start page
+      window.location.href = 'startt.html';
+    }
+     function bookSession(mentorName) {
+      window.location.href = 'book-session.html?mentor=' + encodeURIComponent(mentorName);
+    }
+    function buyBook(button) {
+      const bookTitle = button.getAttribute('data-book');
+      const price = button.getAttribute('data-price');
+      const params = new URLSearchParams({ book: bookTitle, price });
+      window.location.href = 'buy-now.html?' + params.toString();
+    }
+    function loadProgress() {
+      const progress = JSON.parse(localStorage.getItem('eduHubProgress')) || {
+        physics: 0,
+        chemistry: 0,
+        mathematics: 0
+      };
+
+      document.getElementById('phy-progress').textContent = progress.physics;
+      document.getElementById('chem-progress').textContent = progress.chemistry;
+      document.getElementById('math-progress').textContent = progress.mathematics;
+
+      document.getElementById('phy-bar').style.width = progress.physics + '%';
+      document.getElementById('chem-bar').style.width = progress.chemistry + '%';
+      document.getElementById('math-bar').style.width = progress.mathematics + '%';
+
+      const overall = Math.round((progress.physics + progress.chemistry + progress.mathematics) / 3);
+      document.getElementById('overall-progress').textContent = overall;
+      document.getElementById('overall-bar').style.width = overall + '%';
+    }
+    function markComplete(subject) {
+      const progress = JSON.parse(localStorage.getItem('eduHubProgress')) || {
+        physics: 0,
+        chemistry: 0,
+        mathematics: 0
+      };
+
+      // Increase progress by 10% per click, max 100%
+      if (progress[subject] < 100) {
+        progress[subject] = Math.min(progress[subject] + 10, 100);
+        localStorage.setItem('eduHubProgress', JSON.stringify(progress));
+        loadProgress();
+        
+        // Show success message
+        const subjectName = subject.charAt(0).toUpperCase() + subject.slice(1);
+        alert(`🎉 Great job! You've completed +10% in ${subjectName}. Keep going!`);
+      } else {
+        alert('✅ You have already completed 100% in this subject!');
+      }
+    }
+
+    function resetProgress() {
+      if (confirm('Are you sure you want to reset all your progress? This cannot be undone.')) {
+        localStorage.removeItem('eduHubProgress');
+        loadProgress();
+        alert('Progress has been reset to 0%');
+      }
+    }
+  </script>
+</body>
+</html>

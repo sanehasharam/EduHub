@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+  <title>Marks Predictor | EduHub</title>
+  <style>
+    body { font-family: Arial; margin: 40px; background-color: #f9f9f9; }
+    .container { max-width: 600px; margin: auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px #ccc; }
+    h2 { color: #333; }
+    input, label, button { width: 100%; margin: 10px 0; padding: 8px; }
+    button { background: #28a745; color: white; border: none; cursor: pointer; }
+    #result { font-size: 18px; margin-top: 20px; font-weight: bold; color: #006600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Marks Predictor - EduHub</h2>
+    <label>Class Test Marks (out of 100):</label>
+    <input type="number" id="testScore">
+
+    <label>Syllabus Completed (%):</label>
+    <input type="number" id="syllabusCompletion">
+
+    <label>Practice Paper Score (out of 100):</label>
+    <input type="number" id="practiceScore">
+
+    <label>Study Hours per Week:</label>
+    <input type="number" id="studyHours">
+
+    <label>Self Confidence Level (0 to 100):</label>
+    <input type="number" id="confidence">
+
+    <button onclick="predict()">Predict Marks</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function predict() {
+      let test = parseFloat(document.getElementById("testScore").value);
+      let syllabus = parseFloat(document.getElementById("syllabusCompletion").value);
+      let practice = parseFloat(document.getElementById("practiceScore").value);
+      let study = parseFloat(document.getElementById("studyHours").value);
+      let confidence = parseFloat(document.getElementById("confidence").value);
+
+      let predicted = (test * 0.3) + (syllabus * 0.2) + (practice * 0.2) + (study * 0.15) + (confidence * 0.15);
+      predicted = Math.round(predicted * 100) / 100;
+
+      document.getElementById("result").innerText = "🎯 Estimated Marks: " + predicted + " / 100";
+    }
+  </script>
+</body>
+</html>

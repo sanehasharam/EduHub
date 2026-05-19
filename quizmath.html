@@ -1,0 +1,1638 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+  <title>Electric Charges and Fields Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff9f9;
+      padding: 30px;
+    }
+    #quiz-container {
+      max-width: 100%;
+      margin: auto;
+      background-color: #ffe6ec;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    h2 {
+      text-align: center;
+      color: #cc0066;
+    }
+    button {
+      background-color: #ff66a3;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 15px;
+    }
+    #result {
+      font-size: 20px;
+      font-weight: bold;
+      color: #009900;
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="quiz-container">
+<div id="quiz-container-ch1-math">
+  <h2>Quiz: Relations and Functions (15 Questions)</h2>
+  <form id="quiz-form-ch1-math">
+
+    <p>1. The relation R = {(a, b) : a - b is even} on Z is:</p>
+    <input type="radio" name="q1" value="A"> Reflexive only<br>
+    <input type="radio" name="q1" value="B"> Symmetric only<br>
+    <input type="radio" name="q1" value="C"> Equivalence relation<br>
+
+    <p>2. A function f: A → B is said to be onto if:</p>
+    <input type="radio" name="q2" value="A"> Every element of B has a pre-image in A<br>
+    <input type="radio" name="q2" value="B"> Each element of A maps to a unique element of B<br>
+    <input type="radio" name="q2" value="C"> f is one-one<br>
+
+    <p>3. The function f(x) = x² is:</p>
+    <input type="radio" name="q3" value="A"> One-one<br>
+    <input type="radio" name="q3" value="B"> Many-one<br>
+    <input type="radio" name="q3" value="C"> Onto<br>
+
+    <p>4. If f: A → B and g: B → C, then (g∘f)(x) equals:</p>
+    <input type="radio" name="q4" value="A"> g(f(x))<br>
+    <input type="radio" name="q4" value="B"> f(g(x))<br>
+    <input type="radio" name="q4" value="C"> f(x) + g(x)<br>
+
+    <p>5. Domain of the function f(x) = √(x-2):</p>
+    <input type="radio" name="q5" value="A"> x > 2<br>
+    <input type="radio" name="q5" value="B"> x ≥ 2<br>
+    <input type="radio" name="q5" value="C"> All real numbers<br>
+
+    <p>6. Number of relations on a set with 3 elements is:</p>
+    <input type="radio" name="q6" value="A"> 3<br>
+    <input type="radio" name="q6" value="B"> 9<br>
+    <input type="radio" name="q6" value="C"> 512<br>
+
+    <p>7. A function is one-one if:</p>
+    <input type="radio" name="q7" value="A"> Every element of codomain has a pre-image<br>
+    <input type="radio" name="q7" value="B"> Different elements of domain map to different elements in codomain<br>
+    <input type="radio" name="q7" value="C"> f(x) is increasing<br>
+
+    <p>8. If A has m elements and B has n elements, number of functions from A to B is:</p>
+    <input type="radio" name="q8" value="A"> m^n<br>
+    <input type="radio" name="q8" value="B"> n^m<br>
+    <input type="radio" name="q8" value="C"> m+n<br>
+
+    <p>9. Identity function f: R → R is defined as:</p>
+    <input type="radio" name="q9" value="A"> f(x) = x<br>
+    <input type="radio" name="q9" value="B"> f(x) = 1<br>
+    <input type="radio" name="q9" value="C"> f(x) = 0<br>
+
+    <p>10. The inverse of f(x) = 2x + 3 is:</p>
+    <input type="radio" name="q10" value="A"> f⁻¹(x) = (x - 3)/2<br>
+    <input type="radio" name="q10" value="B"> f⁻¹(x) = 2x - 3<br>
+    <input type="radio" name="q10" value="C"> f⁻¹(x) = (x + 3)/2<br>
+
+    <p>11. If a relation is symmetric and transitive, it may not be:</p>
+    <input type="radio" name="q11" value="A"> Reflexive<br>
+    <input type="radio" name="q11" value="B"> Symmetric<br>
+    <input type="radio" name="q11" value="C"> Transitive<br>
+
+    <p>12. A relation on A = {1, 2, 3} given by R = {(1,1), (2,2), (3,3)} is:</p>
+    <input type="radio" name="q12" value="A"> Only reflexive<br>
+    <input type="radio" name="q12" value="B"> Equivalence relation<br>
+    <input type="radio" name="q12" value="C"> Reflexive and symmetric<br>
+
+    <p>13. Range of the constant function f(x) = 7 is:</p>
+    <input type="radio" name="q13" value="A"> All real numbers<br>
+    <input type="radio" name="q13" value="B"> 7<br>
+    <input type="radio" name="q13" value="C"> {7}<br>
+
+    <p>14. Which of the following is not a function?</p>
+    <input type="radio" name="q14" value="A"> f = {(1,2), (2,3)}<br>
+    <input type="radio" name="q14" value="B"> f = {(1,2), (1,3)}<br>
+    <input type="radio" name="q14" value="C"> f = {(2,4), (3,5)}<br>
+
+    <p>15. The number of one-one functions from set A with 3 elements to set B with 5 elements is:</p>
+    <input type="radio" name="q15" value="A"> 60<br>
+    <input type="radio" name="q15" value="B"> 125<br>
+    <input type="radio" name="q15" value="C"> 15<br>
+
+    <button type="button" onclick="checkAnswersCh1Math()">Submit</button>
+  </form>
+
+  <div id="result-ch1-math"></div>
+</div>
+
+<script>
+function renderQuizResult(resultId, score, wrongAnswers, answers, form) {
+  let resultHtml = `<h3>Your Score: ${score}/15</h3>`;
+  if (wrongAnswers.length > 0) {
+    resultHtml += "<h4>Wrong Answers:</h4><ul>";
+    wrongAnswers.forEach((q) => {
+      const qKey = `q${q}`;
+      const userAnswer = form[qKey].value || "No answer";
+      const correctAnswer = answers[qKey];
+      resultHtml += `<li>Question ${q}: Your answer: ${userAnswer}; Correct answer: ${correctAnswer}</li>`;
+    });
+    resultHtml += "</ul>";
+  }
+  document.getElementById(resultId).innerHTML = resultHtml;
+}
+function checkAnswersCh1Math() {
+  let score = 0;
+  const answers = {
+    q1: "C",
+    q2: "A",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "C",
+    q7: "B",
+    q8: "B",
+    q9: "A",
+    q10: "A",
+    q11: "A",
+    q12: "B",
+    q13: "C",
+    q14: "B",
+    q15: "A"
+  };
+
+  const form = document.forms["quiz-form-ch1-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch1-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch2-math">
+  <h2>Quiz: Inverse Trigonometric Functions (15 Questions)</h2>
+  <form id="quiz-form-ch2-math">
+
+    <p>1. The principal value branch of sin⁻¹x is:</p>
+    <input type="radio" name="q1" value="A"> [0, π]<br>
+    <input type="radio" name="q1" value="B"> [-π/2, π/2]<br>
+    <input type="radio" name="q1" value="C"> [0, 2π]<br>
+
+    <p>2. The domain of cos⁻¹x is:</p>
+    <input type="radio" name="q2" value="A"> (−∞, ∞)<br>
+    <input type="radio" name="q2" value="B"> [−1, 1]<br>
+    <input type="radio" name="q2" value="C"> [0, π]<br>
+
+    <p>3. Value of tan⁻¹(1) is:</p>
+    <input type="radio" name="q3" value="A"> 0<br>
+    <input type="radio" name="q3" value="B"> π/4<br>
+    <input type="radio" name="q3" value="C"> π/2<br>
+
+    <p>4. sin⁻¹(sin(π/3)) =</p>
+    <input type="radio" name="q4" value="A"> π/3<br>
+    <input type="radio" name="q4" value="B"> 2π/3<br>
+    <input type="radio" name="q4" value="C"> π<br>
+
+    <p>5. The value of cos⁻¹(−1/2) is:</p>
+    <input type="radio" name="q5" value="A"> 2π/3<br>
+    <input type="radio" name="q5" value="B"> π/3<br>
+    <input type="radio" name="q5" value="C"> π/6<br>
+
+    <p>6. tan⁻¹(−√3) equals:</p>
+    <input type="radio" name="q6" value="A"> −π/3<br>
+    <input type="radio" name="q6" value="B"> π/3<br>
+    <input type="radio" name="q6" value="C"> −π/4<br>
+
+    <p>7. sin⁻¹(−1/2) =</p>
+    <input type="radio" name="q7" value="A"> −π/6<br>
+    <input type="radio" name="q7" value="B"> π/6<br>
+    <input type="radio" name="q7" value="C"> −π/3<br>
+
+    <p>8. cos⁻¹(cos(5π/6)) =</p>
+    <input type="radio" name="q8" value="A"> 5π/6<br>
+    <input type="radio" name="q8" value="B"> π/6<br>
+    <input type="radio" name="q8" value="C"> π − 5π/6<br>
+
+    <p>9. Domain of tan⁻¹x is:</p>
+    <input type="radio" name="q9" value="A"> (−∞, ∞)<br>
+    <input type="radio" name="q9" value="B"> [−1, 1]<br>
+    <input type="radio" name="q9" value="C"> [0, π]<br>
+
+    <p>10. If sin⁻¹x + cos⁻¹x = α, then α equals:</p>
+    <input type="radio" name="q10" value="A"> 0<br>
+    <input type="radio" name="q10" value="B"> π/2<br>
+    <input type="radio" name="q10" value="C"> π<br>
+
+    <p>11. The range of tan⁻¹x is:</p>
+    <input type="radio" name="q11" value="A"> [−π/2, π/2]<br>
+    <input type="radio" name="q11" value="B"> (−π/2, π/2)<br>
+    <input type="radio" name="q11" value="C"> [0, π]<br>
+
+    <p>12. sin⁻¹(1) + cos⁻¹(0) =</p>
+    <input type="radio" name="q12" value="A"> π<br>
+    <input type="radio" name="q12" value="B"> π/2<br>
+    <input type="radio" name="q12" value="C"> π/4<br>
+
+    <p>13. The function y = sin⁻¹x is:</p>
+    <input type="radio" name="q13" value="A"> Increasing<br>
+    <input type="radio" name="q13" value="B"> Decreasing<br>
+    <input type="radio" name="q13" value="C"> Constant<br>
+
+    <p>14. sin⁻¹(sin(5π/6)) =</p>
+    <input type="radio" name="q14" value="A"> 5π/6<br>
+    <input type="radio" name="q14" value="B"> π/6<br>
+    <input type="radio" name="q14" value="C"> π/3<br>
+
+    <p>15. cos⁻¹(−1) =</p>
+    <input type="radio" name="q15" value="A"> 0<br>
+    <input type="radio" name="q15" value="B"> π<br>
+    <input type="radio" name="q15" value="C"> π/2<br>
+
+    <button type="button" onclick="checkAnswersCh2Math()">Submit</button>
+  </form>
+
+  <div id="result-ch2-math"></div>
+</div>
+
+<script>
+function checkAnswersCh2Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "A",
+    q5: "A",
+    q6: "A",
+    q7: "A",
+    q8: "B",
+    q9: "A",
+    q10: "B",
+    q11: "B",
+    q12: "A",
+    q13: "A",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch2-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch2-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch3-math">
+  <h2>Quiz: Matrices (15 Questions)</h2>
+  <form id="quiz-form-ch3-math">
+
+    <p>1. A matrix which has only one row is called:</p>
+    <input type="radio" name="q1" value="A"> Column matrix<br>
+    <input type="radio" name="q1" value="B"> Row matrix<br>
+    <input type="radio" name="q1" value="C"> Null matrix<br>
+
+    <p>2. The order of a matrix having 3 rows and 2 columns is:</p>
+    <input type="radio" name="q2" value="A"> 2 × 3<br>
+    <input type="radio" name="q2" value="B"> 3 × 2<br>
+    <input type="radio" name="q2" value="C"> 3 + 2<br>
+
+    <p>3. The matrix A = [0] is called:</p>
+    <input type="radio" name="q3" value="A"> Scalar matrix<br>
+    <input type="radio" name="q3" value="B"> Zero matrix<br>
+    <input type="radio" name="q3" value="C"> Identity matrix<br>
+
+    <p>4. If A is a square matrix, then |A| is called:</p>
+    <input type="radio" name="q4" value="A"> Trace<br>
+    <input type="radio" name="q4" value="B"> Determinant<br>
+    <input type="radio" name="q4" value="C"> Transpose<br>
+
+    <p>5. A matrix A is symmetric if:</p>
+    <input type="radio" name="q5" value="A"> Aᵀ = −A<br>
+    <input type="radio" name="q5" value="B"> Aᵀ = A<br>
+    <input type="radio" name="q5" value="C"> AᵀA = I<br>
+
+    <p>6. If A is a 2×2 matrix, then A + Aᵀ is:</p>
+    <input type="radio" name="q6" value="A"> Always symmetric<br>
+    <input type="radio" name="q6" value="B"> Always skew-symmetric<br>
+    <input type="radio" name="q6" value="C"> Always zero matrix<br>
+
+    <p>7. The product of a matrix of order m×n with another of order n×p is of order:</p>
+    <input type="radio" name="q7" value="A"> m×p<br>
+    <input type="radio" name="q7" value="B"> m×n<br>
+    <input type="radio" name="q7" value="C"> n×p<br>
+
+    <p>8. If A = I (identity matrix), then A⁻¹ =</p>
+    <input type="radio" name="q8" value="A"> A<br>
+    <input type="radio" name="q8" value="B"> 0<br>
+    <input type="radio" name="q8" value="C"> −A<br>
+
+    <p>9. (Aᵀ)ᵀ =</p>
+    <input type="radio" name="q9" value="A"> A<br>
+    <input type="radio" name="q9" value="B"> Aᵀ<br>
+    <input type="radio" name="q9" value="C"> A²<br>
+
+    <p>10. Matrix multiplication is:</p>
+    <input type="radio" name="q10" value="A"> Commutative<br>
+    <input type="radio" name="q10" value="B"> Not always commutative<br>
+    <input type="radio" name="q10" value="C"> Always commutative<br>
+
+    <p>11. The inverse of a matrix exists only if:</p>
+    <input type="radio" name="q11" value="A"> It is a square matrix<br>
+    <input type="radio" name="q11" value="B"> It is symmetric<br>
+    <input type="radio" name="q11" value="C"> Its determinant is non-zero<br>
+
+    <p>12. The identity matrix of order 2 is:</p>
+    <input type="radio" name="q12" value="A"> [[0, 1], [1, 0]]<br>
+    <input type="radio" name="q12" value="B"> [[1, 0], [0, 1]]<br>
+    <input type="radio" name="q12" value="C"> [[1, 1], [1, 1]]<br>
+
+    <p>13. If A is a 2×2 matrix and k is a scalar, then (kA)ᵀ =</p>
+    <input type="radio" name="q13" value="A"> kAᵀ<br>
+    <input type="radio" name="q13" value="B"> Aᵀ + k<br>
+    <input type="radio" name="q13" value="C"> k + A<br>
+
+    <p>14. The matrix A = [[0, −1], [1, 0]] is:</p>
+    <input type="radio" name="q14" value="A"> Symmetric<br>
+    <input type="radio" name="q14" value="B"> Skew-symmetric<br>
+    <input type="radio" name="q14" value="C"> Identity matrix<br>
+
+    <p>15. The transpose of a symmetric matrix is:</p>
+    <input type="radio" name="q15" value="A"> Skew-symmetric<br>
+    <input type="radio" name="q15" value="B"> Symmetric<br>
+    <input type="radio" name="q15" value="C"> Diagonal<br>
+
+    <button type="button" onclick="checkAnswersCh3Math()">Submit</button>
+  </form>
+
+  <div id="result-ch3-math"></div>
+</div>
+
+<script>
+function checkAnswersCh3Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "B",
+    q5: "B",
+    q6: "A",
+    q7: "A",
+    q8: "A",
+    q9: "A",
+    q10: "B",
+    q11: "C",
+    q12: "B",
+    q13: "A",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch3-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch3-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch4-math">
+  <h2>Quiz: Determinants (15 Questions)</h2>
+  <form id="quiz-form-ch4-math">
+
+    <p>1. The determinant of a 2×2 matrix [[a, b], [c, d]] is:</p>
+    <input type="radio" name="q1" value="A"> ad + bc<br>
+    <input type="radio" name="q1" value="B"> ad − bc<br>
+    <input type="radio" name="q1" value="C"> ab − cd<br>
+
+    <p>2. If any two rows (or columns) of a determinant are identical, then the determinant is:</p>
+    <input type="radio" name="q2" value="A"> Zero<br>
+    <input type="radio" name="q2" value="B"> One<br>
+    <input type="radio" name="q2" value="C"> Two<br>
+
+    <p>3. The value of determinant |1 0 0; 0 1 0; 0 0 1| is:</p>
+    <input type="radio" name="q3" value="A"> 3<br>
+    <input type="radio" name="q3" value="B"> 1<br>
+    <input type="radio" name="q3" value="C"> 0<br>
+
+    <p>4. Determinant is defined only for:</p>
+    <input type="radio" name="q4" value="A"> Square matrices<br>
+    <input type="radio" name="q4" value="B"> Rectangular matrices<br>
+    <input type="radio" name="q4" value="C"> Row matrices<br>
+
+    <p>5. If determinant |A| = 0, then A is:</p>
+    <input type="radio" name="q5" value="A"> Invertible<br>
+    <input type="radio" name="q5" value="B"> Singular<br>
+    <input type="radio" name="q5" value="C"> Symmetric<br>
+
+    <p>6. The value of |2 3; 4 6| is:</p>
+    <input type="radio" name="q6" value="A"> 0<br>
+    <input type="radio" name="q6" value="B"> 6<br>
+    <input type="radio" name="q6" value="C"> 12<br>
+
+    <p>7. If A is a matrix and k is a scalar, then |kA| =</p>
+    <input type="radio" name="q7" value="A"> k|A|<br>
+    <input type="radio" name="q7" value="B"> kⁿ|A| (where n = order)<br>
+    <input type="radio" name="q7" value="C"> |A|/k<br>
+
+    <p>8. Interchanging two rows of a determinant:</p>
+    <input type="radio" name="q8" value="A"> Doubles the value<br>
+    <input type="radio" name="q8" value="B"> Does not change the value<br>
+    <input type="radio" name="q8" value="C"> Changes the sign<br>
+
+    <p>9. The value of determinant |a b; 0 d| is:</p>
+    <input type="radio" name="q9" value="A"> ab<br>
+    <input type="radio" name="q9" value="B"> ad<br>
+    <input type="radio" name="q9" value="C"> ad − 0<br>
+
+    <p>10. Which property is used in Laplace expansion?</p>
+    <input type="radio" name="q10" value="A"> Minor and cofactor<br>
+    <input type="radio" name="q10" value="B"> Transpose<br>
+    <input type="radio" name="q10" value="C"> Adjoint<br>
+
+    <p>11. If A is a 3×3 matrix and |A| ≠ 0, then A⁻¹ exists and is given by:</p>
+    <input type="radio" name="q11" value="A"> adj(A)<br>
+    <input type="radio" name="q11" value="B"> Aᵀ/|A|<br>
+    <input type="radio" name="q11" value="C"> adj(A)/|A|<br>
+
+    <p>12. Which of the following is true for |AB|?</p>
+    <input type="radio" name="q12" value="A"> |AB| = |A| + |B|<br>
+    <input type="radio" name="q12" value="B"> |AB| = |A||B|<br>
+    <input type="radio" name="q12" value="C"> |AB| = |A| − |B|<br>
+
+    <p>13. The adjoint of a matrix is the:</p>
+    <input type="radio" name="q13" value="A"> Transpose of cofactor matrix<br>
+    <input type="radio" name="q13" value="B"> Inverse of matrix<br>
+    <input type="radio" name="q13" value="C"> Determinant<br>
+
+    <p>14. If |A| = 5, then |A⁻¹| =</p>
+    <input type="radio" name="q14" value="A"> 1<br>
+    <input type="radio" name="q14" value="B"> 0.2<br>
+    <input type="radio" name="q14" value="C"> 5<br>
+
+    <p>15. Value of determinant |3 2; 1 4| is:</p>
+    <input type="radio" name="q15" value="A"> 10<br>
+    <input type="radio" name="q15" value="B"> 8<br>
+    <input type="radio" name="q15" value="C"> 14<br>
+
+    <button type="button" onclick="checkAnswersCh4Math()">Submit</button>
+  </form>
+
+  <div id="result-ch4-math"></div>
+</div>
+
+<script>
+function checkAnswersCh4Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "A",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "A",
+    q7: "B",
+    q8: "C",
+    q9: "C",
+    q10: "A",
+    q11: "C",
+    q12: "B",
+    q13: "A",
+    q14: "B",
+    q15: "A"
+  };
+
+  const form = document.forms["quiz-form-ch4-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch4-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch5-math">
+  <h2>Quiz: Continuity and Differentiability (15 Questions)</h2>
+  <form id="quiz-form-ch5-math">
+
+    <p>1. A function f(x) is continuous at x = a if:</p>
+    <input type="radio" name="q1" value="A"> f(a) is undefined<br>
+    <input type="radio" name="q1" value="B"> Limit does not exist<br>
+    <input type="radio" name="q1" value="C"> lim(x→a) f(x) = f(a)<br>
+
+    <p>2. The function f(x) = |x| is:</p>
+    <input type="radio" name="q2" value="A"> Differentiable at x = 0<br>
+    <input type="radio" name="q2" value="B"> Not continuous at x = 0<br>
+    <input type="radio" name="q2" value="C"> Not differentiable at x = 0<br>
+
+    <p>3. If f(x) = x², then f'(x) is:</p>
+    <input type="radio" name="q3" value="A"> 2x<br>
+    <input type="radio" name="q3" value="B"> x<br>
+    <input type="radio" name="q3" value="C"> x²<br>
+
+    <p>4. The derivative of sin(x) is:</p>
+    <input type="radio" name="q4" value="A"> −cos(x)<br>
+    <input type="radio" name="q4" value="B"> cos(x)<br>
+    <input type="radio" name="q4" value="C"> sin(x)<br>
+
+    <p>5. A function can be continuous but not:</p>
+    <input type="radio" name="q5" value="A"> Defined<br>
+    <input type="radio" name="q5" value="B"> Differentiable<br>
+    <input type="radio" name="q5" value="C"> Periodic<br>
+
+    <p>6. If a function is differentiable at a point, then it is:</p>
+    <input type="radio" name="q6" value="A"> Always continuous at that point<br>
+    <input type="radio" name="q6" value="B"> Not continuous<br>
+    <input type="radio" name="q6" value="C"> Not defined<br>
+
+    <p>7. The derivative of tan(x) is:</p>
+    <input type="radio" name="q7" value="A"> sec²(x)<br>
+    <input type="radio" name="q7" value="B"> cot(x)<br>
+    <input type="radio" name="q7" value="C"> −cosec²(x)<br>
+
+    <p>8. The function f(x) = x³ is:</p>
+    <input type="radio" name="q8" value="A"> Not continuous<br>
+    <input type="radio" name="q8" value="B"> Continuous and differentiable everywhere<br>
+    <input type="radio" name="q8" value="C"> Discontinuous at x = 0<br>
+
+    <p>9. The function f(x) = |x| is not differentiable at:</p>
+    <input type="radio" name="q9" value="A"> x = 1<br>
+    <input type="radio" name="q9" value="B"> x = 0<br>
+    <input type="radio" name="q9" value="C"> x = −1<br>
+
+    <p>10. Chain rule is used for:</p>
+    <input type="radio" name="q10" value="A"> Integration<br>
+    <input type="radio" name="q10" value="B"> Product of functions<br>
+    <input type="radio" name="q10" value="C"> Composition of functions<br>
+
+    <p>11. The derivative of log(x) is:</p>
+    <input type="radio" name="q11" value="A"> 1<br>
+    <input type="radio" name="q11" value="B"> 1/x<br>
+    <input type="radio" name="q11" value="C"> x log(x)<br>
+
+    <p>12. Which of the following is NOT differentiable everywhere?</p>
+    <input type="radio" name="q12" value="A"> sin(x)<br>
+    <input type="radio" name="q12" value="B"> cos(x)<br>
+    <input type="radio" name="q12" value="C"> |x|<br>
+
+    <p>13. If f(x) = eˣ, then f'(x) =</p>
+    <input type="radio" name="q13" value="A"> eˣ<br>
+    <input type="radio" name="q13" value="B"> x·eˣ<br>
+    <input type="radio" name="q13" value="C"> 1<br>
+
+    <p>14. Differentiability implies:</p>
+    <input type="radio" name="q14" value="A"> Discontinuity<br>
+    <input type="radio" name="q14" value="B"> Continuity<br>
+    <input type="radio" name="q14" value="C"> Constant function<br>
+
+    <p>15. Derivative of a constant is:</p>
+    <input type="radio" name="q15" value="A"> Constant<br>
+    <input type="radio" name="q15" value="B"> Zero<br>
+    <input type="radio" name="q15" value="C"> One<br>
+
+    <button type="button" onclick="checkAnswersCh5Math()">Submit</button>
+  </form>
+
+  <div id="result-ch5-math"></div>
+</div>
+
+<script>
+function checkAnswersCh5Math() {
+  let score = 0;
+  const answers = {
+    q1: "C",
+    q2: "C",
+    q3: "A",
+    q4: "B",
+    q5: "B",
+    q6: "A",
+    q7: "A",
+    q8: "B",
+    q9: "B",
+    q10: "C",
+    q11: "B",
+    q12: "C",
+    q13: "A",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch5-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch5-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch6-math">
+  <h2>Quiz: Application of Derivatives (15 Questions)</h2>
+  <form id="quiz-form-ch6-math">
+
+    <p>1. The derivative of a function gives:</p>
+    <input type="radio" name="q1" value="A"> The area under the curve<br>
+    <input type="radio" name="q1" value="B"> The slope of the tangent<br>
+    <input type="radio" name="q1" value="C"> The y-intercept<br>
+
+    <p>2. If f'(x) > 0 for all x in (a, b), then f(x) is:</p>
+    <input type="radio" name="q2" value="A"> Increasing<br>
+    <input type="radio" name="q2" value="B"> Decreasing<br>
+    <input type="radio" name="q2" value="C"> Constant<br>
+
+    <p>3. A function has a local maximum where:</p>
+    <input type="radio" name="q3" value="A"> f'(x) = 0 and f''(x) > 0<br>
+    <input type="radio" name="q3" value="B"> f'(x) = 0 and f''(x) < 0<br>
+    <input type="radio" name="q3" value="C"> f'(x) > 0<br>
+
+    <p>4. The minimum value of a function occurs at:</p>
+    <input type="radio" name="q4" value="A"> f''(x) < 0<br>
+    <input type="radio" name="q4" value="B"> f'(x) ≠ 0<br>
+    <input type="radio" name="q4" value="C"> f''(x) > 0<br>
+
+    <p>5. The point where the derivative is zero is called:</p>
+    <input type="radio" name="q5" value="A"> Point of inflection<br>
+    <input type="radio" name="q5" value="B"> Critical point<br>
+    <input type="radio" name="q5" value="C"> Asymptote<br>
+
+    <p>6. A function f(x) is concave upward if:</p>
+    <input type="radio" name="q6" value="A"> f''(x) > 0<br>
+    <input type="radio" name="q6" value="B"> f''(x) < 0<br>
+    <input type="radio" name="q6" value="C"> f''(x) = 0<br>
+
+    <p>7. The second derivative test helps in identifying:</p>
+    <input type="radio" name="q7" value="A"> Continuity<br>
+    <input type="radio" name="q7" value="B"> Differentiability<br>
+    <input type="radio" name="q7" value="C"> Maxima and minima<br>
+
+    <p>8. The slope of the tangent to the curve y = x² at x = 2 is:</p>
+    <input type="radio" name="q8" value="A"> 2<br>
+    <input type="radio" name="q8" value="B"> 4<br>
+    <input type="radio" name="q8" value="C"> 8<br>
+
+    <p>9. For the function y = x³, the point of inflection is:</p>
+    <input type="radio" name="q9" value="A"> x = 1<br>
+    <input type="radio" name="q9" value="B"> x = 0<br>
+    <input type="radio" name="q9" value="C"> x = −1<br>
+
+    <p>10. The maximum or minimum value of a function in a given interval is called:</p>
+    <input type="radio" name="q10" value="A"> Absolute maximum/minimum<br>
+    <input type="radio" name="q10" value="B"> Local maximum/minimum<br>
+    <input type="radio" name="q10" value="C"> Average<br>
+
+    <p>11. The rate of change of displacement with respect to time is:</p>
+    <input type="radio" name="q11" value="A"> Acceleration<br>
+    <input type="radio" name="q11" value="B"> Velocity<br>
+    <input type="radio" name="q11" value="C"> Speed<br>
+
+    <p>12. If a function changes concavity, the point is called:</p>
+    <input type="radio" name="q12" value="A"> Maximum<br>
+    <input type="radio" name="q12" value="B"> Inflection point<br>
+    <input type="radio" name="q12" value="C"> Minimum<br>
+
+    <p>13. To find maxima/minima, we usually:</p>
+    <input type="radio" name="q13" value="A"> Set f(x) = 0<br>
+    <input type="radio" name="q13" value="B"> Set f'(x) = 0<br>
+    <input type="radio" name="q13" value="C"> Set f''(x) = 0<br>
+
+    <p>14. If f'(x) changes sign around x = a, then:</p>
+    <input type="radio" name="q14" value="A"> x = a is constant<br>
+    <input type="radio" name="q14" value="B"> x = a is an inflection point<br>
+    <input type="radio" name="q14" value="C"> x = a may be maximum or minimum<br>
+
+    <p>15. Derivative of x³ is:</p>
+    <input type="radio" name="q15" value="A"> 2x<br>
+    <input type="radio" name="q15" value="B"> 3x²<br>
+    <input type="radio" name="q15" value="C"> x²<br>
+
+    <button type="button" onclick="checkAnswersCh6Math()">Submit</button>
+  </form>
+
+  <div id="result-ch6-math"></div>
+</div>
+
+<script>
+function checkAnswersCh6Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "A",
+    q3: "B",
+    q4: "C",
+    q5: "B",
+    q6: "A",
+    q7: "C",
+    q8: "B",
+    q9: "B",
+    q10: "A",
+    q11: "B",
+    q12: "B",
+    q13: "B",
+    q14: "C",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch6-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch6-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch7-math">
+  <h2>Quiz: Integrals (15 Questions)</h2>
+  <form id="quiz-form-ch7-math">
+
+    <p>1. The integral of a function is also called its:</p>
+    <input type="radio" name="q1" value="A"> Derivative<br>
+    <input type="radio" name="q1" value="B"> Antiderivative<br>
+    <input type="radio" name="q1" value="C"> Product<br>
+
+    <p>2. ∫x dx = ?</p>
+    <input type="radio" name="q2" value="A"> x²<br>
+    <input type="radio" name="q2" value="B"> x²/2 + C<br>
+    <input type="radio" name="q2" value="C"> 2x<br>
+
+    <p>3. The symbol ∫ represents:</p>
+    <input type="radio" name="q3" value="A"> Summation<br>
+    <input type="radio" name="q3" value="B"> Product<br>
+    <input type="radio" name="q3" value="C"> Integration<br>
+
+    <p>4. ∫e^x dx = ?</p>
+    <input type="radio" name="q4" value="A"> e^x + C<br>
+    <input type="radio" name="q4" value="B"> xe^x<br>
+    <input type="radio" name="q4" value="C"> ln x + C<br>
+
+    <p>5. ∫1/x dx = ?</p>
+    <input type="radio" name="q5" value="A"> x<br>
+    <input type="radio" name="q5" value="B"> ln|x| + C<br>
+    <input type="radio" name="q5" value="C"> 1/(x²)<br>
+
+    <p>6. The process of finding an integral is called:</p>
+    <input type="radio" name="q6" value="A"> Differentiation<br>
+    <input type="radio" name="q6" value="B"> Integration<br>
+    <input type="radio" name="q6" value="C"> Equation<br>
+
+    <p>7. What is ∫cos x dx?</p>
+    <input type="radio" name="q7" value="A"> sin x + C<br>
+    <input type="radio" name="q7" value="B"> −sin x + C<br>
+    <input type="radio" name="q7" value="C"> cos x + C<br>
+
+    <p>8. Which of the following is the integral of sin x?</p>
+    <input type="radio" name="q8" value="A"> cos x + C<br>
+    <input type="radio" name="q8" value="B"> −cos x + C<br>
+    <input type="radio" name="q8" value="C"> tan x + C<br>
+
+    <p>9. The definite integral from a to b gives:</p>
+    <input type="radio" name="q9" value="A"> The slope<br>
+    <input type="radio" name="q9" value="B"> The area under the curve<br>
+    <input type="radio" name="q9" value="C"> The volume<br>
+
+    <p>10. ∫0^π sin x dx = ?</p>
+    <input type="radio" name="q10" value="A"> 0<br>
+    <input type="radio" name="q10" value="B"> 1<br>
+    <input type="radio" name="q10" value="C"> 2<br>
+
+    <p>11. Integration by parts is used when:</p>
+    <input type="radio" name="q11" value="A"> The integrand is a product of two functions<br>
+    <input type="radio" name="q11" value="B"> The integrand is a single function<br>
+    <input type="radio" name="q11" value="C"> For definite integrals only<br>
+
+    <p>12. What is ∫sec²x dx?</p>
+    <input type="radio" name="q12" value="A"> tan x + C<br>
+    <input type="radio" name="q12" value="B"> sec x + C<br>
+    <input type="radio" name="q12" value="C"> cot x + C<br>
+
+    <p>13. If F'(x) = f(x), then F(x) is:</p>
+    <input type="radio" name="q13" value="A"> Derivative<br>
+    <input type="radio" name="q13" value="B"> Integral<br>
+    <input type="radio" name="q13" value="C"> Antiderivative<br>
+
+    <p>14. ∫tan x dx = ?</p>
+    <input type="radio" name="q14" value="A"> −ln|cos x| + C<br>
+    <input type="radio" name="q14" value="B"> ln|sec x| + C<br>
+    <input type="radio" name="q14" value="C"> ln|cos x| + C<br>
+
+    <p>15. The constant of integration is written as:</p>
+    <input type="radio" name="q15" value="A"> A<br>
+    <input type="radio" name="q15" value="B"> C<br>
+    <input type="radio" name="q15" value="C"> X<br>
+
+    <button type="button" onclick="checkAnswersCh7Math()">Submit</button>
+  </form>
+
+  <div id="result-ch7-math"></div>
+</div>
+
+<script>
+function checkAnswersCh7Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "C",
+    q4: "A",
+    q5: "B",
+    q6: "B",
+    q7: "A",
+    q8: "B",
+    q9: "B",
+    q10: "2",
+    q11: "A",
+    q12: "A",
+    q13: "C",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch7-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch7-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch8-math">
+  <h2>Quiz: Application of Integrals (15 Questions)</h2>
+  <form id="quiz-form-ch8-math">
+
+    <p>1. The area bounded by a curve y = f(x), the x-axis and vertical lines x = a and x = b is given by:</p>
+    <input type="radio" name="q1" value="A"> ∫f(x) dx from b to a<br>
+    <input type="radio" name="q1" value="B"> ∫a to b f(x) dx<br>
+    <input type="radio" name="q1" value="C"> ∫f(y) dy from a to b<br>
+
+    <p>2. The area enclosed between two curves y = f(x) and y = g(x) from x = a to x = b is:</p>
+    <input type="radio" name="q2" value="A"> ∫a to b [f(x) + g(x)] dx<br>
+    <input type="radio" name="q2" value="B"> ∫a to b |f(x) − g(x)| dx<br>
+    <input type="radio" name="q2" value="C"> ∫a to b [f(x) − g(x)] dx<br>
+
+    <p>3. Area under a curve can be negative if:</p>
+    <input type="radio" name="q3" value="A"> f(x) > 0<br>
+    <input type="radio" name="q3" value="B"> f(x) = 0<br>
+    <input type="radio" name="q3" value="C"> f(x) < 0<br>
+
+    <p>4. If the curve lies entirely above x-axis from a to b, then area =</p>
+    <input type="radio" name="q4" value="A"> ∫a to b f(x) dx<br>
+    <input type="radio" name="q4" value="B"> −∫a to b f(x) dx<br>
+    <input type="radio" name="q4" value="C"> ∫b to a f(x) dx<br>
+
+    <p>5. Area between curves y = sin x and y = cos x from x = 0 to x = π/2 is:</p>
+    <input type="radio" name="q5" value="A"> 0<br>
+    <input type="radio" name="q5" value="B"> 1<br>
+    <input type="radio" name="q5" value="C"> ∫0 to π/2 |sin x − cos x| dx<br>
+
+    <p>6. Area enclosed between y = x and y = x² from x = 0 to x = 1 is:</p>
+    <input type="radio" name="q6" value="A"> ∫0 to 1 (x - x²) dx<br>
+    <input type="radio" name="q6" value="B"> ∫0 to 1 (x² - x) dx<br>
+    <input type="radio" name="q6" value="C"> ∫1 to 0 (x - x²) dx<br>
+
+    <p>7. The graphical method to visualize area under curves is:</p>
+    <input type="radio" name="q7" value="A"> Derivative curve<br>
+    <input type="radio" name="q7" value="B"> Area bounded diagram<br>
+    <input type="radio" name="q7" value="C"> Tangent plot<br>
+
+    <p>8. The integral ∫0 to 2 (4 − x²) dx gives the area of:</p>
+    <input type="radio" name="q8" value="A"> Circle<br>
+    <input type="radio" name="q8" value="B"> Parabola<br>
+    <input type="radio" name="q8" value="C"> Region bounded by a downward parabola<br>
+
+    <p>9. If ∫a to b f(x) dx = A and ∫a to b g(x) dx = B, then area between f(x) and g(x) is:</p>
+    <input type="radio" name="q9" value="A"> A + B<br>
+    <input type="radio" name="q9" value="B"> A − B<br>
+    <input type="radio" name="q9" value="C"> |A − B|<br>
+
+    <p>10. The definite integral gives:</p>
+    <input type="radio" name="q10" value="A"> Slope of tangent<br>
+    <input type="radio" name="q10" value="B"> Area between curve and axis<br>
+    <input type="radio" name="q10" value="C"> Equation of line<br>
+
+    <p>11. If curve lies below x-axis, then ∫a to b f(x) dx is:</p>
+    <input type="radio" name="q11" value="A"> Positive<br>
+    <input type="radio" name="q11" value="B"> Negative<br>
+    <input type="radio" name="q11" value="C"> Zero<br>
+
+    <p>12. Which integral calculates the area between x = 0 and x = 1 for f(x) = x²?</p>
+    <input type="radio" name="q12" value="A"> ∫0 to 1 x dx<br>
+    <input type="radio" name="q12" value="B"> ∫0 to 1 x² dx<br>
+    <input type="radio" name="q12" value="C"> ∫0 to 1 1/x dx<br>
+
+    <p>13. The area enclosed between curves y² = x and x = y is calculated by integrating:</p>
+    <input type="radio" name="q13" value="A"> w.r.t x<br>
+    <input type="radio" name="q13" value="B"> w.r.t y<br>
+    <input type="radio" name="q13" value="C"> w.r.t z<br>
+
+    <p>14. If the area under y = x from 0 to 2 is calculated, it equals:</p>
+    <input type="radio" name="q14" value="A"> 4<br>
+    <input type="radio" name="q14" value="B"> 2<br>
+    <input type="radio" name="q14" value="C"> ∫0 to 2 x dx = 2<br>
+
+    <p>15. Which technique is essential to calculate area between curves?</p>
+    <input type="radio" name="q15" value="A"> Differentiation<br>
+    <input type="radio" name="q15" value="B"> Substitution<br>
+    <input type="radio" name="q15" value="C"> Definite Integration<br>
+
+    <button type="button" onclick="checkAnswersCh8Math()">Submit</button>
+  </form>
+
+  <div id="result-ch8-math"></div>
+</div>
+
+<script>
+function checkAnswersCh8Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "C",
+    q3: "C",
+    q4: "A",
+    q5: "C",
+    q6: "A",
+    q7: "B",
+    q8: "C",
+    q9: "C",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "B",
+    q14: "C",
+    q15: "C"
+  };
+
+  const form = document.forms["quiz-form-ch8-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch8-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch9-math">
+  <h2>Quiz: Differential Equations (15 Questions)</h2>
+  <form id="quiz-form-ch9-math">
+
+    <p>1. A differential equation is an equation involving:</p>
+    <input type="radio" name="q1" value="A"> Only variables<br>
+    <input type="radio" name="q1" value="B"> Derivatives of functions<br>
+    <input type="radio" name="q1" value="C"> Only constants<br>
+
+    <p>2. The order of a differential equation is the order of:</p>
+    <input type="radio" name="q2" value="A"> Highest power of derivative<br>
+    <input type="radio" name="q2" value="B"> Highest order derivative<br>
+    <input type="radio" name="q2" value="C"> Highest power of variable<br>
+
+    <p>3. The degree of a differential equation is defined only when:</p>
+    <input type="radio" name="q3" value="A"> Derivative is irrational<br>
+    <input type="radio" name="q3" value="B"> Derivative is not present<br>
+    <input type="radio" name="q3" value="C"> Differential equation is polynomial in derivatives<br>
+
+    <p>4. The solution of dy/dx = 3x² is:</p>
+    <input type="radio" name="q4" value="A"> x³ + C<br>
+    <input type="radio" name="q4" value="B"> x² + C<br>
+    <input type="radio" name="q4" value="C"> 3x + C<br>
+
+    <p>5. dy/dx = ky represents which kind of growth?</p>
+    <input type="radio" name="q5" value="A"> Linear growth<br>
+    <input type="radio" name="q5" value="B"> Exponential growth<br>
+    <input type="radio" name="q5" value="C"> Quadratic growth<br>
+
+    <p>6. The general solution of a differential equation contains:</p>
+    <input type="radio" name="q6" value="A"> One constant only<br>
+    <input type="radio" name="q6" value="B"> Arbitrary constants<br>
+    <input type="radio" name="q6" value="C"> No constants<br>
+
+    <p>7. The process of finding the differential equation from a given solution is called:</p>
+    <input type="radio" name="q7" value="A"> Differentiation<br>
+    <input type="radio" name="q7" value="B"> Elimination<br>
+    <input type="radio" name="q7" value="C"> Formation<br>
+
+    <p>8. The method of separation of variables can be applied when:</p>
+    <input type="radio" name="q8" value="A"> Variables can be separated<br>
+    <input type="radio" name="q8" value="B"> Equation is linear<br>
+    <input type="radio" name="q8" value="C"> Equation is non-linear<br>
+
+    <p>9. Which of the following is a linear differential equation?</p>
+    <input type="radio" name="q9" value="A"> dy/dx + y = x<br>
+    <input type="radio" name="q9" value="B"> dy/dx = y²<br>
+    <input type="radio" name="q9" value="C"> y dy/dx = x<br>
+
+    <p>10. What is the order of d²y/dx² + 3 dy/dx + y = 0?</p>
+    <input type="radio" name="q10" value="A"> 2<br>
+    <input type="radio" name="q10" value="B"> 3<br>
+    <input type="radio" name="q10" value="C"> 1<br>
+
+    <p>11. The degree of (d²y/dx²)³ + dy/dx = 0 is:</p>
+    <input type="radio" name="q11" value="A"> 2<br>
+    <input type="radio" name="q11" value="B"> 3<br>
+    <input type="radio" name="q11" value="C"> 1<br>
+
+    <p>12. A solution without arbitrary constants is called:</p>
+    <input type="radio" name="q12" value="A"> Particular solution<br>
+    <input type="radio" name="q12" value="B"> General solution<br>
+    <input type="radio" name="q12" value="C"> Integral solution<br>
+
+    <p>13. dy/dx = (x + y) can be solved using:</p>
+    <input type="radio" name="q13" value="A"> Separation of variables<br>
+    <input type="radio" name="q13" value="B"> Homogeneous method<br>
+    <input type="radio" name="q13" value="C"> Linear equation method<br>
+
+    <p>14. A differential equation which cannot be expressed as polynomial in derivative is:</p>
+    <input type="radio" name="q14" value="A"> dy/dx = x<br>
+    <input type="radio" name="q14" value="B"> dy/dx = √(dy/dx)<br>
+    <input type="radio" name="q14" value="C"> dy/dx = x²<br>
+
+    <p>15. The equation dy/dx = y/t is separable in:</p>
+    <input type="radio" name="q15" value="A"> x and y<br>
+    <input type="radio" name="q15" value="B"> t and y<br>
+    <input type="radio" name="q15" value="C"> x and t<br>
+
+    <button type="button" onclick="checkAnswersCh9Math()">Submit</button>
+  </form>
+
+  <div id="result-ch9-math"></div>
+</div>
+
+<script>
+function checkAnswersCh9Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "C",
+    q4: "A",
+    q5: "B",
+    q6: "B",
+    q7: "C",
+    q8: "A",
+    q9: "A",
+    q10: "A",
+    q11: "B",
+    q12: "A",
+    q13: "C",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch9-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch9-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch10-math">
+  <h2>Quiz: Vector Algebra (15 Questions)</h2>
+  <form id="quiz-form-ch10-math">
+
+    <p>1. A vector quantity has:</p>
+    <input type="radio" name="q1" value="A"> Only magnitude<br>
+    <input type="radio" name="q1" value="B"> Only direction<br>
+    <input type="radio" name="q1" value="C"> Both magnitude and direction<br>
+
+    <p>2. The magnitude of vector **a = 3i + 4j** is:</p>
+    <input type="radio" name="q2" value="A"> 7<br>
+    <input type="radio" name="q2" value="B"> 5<br>
+    <input type="radio" name="q2" value="C"> 1<br>
+
+    <p>3. Two vectors are equal if they have:</p>
+    <input type="radio" name="q3" value="A"> Same magnitude only<br>
+    <input type="radio" name="q3" value="B"> Same direction only<br>
+    <input type="radio" name="q3" value="C"> Same magnitude and direction<br>
+
+    <p>4. The unit vector in the direction of **a = 6i - 8j** is:</p>
+    <input type="radio" name="q4" value="A"> (3/5)i - (4/5)j<br>
+    <input type="radio" name="q4" value="B"> (4/5)i - (3/5)j<br>
+    <input type="radio" name="q4" value="C"> i - j<br>
+
+    <p>5. The dot product of **a = i + j** and **b = i - j** is:</p>
+    <input type="radio" name="q5" value="A"> 0<br>
+    <input type="radio" name="q5" value="B"> 1<br>
+    <input type="radio" name="q5" value="C"> 2<br>
+
+    <p>6. If two vectors are perpendicular, their dot product is:</p>
+    <input type="radio" name="q6" value="A"> 1<br>
+    <input type="radio" name="q6" value="B"> 0<br>
+    <input type="radio" name="q6" value="C"> -1<br>
+
+    <p>7. The angle between two perpendicular vectors is:</p>
+    <input type="radio" name="q7" value="A"> 90°<br>
+    <input type="radio" name="q7" value="B"> 0°<br>
+    <input type="radio" name="q7" value="C"> 180°<br>
+
+    <p>8. If |a| = 2 and |b| = 3 and angle between them is 60°, then **a · b** is:</p>
+    <input type="radio" name="q8" value="A"> 3<br>
+    <input type="radio" name="q8" value="B"> 6<br>
+    <input type="radio" name="q8" value="C"> 5<br>
+
+    <p>9. Cross product of two vectors is:</p>
+    <input type="radio" name="q9" value="A"> Scalar<br>
+    <input type="radio" name="q9" value="B"> Vector<br>
+    <input type="radio" name="q9" value="C"> Constant<br>
+
+    <p>10. The vector product of two parallel vectors is:</p>
+    <input type="radio" name="q10" value="A"> Maximum<br>
+    <input type="radio" name="q10" value="B"> Zero<br>
+    <input type="radio" name="q10" value="C"> Undefined<br>
+
+    <p>11. Which is true for i × j?</p>
+    <input type="radio" name="q11" value="A"> -k<br>
+    <input type="radio" name="q11" value="B"> k<br>
+    <input type="radio" name="q11" value="C"> i<br>
+
+    <p>12. The angle between vector and itself is:</p>
+    <input type="radio" name="q12" value="A"> 0°<br>
+    <input type="radio" name="q12" value="B"> 90°<br>
+    <input type="radio" name="q12" value="C"> 180°<br>
+
+    <p>13. The projection of vector a on b is given by:</p>
+    <input type="radio" name="q13" value="A"> |a × b|<br>
+    <input type="radio" name="q13" value="B"> a · b / |b|<br>
+    <input type="radio" name="q13" value="C"> a · b / |a|<br>
+
+    <p>14. The cross product of i and i is:</p>
+    <input type="radio" name="q14" value="A"> 1<br>
+    <input type="radio" name="q14" value="B"> 0<br>
+    <input type="radio" name="q14" value="C"> i<br>
+
+    <p>15. The value of (a × b) · c is called:</p>
+    <input type="radio" name="q15" value="A"> Scalar triple product<br>
+    <input type="radio" name="q15" value="B"> Vector triple product<br>
+    <input type="radio" name="q15" value="C"> Vector dot product<br>
+
+    <button type="button" onclick="checkAnswersCh10Math()">Submit</button>
+  </form>
+
+  <div id="result-ch10-math"></div>
+</div>
+
+<script>
+function checkAnswersCh10Math() {
+  let score = 0;
+  const answers = {
+    q1: "C",
+    q2: "B",
+    q3: "C",
+    q4: "A",
+    q5: "A",
+    q6: "B",
+    q7: "A",
+    q8: "B",
+    q9: "B",
+    q10: "B",
+    q11: "B",
+    q12: "A",
+    q13: "B",
+    q14: "B",
+    q15: "A"
+  };
+
+  const form = document.forms["quiz-form-ch10-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch10-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch11-math">
+  <h2>Quiz: Three Dimensional Geometry (15 Questions)</h2>
+  <form id="quiz-form-ch11-math">
+
+    <p>1. Direction cosines of a line are:</p>
+    <input type="radio" name="q1" value="A"> Always positive<br>
+    <input type="radio" name="q1" value="B"> Cosines of angles with x, y, z axes<br>
+    <input type="radio" name="q1" value="C"> Sines of angles with axes<br>
+
+    <p>2. The sum of the squares of direction cosines is:</p>
+    <input type="radio" name="q2" value="A"> 0<br>
+    <input type="radio" name="q2" value="B"> 1<br>
+    <input type="radio" name="q2" value="C"> 2<br>
+
+    <p>3. Direction ratios of a vector are:</p>
+    <input type="radio" name="q3" value="A"> Unique<br>
+    <input type="radio" name="q3" value="B"> Not unique<br>
+    <input type="radio" name="q3" value="C"> Always zero<br>
+
+    <p>4. The angle between two lines with direction cosines (l₁, m₁, n₁) and (l₂, m₂, n₂) is given by:</p>
+    <input type="radio" name="q4" value="A"> cosθ = l₁l₂ + m₁m₂ + n₁n₂<br>
+    <input type="radio" name="q4" value="B"> sinθ = l₁l₂ + m₁m₂ + n₁n₂<br>
+    <input type="radio" name="q4" value="C"> tanθ = l₁l₂ + m₁m₂ + n₁n₂<br>
+
+    <p>5. A line passing through (x₁, y₁, z₁) and having direction ratios a, b, c is represented as:</p>
+    <input type="radio" name="q5" value="A"> (x−x₁)/a = (y−y₁)/b = (z−z₁)/c<br>
+    <input type="radio" name="q5" value="B"> (x+x₁)/a = (y+y₁)/b = (z+z₁)/c<br>
+    <input type="radio" name="q5" value="C"> (x·x₁)/a = (y·y₁)/b = (z·z₁)/c<br>
+
+    <p>6. The line x = 1 + 2t, y = 3 − t, z = 4t passes through:</p>
+    <input type="radio" name="q6" value="A"> (0, 0, 0)<br>
+    <input type="radio" name="q6" value="B"> (1, 3, 0)<br>
+    <input type="radio" name="q6" value="C"> (2, 4, 4)<br>
+
+    <p>7. The equation of x-axis in vector form is:</p>
+    <input type="radio" name="q7" value="A"> r = ai<br>
+    <input type="radio" name="q7" value="B"> r = aj + bk<br>
+    <input type="radio" name="q7" value="C"> r = a(i + j)<br>
+
+    <p>8. The angle between two lines is 90° when their dot product is:</p>
+    <input type="radio" name="q8" value="A"> 1<br>
+    <input type="radio" name="q8" value="B"> 0<br>
+    <input type="radio" name="q8" value="C"> -1<br>
+
+    <p>9. Two lines are parallel if their direction ratios are:</p>
+    <input type="radio" name="q9" value="A"> Equal or proportional<br>
+    <input type="radio" name="q9" value="B"> Perpendicular<br>
+    <input type="radio" name="q9" value="C"> Random<br>
+
+    <p>10. Distance between two skew lines is calculated using:</p>
+    <input type="radio" name="q10" value="A"> Dot product<br>
+    <input type="radio" name="q10" value="B"> Cross product<br>
+    <input type="radio" name="q10" value="C"> Scalar triple product<br>
+
+    <p>11. The shortest distance between two parallel lines is:</p>
+    <input type="radio" name="q11" value="A"> 0<br>
+    <input type="radio" name="q11" value="B"> Perpendicular distance<br>
+    <input type="radio" name="q11" value="C"> Any arbitrary value<br>
+
+    <p>12. A plane can be represented as:</p>
+    <input type="radio" name="q12" value="A"> ax + by + cz = d<br>
+    <input type="radio" name="q12" value="B"> ax − by − cz = d<br>
+    <input type="radio" name="q12" value="C"> ax · by · cz = d<br>
+
+    <p>13. A plane perpendicular to z-axis has equation:</p>
+    <input type="radio" name="q13" value="A"> z = k<br>
+    <input type="radio" name="q13" value="B"> x = k<br>
+    <input type="radio" name="q13" value="C"> y = k<br>
+
+    <p>14. A line lies in a plane if:</p>
+    <input type="radio" name="q14" value="A"> Line is perpendicular to normal vector of plane<br>
+    <input type="radio" name="q14" value="B"> Line is parallel to x-axis<br>
+    <input type="radio" name="q14" value="C"> Line intersects x-axis<br>
+
+    <p>15. The equation of a plane containing point A(x₁, y₁, z₁) and perpendicular to vector n⃗ = ai + bj + ck is:</p>
+    <input type="radio" name="q15" value="A"> a(x−x₁) + b(y−y₁) + c(z−z₁) = 0<br>
+    <input type="radio" name="q15" value="B"> a(x+x₁) + b(y+y₁) + c(z+z₁) = 0<br>
+    <input type="radio" name="q15" value="C"> a·x + b·y + c·z = x₁y₁z₁<br>
+
+    <button type="button" onclick="checkAnswersCh11Math()">Submit</button>
+  </form>
+
+  <div id="result-ch11-math"></div>
+</div>
+
+<script>
+function checkAnswersCh11Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "A",
+    q5: "A",
+    q6: "B",
+    q7: "A",
+    q8: "B",
+    q9: "A",
+    q10: "C",
+    q11: "B",
+    q12: "A",
+    q13: "A",
+    q14: "A",
+    q15: "A"
+  };
+
+  const form = document.forms["quiz-form-ch11-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch11-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch12-math">
+  <h2>Quiz: Linear Programming (15 Questions)</h2>
+  <form id="quiz-form-ch12-math">
+
+    <p>1. Linear programming is used to:</p>
+    <input type="radio" name="q1" value="A"> Solve differential equations<br>
+    <input type="radio" name="q1" value="B"> Maximize or minimize a linear function<br>
+    <input type="radio" name="q1" value="C"> Compute limits<br>
+
+    <p>2. The function to be maximized or minimized in an LPP is called:</p>
+    <input type="radio" name="q2" value="A"> Objective function<br>
+    <input type="radio" name="q2" value="B"> Inequality<br>
+    <input type="radio" name="q2" value="C"> Constraint<br>
+
+    <p>3. The inequalities in an LPP are called:</p>
+    <input type="radio" name="q3" value="A"> Equations<br>
+    <input type="radio" name="q3" value="B"> Objective functions<br>
+    <input type="radio" name="q3" value="C"> Constraints<br>
+
+    <p>4. The solution set of constraints is known as:</p>
+    <input type="radio" name="q4" value="A"> Polygonal area<br>
+    <input type="radio" name="q4" value="B"> Feasible region<br>
+    <input type="radio" name="q4" value="C"> Objective plane<br>
+
+    <p>5. The feasible region of a linear programming problem is always:</p>
+    <input type="radio" name="q5" value="A"> A straight line<br>
+    <input type="radio" name="q5" value="B"> A triangle<br>
+    <input type="radio" name="q5" value="C"> A convex set<br>
+
+    <p>6. The optimal value of the objective function occurs at:</p>
+    <input type="radio" name="q6" value="A"> Any point<br>
+    <input type="radio" name="q6" value="B"> Corner point of feasible region<br>
+    <input type="radio" name="q6" value="C"> Midpoint<br>
+
+    <p>7. Which method is used for solving LPP graphically?</p>
+    <input type="radio" name="q7" value="A"> Newton’s method<br>
+    <input type="radio" name="q7" value="B"> Corner point method<br>
+    <input type="radio" name="q7" value="C"> Integration method<br>
+
+    <p>8. If feasible region is unbounded, then:</p>
+    <input type="radio" name="q8" value="A"> Minimum does not exist<br>
+    <input type="radio" name="q8" value="B"> Maximum does not exist<br>
+    <input type="radio" name="q8" value="C"> Check values at corner points only<br>
+
+    <p>9. LPP is applicable when:</p>
+    <input type="radio" name="q9" value="A"> Objective and constraints are linear<br>
+    <input type="radio" name="q9" value="B"> Only objective is linear<br>
+    <input type="radio" name="q9" value="C"> Constraints are quadratic<br>
+
+    <p>10. In graphical method of LPP, maximum number of decision variables allowed is:</p>
+    <input type="radio" name="q10" value="A"> 1<br>
+    <input type="radio" name="q10" value="B"> 2<br>
+    <input type="radio" name="q10" value="C"> 3<br>
+
+    <p>11. A solution that satisfies all constraints is called:</p>
+    <input type="radio" name="q11" value="A"> Optimal solution<br>
+    <input type="radio" name="q11" value="B"> Feasible solution<br>
+    <input type="radio" name="q11" value="C"> Boundary point<br>
+
+    <p>12. What is not a possible outcome of a linear programming problem?</p>
+    <input type="radio" name="q12" value="A"> Unique solution<br>
+    <input type="radio" name="q12" value="B"> Multiple solutions<br>
+    <input type="radio" name="q12" value="C"> Complex solution<br>
+
+    <p>13. If all constraints are satisfied but not the objective function, then solution is:</p>
+    <input type="radio" name="q13" value="A"> Infeasible<br>
+    <input type="radio" name="q13" value="B"> Feasible<br>
+    <input type="radio" name="q13" value="C"> Optimal<br>
+
+    <p>14. LPP problems are used in:</p>
+    <input type="radio" name="q14" value="A"> Business and economics<br>
+    <input type="radio" name="q14" value="B"> Astronomy<br>
+    <input type="radio" name="q14" value="C"> Art<br>
+
+    <p>15. Which of the following is not a constraint?</p>
+    <input type="radio" name="q15" value="A"> x ≥ 0<br>
+    <input type="radio" name="q15" value="B"> Max Z = 3x + 4y<br>
+    <input type="radio" name="q15" value="C"> x + y ≤ 20<br>
+
+    <button type="button" onclick="checkAnswersCh12Math()">Submit</button>
+  </form>
+
+  <div id="result-ch12-math"></div>
+</div>
+
+<script>
+function checkAnswersCh12Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "A",
+    q3: "C",
+    q4: "B",
+    q5: "C",
+    q6: "B",
+    q7: "B",
+    q8: "B",
+    q9: "A",
+    q10: "B",
+    q11: "B",
+    q12: "C",
+    q13: "B",
+    q14: "A",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form-ch12-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch12-math", score, wrongAnswers, answers, form);
+}
+</script>
+<div id="quiz-container-ch13-math">
+  <h2>Quiz: Probability (15 Questions)</h2>
+  <form id="quiz-form-ch13-math">
+
+    <p>1. If A and B are two independent events, then P(A ∩ B) =</p>
+    <input type="radio" name="q1" value="A"> P(A) + P(B)<br>
+    <input type="radio" name="q1" value="B"> P(A) × P(B)<br>
+    <input type="radio" name="q1" value="C"> P(A) - P(B)<br>
+
+    <p>2. The probability of an event lies between:</p>
+    <input type="radio" name="q2" value="A"> 0 and ∞<br>
+    <input type="radio" name="q2" value="B"> -1 and 1<br>
+    <input type="radio" name="q2" value="C"> 0 and 1<br>
+
+    <p>3. If P(A) = 0.3, P(B) = 0.4 and A, B are mutually exclusive, then P(A ∪ B) =</p>
+    <input type="radio" name="q3" value="A"> 0.7<br>
+    <input type="radio" name="q3" value="B"> 0.1<br>
+    <input type="radio" name="q3" value="C"> 0.12<br>
+
+    <p>4. If A and B are independent, then A<sup>c</sup> and B are:</p>
+    <input type="radio" name="q4" value="A"> Not related<br>
+    <input type="radio" name="q4" value="B"> Also independent<br>
+    <input type="radio" name="q4" value="C"> Mutually exclusive<br>
+
+    <p>5. Bayes’ Theorem is used for:</p>
+    <input type="radio" name="q5" value="A"> Finding conditional probability<br>
+    <input type="radio" name="q5" value="B"> Calculating mean<br>
+    <input type="radio" name="q5" value="C"> Probability of mutually exclusive events<br>
+
+    <p>6. P(A ∪ B) =</p>
+    <input type="radio" name="q6" value="A"> P(A) + P(B)<br>
+    <input type="radio" name="q6" value="B"> P(A) + P(B) - P(A ∩ B)<br>
+    <input type="radio" name="q6" value="C"> P(A) - P(B)<br>
+
+    <p>7. Events which cannot occur together are called:</p>
+    <input type="radio" name="q7" value="A"> Exhaustive events<br>
+    <input type="radio" name="q7" value="B"> Mutually exclusive events<br>
+    <input type="radio" name="q7" value="C"> Independent events<br>
+
+    <p>8. If A and B are independent, then P(A|B) =</p>
+    <input type="radio" name="q8" value="A"> P(A)/P(B)<br>
+    <input type="radio" name="q8" value="B"> P(B)<br>
+    <input type="radio" name="q8" value="C"> P(A)<br>
+
+    <p>9. If two events are mutually exclusive, then P(A ∩ B) =</p>
+    <input type="radio" name="q9" value="A"> P(A) + P(B)<br>
+    <input type="radio" name="q9" value="B"> 0<br>
+    <input type="radio" name="q9" value="C"> 1<br>
+
+    <p>10. The total probability of sample space is:</p>
+    <input type="radio" name="q10" value="A"> 0<br>
+    <input type="radio" name="q10" value="B"> 1<br>
+    <input type="radio" name="q10" value="C"> 2<br>
+
+    <p>11. Conditional probability is written as:</p>
+    <input type="radio" name="q11" value="A"> P(A ∩ B)<br>
+    <input type="radio" name="q11" value="B"> P(A|B)<br>
+    <input type="radio" name="q11" value="C"> P(B ∩ A)<br>
+
+    <p>12. If A and B are independent, then P(A ∩ B<sup>c</sup>) =</p>
+    <input type="radio" name="q12" value="A"> P(A) - P(B)<br>
+    <input type="radio" name="q12" value="B"> P(A) × P(B<sup>c</sup>)<br>
+    <input type="radio" name="q12" value="C"> P(B)<br>
+
+    <p>13. What is the probability of a sure event?</p>
+    <input type="radio" name="q13" value="A"> 1<br>
+    <input type="radio" name="q13" value="B"> 0.5<br>
+    <input type="radio" name="q13" value="C"> 0<br>
+
+    <p>14. A fair die is rolled. What is the probability of getting a number less than 5?</p>
+    <input type="radio" name="q14" value="A"> 1/2<br>
+    <input type="radio" name="q14" value="B"> 2/3<br>
+    <input type="radio" name="q14" value="C"> 5/6<br>
+
+    <p>15. The complement of an event A is:</p>
+    <input type="radio" name="q15" value="A"> A itself<br>
+    <input type="radio" name="q15" value="B"> Sample space<br>
+    <input type="radio" name="q15" value="C"> A<sup>c</sup><br>
+
+    <button type="button" onclick="checkAnswersCh13Math()">Submit</button>
+  </form>
+
+  <div id="result-ch13-math"></div>
+</div>
+
+<script>
+function checkAnswersCh13Math() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "C",
+    q3: "A",
+    q4: "B",
+    q5: "A",
+    q6: "B",
+    q7: "B",
+    q8: "C",
+    q9: "B",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "A",
+    q14: "B",
+    q15: "C"
+  };
+
+  const form = document.forms["quiz-form-ch13-math"];
+  let wrongAnswers = [];
+  for (let i = 1; i <= 15; i++) {
+    const qKey = `q${i}`;
+    const userAnswer = form[qKey].value;
+    if (userAnswer === answers[qKey]) {
+      score++;
+    } else {
+      wrongAnswers.push(i);
+    }
+  }
+
+  renderQuizResult("result-ch13-math", score, wrongAnswers, answers, form);
+}
+</script>
+
+
+
+</div>
+</body>
+</html>

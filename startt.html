@@ -1,0 +1,1082 @@
+<html>
+<head>
+ <meta charset="UTF-8">
+<title>EduHub</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      color: #2c3e50;
+      scroll-behavior: smooth;
+      padding-top: 90px;
+    }
+
+    .nav {
+      background-color: #2c3e50;
+      border-radius: 16px;
+      padding: 10px 24px;
+      margin: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      position: fixed;
+  top: 0;
+  left: 0;
+  width: 96%;
+  z-index: 1000;
+  transition: background-color 0.3s, opacity 0.3s;
+  opacity: 1;
+  min-height: 65px;
+  height: 65px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .nav a:hover {
+      background-color: #3498db;
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+    }
+
+    .log{
+      background-color: #3498db;
+      color: #fff;
+      font-weight: bold;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 10px;
+    }
+
+ul li{
+list-style-type:none;
+}
+a{
+text-decoration:none;
+color:black;
+}
+a:hover{
+text-decoration:underline black;
+color:blue;
+}
+
+    .log:hover {
+      background-color: #2980b9;
+      transform: translateY(-4px);
+    }
+
+
+section {
+      margin: 40px 20px;
+      padding: 30px;
+      border-radius: 20px;
+      background-color: #ffffff;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    }
+
+
+    h2,
+    h1 {
+      color: #2c3e50;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .phy,
+    .markspred {
+      background-color: #d5dbdb;
+      padding: 25px;
+      margin-top: 20px;
+      border-radius: 20px;
+      transition: 0.3s ease;
+    }
+
+    .phy:hover,
+    .markspred:hover {
+      background-color: #ecf0f1;
+      transform: translateY(-8px);
+    }
+    .features-container {
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .feature-box {
+      background-color: #ecf0f1;
+      border-radius: 12px;
+      padding: 20px;
+      width: 280px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .feature-text {
+      font-size: 18px;
+      font-weight: bold;
+      color: #444;
+    }
+    .login-section {
+      background-color: #ecf0f1;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+    .login-section h2 {
+      color: #2c3e50;
+      font-size: 26px;
+    }
+    .login-section input,
+    .login-section select {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      width: 100%;
+      margin-top: 10px;
+    }
+    .login-section button {
+      background-color: #e74c3c;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 10px;
+      margin-top: 20px;
+      border: none;
+    }
+
+    .login-section button:hover {
+      background-color: #c0392b;
+    }
+    .error-message {
+      color: #e74c3c;
+      font-size: 12px;
+      margin-top: 4px;
+      display: none;
+    }
+    .login-section input.error,
+    .login-section select.error {
+      border-color: #e74c3c !important;
+      background-color: #fde8e8;
+    }
+    .login-section input.valid,
+    .login-section select.valid {
+      border-color: #27ae60 !important;
+      background-color: #e8f8f0;
+    }
+    .form-toggle {
+      text-align: center;
+      margin-top: 15px;
+      color: #666;
+    }
+    .form-toggle a {
+      color: #3498db;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .form-toggle a:hover {
+      text-decoration: underline;
+    }
+    #login-form button {
+      background-color: #27ae60;
+    }
+    #login-form button:hover {
+      background-color: #219a52;
+    }
+	.why-us-section {
+margin-top: 40px;
+}
+.why-us-title {
+font-size: 36px;
+color: #007BFF;
+font-weight: bold;
+}
+.why-us-title span {
+text-decoration: underline;
+}
+.features-container {
+margin-top: 30px;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 20px;
+justify-items: center;
+}
+.feature-box {
+background-color: #F2F2F2;
+padding: 20px;
+border-radius: 10px;
+display: flex;
+align-items: center;
+gap: 15px;
+width: 350px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+.feature-icon {
+width: 30px;
+height: 30px;
+}
+.feature-text {
+font-size: 18px;
+color: #000;
+}
+.feature-icon:hover{
+background-color: #fff8dc;
+transform: translateY(-8px);
+}
+.feature-box:hover{
+background-color: #fff8dc;
+transform: translateY(-8px);
+}
+.cardd:hover{
+    transform: translateY(-8px);
+}
+.container{
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    .subject {
+      width: 30%;
+      min-width: 300px;
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .subject h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    .subject iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+      border-radius: 4px;
+    }
+    @media (max-width:900px) {
+      .container {flex-direction: column; align-items: center;}
+      .subject {width: 90%;}
+    }
+    .logo{
+        border-radius:50%;
+        float:left;
+        padding:4px;
+        height: 50px !important;
+  width: 50px !important;
+    }
+    
+.tit{
+    float:left;
+    padding:10px;
+    font-size:22px;
+    color: white;
+    font-weight: bold;
+    line-height: 50px;
+}
+.notes-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.phy:hover .notes-content {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+.nav.scrolled {
+  opacity: 0.85;
+  background-color: #ff69b4e6;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+@media (max-width: 1000px) {
+  .explore-cards-row {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
+.explore-cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+.cardd {
+  width: 300px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  overflow: hidden;
+  margin-bottom: 24px;
+  transition: transform 0.2s;
+}
+.cardd img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.cardd:hover {
+  transform: translateY(-8px);
+}
+</style>
+</head>
+<body>
+<div class="nav">
+<div style="display: flex; align-items: center; gap: 10px;">
+  <img src="https://sanehaproject.shop/logoo.png" class="logo" height="50px" width="50px">
+  <strong><p class="tit">EduHub</p></strong>
+</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#physics">Physics</a>
+      <a href="#chemistry">Chemistry</a>
+      <a href="#mathematics">Math</a>
+      <a href="#marks">Marks Prediction</a>
+      <a href="#login"><button class="log">Login / Sign Up</button></a>
+    </div>
+  </div>
+  <section style="padding: 50px; background-color: #f9f9ff; border-radius: 20px; margin: 40px;">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px;">
+    <div style="flex: 1; min-width: 300px; max-width: 500px;">
+      <h1 style="color: #3b5bfd; font-size: 32px;">Your Class 12 Career Companion</h1>
+      <p style="font-size: 18px; color: #555; margin: 20px 0;">
+        Plan your future confidently with guidance, notes, and career insights — all powered by EduHub!
+      </p>
+
+      <div style="display: flex; background: #fff; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow: hidden; max-width: 500px;">
+        <input type="text" placeholder="Search career options, colleges..." 
+               style="padding: 15px 20px; border: none; outline: none; flex: 1; font-size: 16px;" />
+        <button style="background-color: #3b5bfd; color: white; padding: 15px 25px; border: none; font-weight: bold; cursor: pointer;">
+          Explore →
+        </button>
+      </div>
+
+      <div style="margin-top: 20px;">
+        <h3 style="color: #3b5bfd;">Popular Searches</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+          <span style="background-color: #eef1ff; border-radius: 15px; padding: 6px 14px; font-size: 14px; color: #3b5bfd;"><a href="#marks">Class 12 Sample Papers</a></span>
+          <span style="background-color: #eef1ff; border-radius: 15px; padding: 6px 14px; font-size: 14px; color: #3b5bfd;"><a href="#physics">PCM Notes</a></span>
+        </div>
+      </div>
+    </div>
+    <div style="flex: 1; min-width: 600px; text-align: center;">
+      <img src="https://www.shrine.org.au/sites/default/files/2020-08/SI015775_0.jpg?width=2048" style="width: 100%; max-width: 900px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);" />
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="phy" id="about">
+    <h2>About Us</h2>
+    <p>EduHub is designed to help Class 12 Non-Medical students excel with structured notes, personal guidance, and quality resources in Physics, Chemistry & Math. Whether it’s boards or competitive exams, we’re here for you!</p>
+  About EduHub</b></center><br>
+EduHub is a comprehensive online learning platform created especially for Class 12 Non-Medical students. Our goal is to provide affordable, high-quality education that helps students succeed in Physics, Chemistry, and Mathematics.
+<br>We understand the pressure students face in board exam preparation, so we built this platform to make learning simpler, smarter, and stress-free.
+<br>💡 What We Offer:<br>📘 Handwritten-Style Notes Chapter-wise, detailed, and easy-to-revise notes that feel like learning from your own notebook.
+<br>🎥 Video Lectures Concept-based, step-by-step video explanations for every chapter, helping visual learners grasp tough topics easily.
+
+<br>Students preparing for CBSE board exams<br>Learners looking for structured, self-paced revision
+
+<br>🔗 Join Us
+</p>
+  </section>
+  <div class="why-us-section">
+<div class="why-us-title"><span>Why us?</span></div>
+<div class="features-container">
+<div class="feature-box">
+<img class="feature-icon" src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="Exam Prediction">
+<div class="feature-text">Exam Prediction</div>
+</div>
+<div class="feature-box">
+<img class="feature-icon" src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="Handwritten Notes">
+<div class="feature-text">Handwritten-style Notes</div>
+</div>
+<div class="feature-box">
+<img class="feature-icon" src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Concept Clarity">
+<div class="feature-text">Concept Clarity</div>
+</div>
+<div class="feature-box">
+<img class="feature-icon" src="https://cdn-icons-png.flaticon.com/512/2550/2550211.png" alt="Quick Revision">
+<div class="feature-text">Quick Revision Material</div>
+</div>
+<div class="feature-box">
+<img class="feature-icon" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Boards + Competitive">
+<div class="feature-text">Boards + Competitive Focus</div>
+</div>
+</div>
+</div>
+<section style="padding: 40px; background: #fff0f5;">
+  <h2 style="text-align: center; font-size: 32px; color: #e91e63; margin-bottom: 30px;">Explore Our Subjects</h2>
+  <div class="explore-cards-row">
+    <div class="cardd">
+      <img src="https://sanehaproject.shop/physics.png" alt="Physics">
+      <div style="padding: 20px;">
+        <h3 style="color: #3f51b5;">Physics</h3>
+        <ul style="padding-left: 20px; color: #333;">
+          <li>📒 Handwritten Notes</li>
+          <li>📝 Sample Papers</li>
+          <li>🎥 Video Lectures</li>
+          <li>📚 Previous Year Papers</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cardd">
+      <img src="https://sanehaproject.shop/chemistry.png" alt="Chemistry">
+      <div style="padding: 20px;">
+        <h3 style="color: #009688;">Chemistry</h3>
+        <ul style="padding-left: 20px; color: #333;">
+          <li>📒 Handwritten Notes</li>
+          <li>📝 Sample Papers</li>
+          <li>🎥 Video Lectures</li>
+          <li>📚 Previous Year Papers</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cardd">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs2TinGx2v1ubBri3CL5rpzl0b7Z-tKWLZnQ&s" alt="Mathematics">
+      <div style="padding: 20px;">
+        <h3 style="color: #ff9800;">Mathematics</h3>
+        <ul style="padding-left: 20px; color: #333;">
+          <li>📒 Handwritten Notes</li>
+          <li>📝 Sample Papers</li>
+          <li>🎥 Video Lectures</li>
+          <li>📚 Previous Year Papers</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section id="physics">
+       <div class="phy">
+  <h2 class="notes-title">📘 Physics Notes</h2>
+  <div class="notes-content">
+   
+      <ul>
+        <li><a href="#">Chapter 1 – Electric Charges and Fields</a></li>
+<ol>
+  <li><a href="https://drive.google.com/file/d/1NA6ugl2z76sq99xytd_TiePu91U1jW_R/view">Notes 1</a></li>
+   <li><a href="https://drive.google.com/file/d/1_c4VhhtuymWo0Esf2fCyaPBe5q_dDsGi/view">Notes 2</a></li>
+</ol>
+<li><a href="#">Chapter 2 – Electrostatic Potential and Capacitance</a></li>
+<ol>
+  <li><a href="https://drive.google.com/file/d/1NKSu7xRHupIPLy-VXgmxvukzSzhyQkyR/view">Notes 1</a></li>
+   <li><a href="https://drive.google.com/file/d/1aWtNx2bc3Zokckc2zo3YjCEj2fx_-IJn/view">Notes 2</a></li>
+</ol>
+<li><a href="#">Chapter 3 – Current Electricity</a></li>
+<ol>
+  <li><a href="https://drive.google.com/file/d/1NKupP-g2uEZhd6NDhhSVBwUHJmuR2gGP/view">Notes 1</a></li>
+   <li><a href="https://drive.google.com/file/d/1_fnaNrLncaKHPe2dj3hDV3XgPODuLpHo/view">Notes 2</a></li>
+</ol>
+<li><a href="https://drive.google.com/file/d/1_cHr-3kNaldC-k5ZYj3JztrOOl-Fu8Wg/view">Chapter 4 – Moving Charges and Magnetism</a></li>
+
+<li><a href="https://drive.google.com/file/d/1apCYtkL4jImyKTCCCjlxucDxCwgY2tUT/view">Chapter 5 – Magnetism and Matter</a></li>
+
+<li><a href="https://drive.google.com/file/d/1asxnN5V1HXEPrbxKc8Qyf4iY4BvIP3wv/view">Chapter 6 – Electromagnetic Induction</a></li>
+
+<li><a href="https://drive.google.com/file/d/1d7rCvwxC_u6pULtQj_QXw0QF2R_hNyMP/view">Chapter 7 – Alternating Current</a></li>
+
+<li><a href="https://drive.google.com/file/d/1dQljUdjc_5vsDdkxhCPswQKf4vDF517E/view">Chapter 8 – Electromagnetic Waves</a></li>
+
+<li><a href="https://drive.google.com/file/d/1dLbauFAwN6PqiBG5N3u5AMU1N69v58eN/view">Chapter 9 – Ray Optics and Optical Instruments</a></li>
+
+<li><a href="https://drive.google.com/file/d/1d6qhQnPCfRvtSSjOH5UCTo-q07TShw0M/view">Chapter 10 – Wave Optics</a></li>
+
+<li><a href="https://drive.google.com/file/d/1dS78KNHXO6I5ZQToBKEbUibYspO3nr5Y/view">Chapter 11 – Dual Nature of Radiation and Matter</a></li>
+
+<li><a href="https://drive.google.com/file/d/1dA_fpP95g49ZG8HT_sgogbdVZqxK2Uyt/view">Chapter 12 – Atoms</a></li>
+
+<li><a href="https://drive.google.com/file/d/1dLD9Ip9KeERjX_Zk_PNJjPknKnL6cVIX/view">Chapter 13 – Nuclei</a></li>
+
+
+<li><a href="https://drive.google.com/file/d/1dIo5VbMSzcZSAqPIi2_Dh7i-wJHEI7tD/view">Chapter 14 – Semiconductor Electronics</a></li>
+
+        
+      </ul>
+    </div>
+  </section>
+ <center> <a href="quiz.html"><button style="height:60px;width:500px;font-size:30px;background-color:pink;color:white;border-radius:20px">Click to attempt a quiz session</button></a></center>
+
+  <section id="chemistry">
+    
+    <div class="phy">
+        <h2 class="notes-title">📘 Chemistry Notes</h2>
+  <div class="notes-content">
+      <ul>
+  <li><a href="https://drive.google.com/file/d/1V6ykEq96Ooq3O5uu60MeZ5g7gvPzUQ_0/view">Chapter 1 – The Solid State</a></li>
+<li><a href="https://drive.google.com/file/d/1o99NYqYGvdi1WkI2SnwB8Gwk0XLq6gf3/view">Chapter 2 – Solutions</a></li>
+<li><a href="https://drive.google.com/file/d/1xHwLa65d3tDeqkKGyekmxazsDdV-qmZd/view">Chapter 3 – Electrochemistry</a></li>      
+		<li><a href="https://drive.google.com/file/d/10i1Y6AcaVL4elfqaJ7qXDGIJTZymJgsm/view">Chapter 4 – Chemical Kinetics</a></li>
+<li><a href="https://drive.google.com/file/d/12ToLcmW0w_EVCOetuSnNnf0YDk6ugDGK/view">Chapter 5 – Surface Chemistry</a></li>
+<li><a href="https://drive.google.com/file/d/1LWtfNWApvg_6DkaI6EvBtAS2qBFTQ3U5/view">Chapter 6 – The p-Block Element</a></li>
+<li><a href="https://drive.google.com/file/d/1h4IMMQD5M2xGVJYKpqjMZ5c4cbFY05DB/view">Chapter 7 – The d- and f-Block Element</a></li>
+<li><a href="https://drive.google.com/file/d/1vdHvlM2bxAFIYvU6uoU-sSn0p0tEsh8t/view">Chapter 8 – Coordination Compounds</a></li>
+<li><a href="https://drive.google.com/file/d/13Ez2fE9tfq77UwK0fnI9pz3Fiu8xiund/view">Chapter 9 – Haloalkanes and Haloarenes</a></li>
+<li><a href="https://drive.google.com/file/d/17aZfaIov_D6FC55LxmxkD5eG6RCAx1RC/view">Chapter 10 – Alcohols, Phenols and Ethers</a></li>
+<li><a href="#">Chapter 11 – Aldehydes, Ketones and Carboxylic Acids</a></li>
+<li><a href="https://drive.google.com/file/d/1DKa5yxWnKNujun1gZqF5a3Qt7LE655zD/view">Chapter 12 – Organic Compounds Containing Nitrogen</a></li>
+<li><a href="https://drive.google.com/file/d/1tmzlXSXvDrII3cSuxAGFC7sDLRtMILX1/view">Chapter 13 – Biomolecules</a></li>
+
+
+      </ul>
+    </div>
+  </section>
+<center> <a href="quizchem.html"><button style="height:60px;width:500px;font-size:30px;background-color:pink;color:white;border-radius:20px">Click to attempt a quiz session</button></a></center>
+
+  <section id="mathematics">
+    
+    <div class="phy">
+        <h2 class="notes-title">📘 Mathematics Notes</h2>
+  <div class="notes-content">
+      <ul>
+        <li><a href="https://drive.google.com/file/d/11w0VHtru1xIXigLIDP0T_LPb6ETm3jiH/view">Chapter 1 – Relations and Functions</a></li>
+<li><a href="https://drive.google.com/file/d/15JytlbNtNUqeBIUAFcCjRX3l5aJqJcVc/view">Chapter 2 – Inverse Trigonometric Functions</a></li>
+<li><a href="https://drive.google.com/file/d/1RG-j4riSu7DlSMuq8bI6QwlCUOylDwPv/view">Chapter 3 – Matrices</a></li>
+<li><a href="https://drive.google.com/file/d/1xK2BYv4c2urlJoGWnlw0in03uiSRt3Ft/view">Chapter 4 – Determinants</a></li>
+<li><a href="https://drive.google.com/file/d/12kTP3OSdQm_xaMh1wheK0OQdUbksED4e/view">Chapter 5 – Continuity and Differentiability</a></li>
+<li><a href="https://drive.google.com/file/d/1ZoMrY297iJl-cPtw9bfnYRSxGkSBLIk5/view">Chapter 6 – Applications of Derivatives</a></li>
+<li><a href="https://drive.google.com/file/d/1OZ6sRIPsHewZLYoiyaB2t5zpccPuQzaT/view">Chapter 7 – Integrals</a></li>
+<li><a href="https://drive.google.com/file/d/1mUslOCyGREaYCX1wn5EuRgTI5ozF-5c0/view">Chapter 8 – Applications of Integrals</a></li>
+<li><a href="https://drive.google.com/file/d/1c79TPGNzt5Qxw_4J9cKNho85UefbYkbS/view">Chapter 9 – Differential Equations</a></li>
+<li><a href="https://drive.google.com/file/d/12xpC-6UsUMld8fNQigLxYZ0FFU2bZ5IZ/view">Chapter 10 – Vector Algebra</a></li>
+<li><a href="https://drive.google.com/file/d/1NCJfaffFR3ZEsmXFLeUfocW3NWA6GeBm/view">Chapter 11 – Three Dimensional Geometry</a></li>
+<li><a href="https://drive.google.com/file/d/1ggnmH4wR2OlPqRy15JJikMvaidM7Uir_/view">Chapter 12 – Linear Programming</a></li>
+<li><a href="https://drive.google.com/file/d/1GNIiqx44oM92fENG3VnaJQcRQ6AnRSKi/view">Chapter 13 – Probability</a></li>
+      </ul>
+    </div>
+  </section>
+  <center> <a href="quizmath.html"><button style="height:60px;width:500px;font-size:30px;background-color:pink;color:white;border-radius:20px">Click to attempt a quiz session</button></a></center>
+
+<h1>Magnet Brains Class 12 – Full Playlists</h1>
+
+  <div class="container">
+
+    <div class="subject">
+      <h2>Physics</h2>
+      <iframe src="https://www.youtube.com/embed/videoseries?list=PLVLoWQFkZbhV-wpC6Z6bUWz9m3itDKmYe" allowfullscreen></iframe>
+    
+    </div>
+
+    <div class="subject">
+      <h2>Chemistry</h2>
+      <iframe src="https://www.youtube.com/embed/videoseries?list=PLVLoWQFkZbhUyarWpupjUm7hluKISYj58" allowfullscreen></iframe>
+    
+    </div>
+
+    <div class="subject">
+      <h2>Mathematics</h2>
+      <iframe src="https://www.youtube.com/embed/videoseries?list=PLVLoWQFkZbhU5r5DlfxPc3gKw-QLLAvLn" allowfullscreen></iframe>
+      
+    </div>
+
+  </div>
+
+  </div>
+  <section id="marks">
+    <div class="phy">
+        <h2 class="notes-title">📘 Marks Prediction and Sample Paper</h2>
+  <div class="notes-content">
+      <ul>
+        <li><a href="#">🧮 2025 Marks Prediction Tool </a></li>
+        <center> <a href="predict-marks.html"><button style="height:60px;width:500px;font-size:30px;background-color:pink;color:white;border-radius:20px">Predict your marks</button></a></center>
+
+<li><a href="#">📘 Strategy Guide: How to Predict Your Board Marks</a></li>
+<br><b>🔹 CBSE Sample Papers – Last 6 Years</b>
+<li><a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Physics-SQP.pdf&ved=2ahUKEwj02tq2psGOAxX6TWcHHWsqMpwQFnoECBkQAQ&usg=AOvVaw13AGNzPxnzeOBKp6rO8O15">2024 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Chemistry-SQP.pdf">2024 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2024_25/Maths-SQP.pdf">2024 CBSE Official Sample Paper-Mathematics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Physics-SQP.pdf">2023 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Chemistry-SQP.pdf&ved=2ahUKEwiP1P_3p8GOAxWVSmwGHZ9zMRsQFnoECBYQAQ&usg=AOvVaw00v9avHTB6MX2YPRb1jdCE">2023 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2023_24/Maths-SQP.pdf">2023 CBSE Official Sample Paper-Mathematics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Physics-SQP.pdf">2022 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Chemistry-SQP.pdf">2022 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2022_23/Maths-SQP.pdf">2022 CBSE Official Sample Paper-Mathematics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2021_22/Physics-SQP.pdf">2021 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2021_22/Chemistry-SQP.pdf">2021 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2021_22/Maths-SQP.pdf">2021 CBSE Official Sample Paper-Mathematics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2020_21/Physics-SQP.pdf">2020 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2020_21/Chemistry-SQP.pdf">2020 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2020_21/Mizo-SQP.pdf">2020 CBSE Official Sample Paper-Mathematics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Physics_SQP.pdf">2019 CBSE Official Sample Paper-Physics</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Chemistry_SQP.pdf">2019 CBSE Official Sample Paper-Chemistry</a></li>
+<li><a href="https://cbseacademic.nic.in/web_material/SQP/ClassXII_2019_20/Mathematics_SQP.pdf">2019 CBSE Official Sample Paper-Mathematics</a></li>
+
+      </ul>
+    </div>
+  </section>
+  <!<div id="motivation-dynamic">
+<section id="motivation-corner" style="background-color: #fff6e5; padding: 40px; font-family: 'Segoe UI', sans-serif;">
+  <h2 style="text-align: center; font-size: 32px; color: #ff6600; margin-bottom: 20px;">📌 Motivation Corner</h2>
+  
+  <div style="max-width: 800px; margin: auto; background-color: #ffffff; border-radius: 16px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding: 30px;">
+
+    <h3 style="color: #333;">💬 Quote of the Day</h3>
+    <blockquote style="font-size: 22px; color: #444; margin: 10px 0 20px; border-left: 4px solid #ff9900; padding-left: 15px;">
+      "AI is my helper, but learning is my power."
+      <br><span style="font-size: 16px; color: #777;">– EduHub</span>
+    </blockquote>
+    <h3 style="color: #333;">🧠 Today’s Thought</h3>
+    <p style="font-size: 18px; color: #555; margin-bottom: 25px;">
+      I’m not afraid to make mistakes. I fix them, learn from them, and move forward stronger. Every time I get stuck, I ask. Every time I learn, I grow. That’s how I build my future.
+    </p>
+    <h3 style="color: #333;">🚀 Daily Motivation</h3>
+    <ul style="font-size: 18px; color: #444; list-style-type: '✅ '; padding-left: 20px;">
+      <li>🌱 You don’t have to be perfect, just consistent.</li>
+      <li>💡 Keep learning, keep improving.</li>
+      <li>📘 Your journey is your strength.</li>
+    </ul>
+  </div>
+</section>
+<section style="background-color: #e6f7ff; padding: 40px; font-family: 'Segoe UI', sans-serif;">
+  <div style="max-width: 800px; margin: auto; background-color: #ffffff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); padding: 30px;">
+    <h3 style="color: #0d47a1;">💬 Quote of the Day</h3>
+    <blockquote style="font-size: 22px; color: #333; margin: 10px 0 20px; border-left: 4px solid #2196f3; padding-left: 15px;">
+      "You don’t need to be perfect, you just need to be better than yesterday."
+      <br><span style="font-size: 16px; color: #777;">– EduHub</span>
+    </blockquote>
+    <h3 style="color: #0d47a1;">🧠 Today’s Thought</h3>
+    <p style="font-size: 18px; color: #444; margin-bottom: 25px;">
+      Every mistake is a lesson, every challenge is a step forward. Don’t be afraid to try, fail, and try again. Learning takes time—be patient with yourself. Even slow progress is progress.
+    </p>
+    <h3 style="color: #0d47a1;">🌟 Daily Reminders</h3>
+    <ul style="font-size: 18px; color: #444; list-style-type: '✅ '; padding-left: 20px;">
+      <li>📖 Learn at your own pace—but never stop.</li>
+      <li>🤖 Use AI wisely—it’s a helper, not a master.</li>
+      <li>🚶‍♀️ Step by step, you’re building your future.</li>
+    </ul>
+  </div>
+</section>
+<section style="background-color: #fff0f5; padding: 40px; font-family: 'Segoe UI', sans-serif;">
+  <div style="max-width: 800px; margin: auto; background-color: #ffffff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); padding: 30px;">
+    <h3 style="color: #c2185b;">💬 Weekend Quote</h3>
+    <blockquote style="font-size: 22px; color: #444; margin: 10px 0 20px; border-left: 4px solid #f06292; padding-left: 15px;">
+      "The best investment is the one you make in yourself—every single day."
+      <br><span style="font-size: 16px; color: #777;">– EduHub</span>
+    </blockquote>
+    <h3 style="color: #c2185b;">🧠 Weekend Wisdom</h3>
+    <p style="font-size: 18px; color: #555; margin-bottom: 25px;">
+      Use weekends not just to rest, but to reflect. Recharge your energy, review what you’ve learned, and get ready for new beginnings. Your future self will thank you.
+    </p>
+    <h3 style="color: #c2185b;">🌼 Weekend Reminders</h3>
+    <ul style="font-size: 18px; color: #444; list-style-type: '✅ '; padding-left: 20px;">
+      <li>📝 Reflect on your progress this week.</li>
+      <li>📚 Read something new, even for 10 minutes.</li>
+      <li>☕ Take care of yourself. Rest is part of success.</li>
+    </ul>
+  </div>
+</section>
+
+</div>
+  <section id="login">
+    <div class="login-section">
+      <h2 id="form-title">🔐 Join EduHub</h2>
+      
+      <!-- Login Form -->
+      <form id="login-form" style="display: none;">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" placeholder="Enter your email" required />
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required />
+
+        <button type="submit" id="login-btn">🔑 Login</button>
+        
+        <p class="form-toggle">Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+      </form>
+      
+      <!-- Signup Form -->
+      <form id="signup-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="e.g. Saneha Sharma" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="e.g. you@example.com" required />
+
+        <label for="class">Class</label>
+        <select id="class" required>
+          <option value="">Select Class</option>
+          <option value="12">Class 12</option>
+        </select>
+
+        <label for="board">Board</label>
+        <select id="board" required>
+          <option value="">Select Board</option>
+          <option value="CBSE">CBSE</option>
+          <option value="ICSE">ICSE</option>
+          <option value="State">State Board</option>
+        </select>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="e.g. 9876543210" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Create a password" required />
+
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" placeholder="Confirm your password" required />
+
+        <button type="submit">🚀 Submit</button>
+        
+        <p class="form-toggle">Already have an account? <a href="#" id="show-login">Login</a></p>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('signup-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      
+      // Clear previous errors
+      clearErrors();
+      
+      // Validate form
+      let isValid = true;
+      
+      // Name validation
+      const nameInput = document.getElementById('name');
+      const nameValue = nameInput.value.trim();
+      if (nameValue === '') {
+        showError(nameInput, 'Please enter your full name');
+        isValid = false;
+      } else if (nameValue.length < 2) {
+        showError(nameInput, 'Name must be at least 2 characters');
+        isValid = false;
+      } else if (!/^[a-zA-Z\s]+$/.test(nameValue)) {
+        showError(nameInput, 'Name should only contain letters and spaces');
+        isValid = false;
+      }
+      
+      // Email validation
+      const emailInput = document.getElementById('email');
+      const emailValue = emailInput.value.trim();
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (emailValue === '') {
+        showError(emailInput, 'Please enter your email address');
+        isValid = false;
+      } else if (!emailRegex.test(emailValue)) {
+        showError(emailInput, 'Please enter a valid email address');
+        isValid = false;
+      }
+      
+      // Class validation
+      const classInput = document.getElementById('class');
+      if (classInput.value === '') {
+        showError(classInput, 'Please select your class');
+        isValid = false;
+      }
+      
+      // Board validation
+      const boardInput = document.getElementById('board');
+      if (boardInput.value === '') {
+        showError(boardInput, 'Please select your board');
+        isValid = false;
+      }
+      
+      // Phone validation
+      const phoneInput = document.getElementById('phone');
+      const phoneValue = phoneInput.value.trim();
+      const phoneRegex = /^[6-9]\d{9}$/;
+      if (phoneValue === '') {
+        showError(phoneInput, 'Please enter your phone number');
+        isValid = false;
+      } else if (!phoneRegex.test(phoneValue)) {
+        showError(phoneInput, 'Please enter a valid 10-digit phone number');
+        isValid = false;
+      }
+      
+      // Password validation
+      const passwordInput = document.getElementById('password');
+      const passwordValue = passwordInput.value;
+      if (passwordValue === '') {
+        showError(passwordInput, 'Please create a password');
+        isValid = false;
+      } else if (passwordValue.length < 6) {
+        showError(passwordInput, 'Password must be at least 6 characters');
+        isValid = false;
+      }
+      
+      // Confirm password validation
+      const confirmPasswordInput = document.getElementById('confirm-password');
+      const confirmPasswordValue = confirmPasswordInput.value;
+      if (confirmPasswordValue === '') {
+        showError(confirmPasswordInput, 'Please confirm your password');
+        isValid = false;
+      } else if (confirmPasswordValue !== passwordValue) {
+        showError(confirmPasswordInput, 'Passwords do not match');
+        isValid = false;
+      }
+      
+      if (!isValid) {
+        return;
+      }
+      
+      // Check if email already exists
+      const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
+      const emailExists = users.some(u => u.email.toLowerCase() === emailValue.toLowerCase());
+      
+      if (emailExists) {
+        showError(emailInput, 'An account with this email already exists. Please login.');
+        return;
+      }
+      
+      const displayName = nameValue || 'Student';
+      
+      // Create user object
+      const newUser = {
+        name: displayName,
+        email: emailValue,
+        password: passwordValue,
+        class: classInput.value,
+        board: boardInput.value,
+        phone: phoneValue,
+        signupDate: new Date().toISOString()
+      };
+      
+      // Add to users array and store
+      users.push(newUser);
+      localStorage.setItem('eduHubUsers', JSON.stringify(users));
+      
+      // Also store current user session
+      localStorage.setItem('eduHubCurrentUser', JSON.stringify({
+        name: displayName,
+        email: emailValue,
+        class: classInput.value,
+        board: boardInput.value,
+        phone: phoneValue
+      }));
+      
+      alert(`Hello ${displayName}! Welcome to EduHub. Your account has been created successfully!`);
+      
+      // Redirect to dashboard
+      window.location.href = 'dashboard.html';
+    });
+    
+    // Login form handling
+    document.getElementById('login-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      
+      // Clear previous errors
+      clearErrors();
+      
+      // Get form values
+      const loginEmailInput = document.getElementById('login-email');
+      const loginPasswordInput = document.getElementById('login-password');
+      const emailValue = loginEmailInput.value.trim();
+      const passwordValue = loginPasswordInput.value;
+      
+      let isValid = true;
+      
+      // Email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (emailValue === '') {
+        showError(loginEmailInput, 'Please enter your email address');
+        isValid = false;
+      } else if (!emailRegex.test(emailValue)) {
+        showError(loginEmailInput, 'Please enter a valid email address');
+        isValid = false;
+      }
+      
+      // Password validation
+      if (passwordValue === '') {
+        showError(loginPasswordInput, 'Please enter your password');
+        isValid = false;
+      }
+      
+      if (!isValid) {
+        return;
+      }
+      
+      // Get stored users from localStorage
+      const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
+      
+      // Find user with matching email
+      const user = users.find(u => u.email.toLowerCase() === emailValue.toLowerCase());
+      
+      if (!user) {
+        showError(loginEmailInput, 'No account found with this email. Please sign up first.');
+        return;
+      }
+      
+      // Verify password
+      if (user.password !== passwordValue) {
+        showError(loginPasswordInput, 'Incorrect password. Please try again.');
+        return;
+      }
+      
+      // Login successful - store current user session
+      localStorage.setItem('eduHubCurrentUser', JSON.stringify({
+        name: user.name,
+        email: user.email,
+        class: user.class,
+        board: user.board,
+        phone: user.phone
+      }));
+      
+      alert(`Welcome back ${user.name}! Redirecting to your dashboard...`);
+      
+      // Redirect to dashboard
+      window.location.href = 'dashboard.html';
+    });
+    
+    // Toggle between login and signup forms
+    document.getElementById('show-signup').addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('signup-form').style.display = 'block';
+      document.getElementById('login-form').style.display = 'none';
+      document.getElementById('form-title').textContent = '🔐 Join EduHub';
+    });
+    
+    document.getElementById('show-login').addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('signup-form').style.display = 'none';
+      document.getElementById('login-form').style.display = 'block';
+      document.getElementById('form-title').textContent = '🔑 EduHub Login';
+    });
+    
+    // Real-time validation on input blur
+    function setupRealTimeValidation() {
+      const fields = ['name', 'email', 'class', 'board', 'phone'];
+      
+      fields.forEach(fieldId => {
+        const input = document.getElementById(fieldId);
+        input.addEventListener('blur', function() {
+          validateField(this);
+        });
+        input.addEventListener('input', function() {
+          // Remove error state when user starts typing
+          if (this.classList.contains('error')) {
+            clearFieldError(this);
+          }
+        });
+      });
+    }
+    
+    function validateField(input) {
+      const fieldId = input.id;
+      const value = input.value.trim();
+      let isValid = true;
+      let errorMessage = '';
+      
+      switch(fieldId) {
+        case 'name':
+          if (value === '') {
+            errorMessage = 'Please enter your full name';
+            isValid = false;
+          } else if (value.length < 2) {
+            errorMessage = 'Name must be at least 2 characters';
+            isValid = false;
+          } else if (!/^[a-zA-Z\s]+$/.test(value)) {
+            errorMessage = 'Name should only contain letters and spaces';
+            isValid = false;
+          }
+          break;
+        case 'email':
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (value === '') {
+            errorMessage = 'Please enter your email address';
+            isValid = false;
+          } else if (!emailRegex.test(value)) {
+            errorMessage = 'Please enter a valid email address';
+            isValid = false;
+          }
+          break;
+        case 'class':
+          if (value === '') {
+            errorMessage = 'Please select your class';
+            isValid = false;
+          }
+          break;
+        case 'board':
+          if (value === '') {
+            errorMessage = 'Please select your board';
+            isValid = false;
+          }
+          break;
+        case 'phone':
+          const phoneRegex = /^[6-9]\d{9}$/;
+          if (value === '') {
+            errorMessage = 'Please enter your phone number';
+            isValid = false;
+          } else if (!phoneRegex.test(value)) {
+            errorMessage = 'Please enter a valid 10-digit phone number';
+            isValid = false;
+          }
+          break;
+      }
+      
+      if (isValid) {
+        input.classList.remove('error');
+        input.classList.add('valid');
+        removeErrorMessage(input);
+      } else {
+        showError(input, errorMessage);
+      }
+      
+      return isValid;
+    }
+    
+    function showError(input, message) {
+      input.classList.add('error');
+      input.classList.remove('valid');
+      
+      // Remove existing error message
+      let errorDiv = input.nextElementSibling;
+      if (!errorDiv || !errorDiv.classList.contains('error-message')) {
+        errorDiv = document.createElement('div');
+        errorDiv.className = 'error-message';
+        input.parentNode.insertBefore(errorDiv, input.nextSibling);
+      }
+      errorDiv.textContent = message;
+      errorDiv.style.display = 'block';
+    }
+    
+    function clearFieldError(input) {
+      input.classList.remove('error');
+      const errorDiv = input.nextElementSibling;
+      if (errorDiv && errorDiv.classList.contains('error-message')) {
+        errorDiv.style.display = 'none';
+      }
+    }
+    
+    function removeErrorMessage(input) {
+      const errorDiv = input.nextElementSibling;
+      if (errorDiv && errorDiv.classList.contains('error-message')) {
+        errorDiv.style.display = 'none';
+      }
+    }
+    
+    function clearErrors() {
+      const inputs = document.querySelectorAll('.login-section input, .login-section select');
+      inputs.forEach(input => {
+        input.classList.remove('error');
+        input.classList.remove('valid');
+        removeErrorMessage(input);
+      });
+    }
+    
+    // Initialize real-time validation
+    setupRealTimeValidation();
+  </script>
+
+  </body>
+  </html>

@@ -1,0 +1,1805 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+  <title>Electric Charges and Fields Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      padding: 30px;
+    }
+    #quiz-container {
+      max-width: 100%;
+      margin: auto;
+      background-color: #ecf0f1;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    button {
+      background-color: #e74c3c;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 15px;
+    }
+    button:hover {
+      background-color: #c0392b;
+    }
+    #result {
+      font-size: 20px;
+      font-weight: bold;
+      color: #009900;
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="quiz-container">
+<div id="quiz-container-ch1">
+  <h2>Quiz: Electric Charges and Fields (15 Questions)</h2>
+  <form id="quiz-form-ch1">
+    <p>1. What is the SI unit of electric charge?</p>
+    <input type="radio" name="q1" value="A"> Ampere<br>
+    <input type="radio" name="q1" value="C"> Coulomb<br>
+    <input type="radio" name="q1" value="N"> Newton<br>
+    <p>2. Charge of one electron is:</p>
+    <input type="radio" name="q2" value="1.6e-19"> 1.6 × 10⁻¹⁹ C<br>
+    <input type="radio" name="q2" value="3e-19"> 3 × 10⁻¹⁹ C<br>
+    <input type="radio" name="q2" value="9.1e-31"> 9.1 × 10⁻³¹ C<br>
+    <p>3. Which law governs the force between two point charges?</p>
+    <input type="radio" name="q3" value="Ohm"> Ohm's Law<br>
+    <input type="radio" name="q3" value="Coulomb"> Coulomb's Law<br>
+    <input type="radio" name="q3" value="Faraday"> Faraday's Law<br>
+    <p>4. Coulomb’s law is valid only for:</p>
+    <input type="radio" name="q4" value="large"> Large charges<br>
+    <input type="radio" name="q4" value="small"> Small distances<br>
+    <input type="radio" name="q4" value="point"> Point charges<br>
+    <p>5. Electric field is a:</p>
+    <input type="radio" name="q5" value="scalar"> Scalar quantity<br>
+    <input type="radio" name="q5" value="vector"> Vector quantity<br>
+    <input type="radio" name="q5" value="none"> Neither<br>
+    <p>6. SI unit of electric field is:</p>
+    <input type="radio" name="q6" value="V/m"> Volt/meter<br>
+    <input type="radio" name="q6" value="N/C"> Newton/Coulomb<br>
+    <input type="radio" name="q6" value="J/C"> Joule/Coulomb<br>
+    <p>7. Lines of electric field never:</p>
+    <input type="radio" name="q7" value="curve"> Curve<br>
+    <input type="radio" name="q7" value="intersect"> Intersect<br>
+    <input type="radio" name="q7" value="start"> Start at positive charges<br>
+    <p>8. Electric field inside a conductor is:</p>
+    <input type="radio" name="q8" value="nonzero"> Non-zero<br>
+    <input type="radio" name="q8" value="zero"> Zero<br>
+    <input type="radio" name="q8" value="constant"> Constant<br>
+    <p>9. The force between two charges is inversely proportional to:</p>
+    <input type="radio" name="q9" value="r"> r<br>
+    <input type="radio" name="q9" value="r2"> r²<br>
+    <input type="radio" name="q9" value="r3"> r³<br>
+    <p>10. SI unit of permittivity is:</p>
+    <input type="radio" name="q10" value="F/m"> Farad/meter<br>
+    <input type="radio" name="q10" value="N/m"> Newton/meter<br>
+    <input type="radio" name="q10" value="V/m"> Volt/meter<br>
+    <p>11. Value of ε₀ (permittivity of free space) is:</p>
+    <input type="radio" name="q11" value="8.85e-12"> 8.85 × 10⁻¹² C²/N·m²<br>
+    <input type="radio" name="q11" value="9.8"> 9.8 m/s²<br>
+    <input type="radio" name="q11" value="1.6e-19"> 1.6 × 10⁻¹⁹ C<br>
+    <p>12. Superposition principle applies to:</p>
+    <input type="radio" name="q12" value="one"> One charge<br>
+    <input type="radio" name="q12" value="many"> Multiple charges<br>
+    <input type="radio" name="q12" value="none"> Not applicable<br>
+    <p>13. What is quantization of charge?</p>
+    <input type="radio" name="q13" value="any"> Charge can be any value<br>
+    <input type="radio" name="q13" value="discrete"> Charge exists in discrete packets<br>
+    <input type="radio" name="q13" value="continuous"> Charge is continuous<br>
+    <p>14. Electric dipole moment depends on:</p>
+    <input type="radio" name="q14" value="charge"> Charge × distance<br>
+    <input type="radio" name="q14" value="mass"> Mass<br>
+    <input type="radio" name="q14" value="energy"> Energy<br>
+    <p>15. The value of Coulomb's constant k is:</p>
+    <input type="radio" name="q15" value="9e9"> 9 × 10⁹ Nm²/C²<br>
+    <input type="radio" name="q15" value="8.85e-12"> 8.85 × 10⁻¹²<br>
+    <input type="radio" name="q15" value="6.67e-11"> 6.67 × 10⁻¹¹<br>
+
+    <button type="button" onclick="checkAnswersCh1()">Submit</button>
+  </form>
+
+  <div id="result-ch1"></div>
+</div>
+
+<script>
+function getAnswerText(questionName, value) {
+  const radios = document.getElementsByName(questionName);
+  if (!radios || radios.length === 0) return value;
+  for (let i = 0; i < radios.length; i++) {
+    if (radios[i].value === value) {
+      const labelText = radios[i].nextSibling ? radios[i].nextSibling.textContent.trim() : "";
+      return labelText || value;
+    }
+  }
+  return value;
+}
+
+function renderQuizResult(form, answers, resultElementId) {
+  let score = 0;
+  const isArray = Array.isArray(answers);
+  const total = isArray ? answers.length : Object.keys(answers).length;
+  const wrongItems = [];
+
+  for (let i = 1; i <= total; i++) {
+    const name = `q${i}`;
+    const correctValue = isArray ? answers[i - 1] : answers[name];
+    const userValue = form[name] ? form[name].value : "";
+
+    if (userValue === correctValue) {
+      score++;
+    } else {
+      const correctText = getAnswerText(name, correctValue);
+      const selectedText = userValue ? getAnswerText(name, userValue) : "No answer selected";
+      wrongItems.push({ question: i, selected: selectedText, correct: correctText });
+    }
+  }
+
+  let html = `<h3>Your Score: ${score}/${total}</h3>`;
+  if (wrongItems.length) {
+    html += `<h4>Wrong questions</h4><ul>`;
+    wrongItems.forEach(item => {
+      html += `<li>Question ${item.question}: your answer: <strong>${item.selected}</strong> — correct answer: <strong>${item.correct}</strong></li>`;
+    });
+    html += `</ul>`;
+  }
+
+  document.getElementById(resultElementId).innerHTML = html;
+}
+
+function checkAnswersCh1() {
+  const answers = {
+    q1: "C",
+    q2: "1.6e-19",
+    q3: "Coulomb",
+    q4: "point",
+    q5: "vector",
+    q6: "N/C",
+    q7: "intersect",
+    q8: "zero",
+    q9: "r2",
+    q10: "F/m",
+    q11: "8.85e-12",
+    q12: "many",
+    q13: "discrete",
+    q14: "charge",
+    q15: "9e9"
+  };
+  const form = document.getElementById("quiz-form-ch1");
+  renderQuizResult(form, answers, "result-ch1");
+}
+</script>
+
+<!-- Quiz: Electrostatic Potential and Capacitance -->
+<div id="quiz-container-ch2">
+  <h2>Quiz: Electrostatic Potential and Capacitance (15 Questions)</h2>
+  <form id="quiz-form-ch2">
+
+    <p>1. Electrostatic potential at a point is defined as:</p>
+    <input type="radio" name="q1" value="A"> Work done per unit charge in bringing the charge from infinity to that point<br>
+    <input type="radio" name="q1" value="B"> Force per unit charge<br>
+    <input type="radio" name="q1" value="C"> Energy per unit charge<br>
+
+    <p>2. The SI unit of electric potential is:</p>
+    <input type="radio" name="q2" value="A"> Newton<br>
+    <input type="radio" name="q2" value="B"> Joule<br>
+    <input type="radio" name="q2" value="C"> Volt<br>
+
+    <p>3. The electrostatic potential due to a point charge decreases with:</p>
+    <input type="radio" name="q3" value="A"> Square of distance<br>
+    <input type="radio" name="q3" value="B"> Cube of distance<br>
+    <input type="radio" name="q3" value="C"> Inverse of distance<br>
+
+    <p>4. The work done in moving a charge in an equipotential surface is:</p>
+    <input type="radio" name="q4" value="A"> Maximum<br>
+    <input type="radio" name="q4" value="B"> Infinite<br>
+    <input type="radio" name="q4" value="C"> Zero<br>
+
+    <p>5. Potential difference between two points is the work done in:</p>
+    <input type="radio" name="q5" value="A"> Moving unit charge from lower to higher potential<br>
+    <input type="radio" name="q5" value="B"> Moving unit charge from higher to lower potential<br>
+    <input type="radio" name="q5" value="C"> Moving unit charge from one point to another<br>
+
+    <p>6. Unit of capacitance is:</p>
+    <input type="radio" name="q6" value="A"> Farad<br>
+    <input type="radio" name="q6" value="B"> Coulomb<br>
+    <input type="radio" name="q6" value="C"> Volt<br>
+
+    <p>7. Capacitance of a parallel plate capacitor depends on:</p>
+    <input type="radio" name="q7" value="A"> Shape of plates<br>
+    <input type="radio" name="q7" value="B"> Charge on plates<br>
+    <input type="radio" name="q7" value="C"> Distance and area of plates<br>
+
+    <p>8. Capacitance increases with:</p>
+    <input type="radio" name="q8" value="A"> Decreasing plate area<br>
+    <input type="radio" name="q8" value="B"> Increasing plate separation<br>
+    <input type="radio" name="q8" value="C"> Inserting a dielectric<br>
+
+    <p>9. What happens to the capacitance when the dielectric constant increases?</p>
+    <input type="radio" name="q9" value="A"> Decreases<br>
+    <input type="radio" name="q9" value="B"> Remains same<br>
+    <input type="radio" name="q9" value="C"> Increases<br>
+
+    <p>10. Energy stored in a capacitor is:</p>
+    <input type="radio" name="q10" value="A"> ½ CV²<br>
+    <input type="radio" name="q10" value="B"> CV²<br>
+    <input type="radio" name="q10" value="C"> V²/C<br>
+
+    <p>11. The dimension of capacitance is:</p>
+    <input type="radio" name="q11" value="A"> M⁻¹L⁻²T⁴A²<br>
+    <input type="radio" name="q11" value="B"> MLT⁻²<br>
+    <input type="radio" name="q11" value="C"> ML²T⁻²A⁻²<br>
+
+    <p>12. Two capacitors 2 µF and 3 µF are connected in series, equivalent capacitance is:</p>
+    <input type="radio" name="q12" value="A"> 5 µF<br>
+    <input type="radio" name="q12" value="B"> 1.2 µF<br>
+    <input type="radio" name="q12" value="C"> 0.5 µF<br>
+
+    <p>13. The electric field inside a conductor is:</p>
+    <input type="radio" name="q13" value="A"> Infinite<br>
+    <input type="radio" name="q13" value="B"> Constant<br>
+    <input type="radio" name="q13" value="C"> Zero<br>
+
+    <p>14. A capacitor stores energy in the form of:</p>
+    <input type="radio" name="q14" value="A"> Mechanical energy<br>
+    <input type="radio" name="q14" value="B"> Thermal energy<br>
+    <input type="radio" name="q14" value="C"> Electric potential energy<br>
+
+    <p>15. Capacitance of a parallel plate capacitor is directly proportional to:</p>
+    <input type="radio" name="q15" value="A"> Area of plates<br>
+    <input type="radio" name="q15" value="B"> Square of voltage<br>
+    <input type="radio" name="q15" value="C"> Temperature<br>
+
+    <button type="button" onclick="checkAnswersCh2()">Submit</button>
+  </form>
+
+  <div id="result-ch2"></div>
+</div>
+
+<script>
+function checkAnswersCh2() {
+  const answers = {
+    q1: "A",
+    q2: "C",
+    q3: "C",
+    q4: "C",
+    q5: "C",
+    q6: "A",
+    q7: "C",
+    q8: "C",
+    q9: "C",
+    q10: "A",
+    q11: "A",
+    q12: "B",
+    q13: "C",
+    q14: "C",
+    q15: "A"
+  };
+  const form = document.getElementById("quiz-form-ch2");
+  renderQuizResult(form, answers, "result-ch2");
+}
+</script>
+
+<!-- Quiz: Current Electricity -->
+<div id="quiz-container-ch3">
+  <h2>Quiz: Current Electricity (15 Questions)</h2>
+  <form id="quiz-form-ch3">
+
+    <p>1. SI unit of electric current is:</p>
+    <input type="radio" name="q1" value="A"> Volt<br>
+    <input type="radio" name="q1" value="B"> Ampere<br>
+    <input type="radio" name="q1" value="C"> Ohm<br>
+
+    <p>2. Electric current is defined as:</p>
+    <input type="radio" name="q2" value="A"> Rate of flow of charge<br>
+    <input type="radio" name="q2" value="B"> Rate of change of voltage<br>
+    <input type="radio" name="q2" value="C"> Rate of flow of energy<br>
+
+    <p>3. Ohm's law is valid when:</p>
+    <input type="radio" name="q3" value="A"> Temperature is constant<br>
+    <input type="radio" name="q3" value="B"> Resistance changes<br>
+    <input type="radio" name="q3" value="C"> Current fluctuates<br>
+
+    <p>4. SI unit of resistance is:</p>
+    <input type="radio" name="q4" value="A"> Ampere<br>
+    <input type="radio" name="q4" value="B"> Ohm<br>
+    <input type="radio" name="q4" value="C"> Volt<br>
+
+    <p>5. A conductor obeys Ohm’s law when:</p>
+    <input type="radio" name="q5" value="A"> V/I is constant<br>
+    <input type="radio" name="q5" value="B"> V is zero<br>
+    <input type="radio" name="q5" value="C"> I is zero<br>
+
+    <p>6. The resistivity of a conductor depends on:</p>
+    <input type="radio" name="q6" value="A"> Length<br>
+    <input type="radio" name="q6" value="B"> Material<br>
+    <input type="radio" name="q6" value="C"> Area<br>
+
+    <p>7. Drift velocity is proportional to:</p>
+    <input type="radio" name="q7" value="A"> Resistance<br>
+    <input type="radio" name="q7" value="B"> Electric field<br>
+    <input type="radio" name="q7" value="C"> Length<br>
+
+    <p>8. Current density is defined as:</p>
+    <input type="radio" name="q8" value="A"> Charge per volume<br>
+    <input type="radio" name="q8" value="B"> Current per unit area<br>
+    <input type="radio" name="q8" value="C"> Voltage per area<br>
+
+    <p>9. Relation between current (I), charge (Q) and time (t) is:</p>
+    <input type="radio" name="q9" value="A"> I = Q × t<br>
+    <input type="radio" name="q9" value="B"> Q = I × t<br>
+    <input type="radio" name="q9" value="C"> t = Q / I<br>
+
+    <p>10. Resistance of a wire increases with:</p>
+    <input type="radio" name="q10" value="A"> Decreasing length<br>
+    <input type="radio" name="q10" value="B"> Increasing area<br>
+    <input type="radio" name="q10" value="C"> Increasing temperature<br>
+
+    <p>11. A good conductor has:</p>
+    <input type="radio" name="q11" value="A"> High resistivity<br>
+    <input type="radio" name="q11" value="B"> Low resistivity<br>
+    <input type="radio" name="q11" value="C"> Infinite resistance<br>
+
+    <p>12. In a series circuit, the current is:</p>
+    <input type="radio" name="q12" value="A"> Different in each resistor<br>
+    <input type="radio" name="q12" value="B"> Same in all resistors<br>
+    <input type="radio" name="q12" value="C"> Zero<br>
+
+    <p>13. SI unit of power is:</p>
+    <input type="radio" name="q13" value="A"> Ohm<br>
+    <input type="radio" name="q13" value="B"> Watt<br>
+    <input type="radio" name="q13" value="C"> Volt<br>
+
+    <p>14. Power dissipated in a resistor is:</p>
+    <input type="radio" name="q14" value="A"> V/I<br>
+    <input type="radio" name="q14" value="B"> I²R<br>
+    <input type="radio" name="q14" value="C"> IR²<br>
+
+    <p>15. A battery is a source of:</p>
+    <input type="radio" name="q15" value="A"> Resistance<br>
+    <input type="radio" name="q15" value="B"> Electric current<br>
+    <input type="radio" name="q15" value="C"> EMF<br>
+
+    <button type="button" onclick="checkAnswersCh3()">Submit</button>
+  </form>
+
+  <div id="result-ch3"></div>
+</div>
+
+<script>
+function checkAnswersCh3() {
+  const answers = {
+    q1: "B",
+    q2: "A",
+    q3: "A",
+    q4: "B",
+    q5: "A",
+    q6: "B",
+    q7: "B",
+    q8: "B",
+    q9: "B",
+    q10: "C",
+    q11: "B",
+    q12: "B",
+    q13: "B",
+    q14: "B",
+    q15: "C"
+  };
+  const form = document.getElementById("quiz-form-ch3");
+  renderQuizResult(form, answers, "result-ch3");
+}
+</script>
+
+<!-- Quiz: Moving Charges and Magnetism -->
+<div id="quiz-container-ch4">
+  <h2>Quiz: Moving Charges and Magnetism (15 Questions)</h2>
+  <form id="quiz-form-ch4">
+
+    <p>1. Magnetic field due to a current-carrying wire is given by:</p>
+    <input type="radio" name="q1" value="A"> Biot–Savart law<br>
+    <input type="radio" name="q1" value="B"> Ampere's law<br>
+    <input type="radio" name="q1" value="C"> Faraday's law<br>
+
+    <p>2. SI unit of magnetic field is:</p>
+    <input type="radio" name="q2" value="A"> Tesla<br>
+    <input type="radio" name="q2" value="B"> Gauss<br>
+    <input type="radio" name="q2" value="C"> Weber<br>
+
+    <p>3. Magnetic field inside a long straight current-carrying solenoid is:</p>
+    <input type="radio" name="q3" value="A"> Non-uniform<br>
+    <input type="radio" name="q3" value="B"> Uniform<br>
+    <input type="radio" name="q3" value="C"> Zero<br>
+
+    <p>4. Direction of magnetic force is given by:</p>
+    <input type="radio" name="q4" value="A"> Fleming’s left-hand rule<br>
+    <input type="radio" name="q4" value="B"> Right-hand thumb rule<br>
+    <input type="radio" name="q4" value="C"> Lenz’s law<br>
+
+    <p>5. Magnetic force on a moving charge is:</p>
+    <input type="radio" name="q5" value="A"> qvB<br>
+    <input type="radio" name="q5" value="B"> qvB sinθ<br>
+    <input type="radio" name="q5" value="C"> qE<br>
+
+    <p>6. Force on a current-carrying conductor in magnetic field is:</p>
+    <input type="radio" name="q6" value="A"> IL<br>
+    <input type="radio" name="q6" value="B"> ILB sinθ<br>
+    <input type="radio" name="q6" value="C"> IB sinθ<br>
+
+    <p>7. Magnetic field at the center of a circular loop is proportional to:</p>
+    <input type="radio" name="q7" value="A"> I/R<br>
+    <input type="radio" name="q7" value="B"> IR<br>
+    <input type="radio" name="q7" value="C"> R/I<br>
+
+    <p>8. In Ampere's circuital law, ∮B·dl equals:</p>
+    <input type="radio" name="q8" value="A"> μ₀I<br>
+    <input type="radio" name="q8" value="B"> μ₀I/2π<br>
+    <input type="radio" name="q8" value="C"> μ₀/4π<br>
+
+    <p>9. A charged particle moves in a magnetic field in a circular path due to:</p>
+    <input type="radio" name="q9" value="A"> Gravitational force<br>
+    <input type="radio" name="q9" value="B"> Centripetal magnetic force<br>
+    <input type="radio" name="q9" value="C"> Electric field<br>
+
+    <p>10. Cyclotron is used to:</p>
+    <input type="radio" name="q10" value="A"> Measure magnetic field<br>
+    <input type="radio" name="q10" value="B"> Accelerate charged particles<br>
+    <input type="radio" name="q10" value="C"> Store energy<br>
+
+    <p>11. Lorentz force includes:</p>
+    <input type="radio" name="q11" value="A"> Magnetic force only<br>
+    <input type="radio" name="q11" value="B"> Electric force only<br>
+    <input type="radio" name="q11" value="C"> Both electric and magnetic forces<br>
+
+    <p>12. Magnetic field due to infinite straight wire is:</p>
+    <input type="radio" name="q12" value="A"> μ₀I/2πr<br>
+    <input type="radio" name="q12" value="B"> μ₀I/r²<br>
+    <input type="radio" name="q12" value="C"> μ₀I/4πr<br>
+
+    <p>13. Radius of circular path of charge in magnetic field increases with:</p>
+    <input type="radio" name="q13" value="A"> Increasing magnetic field<br>
+    <input type="radio" name="q13" value="B"> Decreasing velocity<br>
+    <input type="radio" name="q13" value="C"> Increasing mass<br>
+
+    <p>14. Work done by magnetic field on moving charge is:</p>
+    <input type="radio" name="q14" value="A"> Maximum<br>
+    <input type="radio" name="q14" value="B"> Zero<br>
+    <input type="radio" name="q14" value="C"> Depends on direction<br>
+
+    <p>15. Unit of magnetic permeability μ₀ is:</p>
+    <input type="radio" name="q15" value="A"> T·m/A<br>
+    <input type="radio" name="q15" value="B"> N/A²<br>
+    <input type="radio" name="q15" value="C"> Both A and B<br>
+
+    <button type="button" onclick="checkAnswersCh4()">Submit</button>
+  </form>
+
+  <div id="result-ch4"></div>
+</div>
+
+<script>
+function checkAnswersCh4() {
+  const answers = {
+    q1: "A",
+    q2: "A",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "B",
+    q7: "A",
+    q8: "A",
+    q9: "B",
+    q10: "B",
+    q11: "C",
+    q12: "A",
+    q13: "C",
+    q14: "B",
+    q15: "C"
+  };
+  const form = document.getElementById("quiz-form-ch4");
+  renderQuizResult(form, answers, "result-ch4");
+}
+</script>
+
+<!-- Chapter 5: Magnetism and Matter – Quiz -->
+<div id="quiz-container-ch5" >
+  <h2>Chapter 5: Magnetism and Matter – Quiz</h2>
+
+  <form id="quiz-form-ch5">
+    <ol>
+      <li>
+        The earth’s magnetic field is due to:
+        <br>
+        <input type="radio" name="q1" value="a"> a) Presence of magnetic materials in the core<br>
+        <input type="radio" name="q1" value="b"> b) Motion of molten iron in the core<br>
+        <input type="radio" name="q1" value="c"> c) Gravitational pull of the moon<br>
+        <input type="radio" name="q1" value="d"> d) Rotation of the earth
+      </li><br>
+
+      <li>
+        Which of the following is a unit of magnetic dipole moment?
+        <br>
+        <input type="radio" name="q2" value="a"> a) A·m<br>
+        <input type="radio" name="q2" value="b"> b) A/m<br>
+        <input type="radio" name="q2" value="c"> c) A·m²<br>
+        <input type="radio" name="q2" value="d"> d) T·m
+      </li><br>
+
+      <li>
+        The angle of dip is 90° at:
+        <br>
+        <input type="radio" name="q3" value="a"> a) Equator<br>
+        <input type="radio" name="q3" value="b"> b) Magnetic equator<br>
+        <input type="radio" name="q3" value="c"> c) Poles<br>
+        <input type="radio" name="q3" value="d"> d) Tropic of Cancer
+      </li><br>
+
+      <li>
+        Which material is not attracted by a magnet?
+        <br>
+        <input type="radio" name="q4" value="a"> a) Iron<br>
+        <input type="radio" name="q4" value="b"> b) Cobalt<br>
+        <input type="radio" name="q4" value="c"> c) Nickel<br>
+        <input type="radio" name="q4" value="d"> d) Copper
+      </li><br>
+
+      <li>
+        A magnetic needle in a non-uniform field experiences:
+        <br>
+        <input type="radio" name="q5" value="a"> a) Only torque<br>
+        <input type="radio" name="q5" value="b"> b) Only force<br>
+        <input type="radio" name="q5" value="c"> c) Both force and torque<br>
+        <input type="radio" name="q5" value="d"> d) Neither force nor torque
+      </li><br>
+
+      <li>
+        A bar magnet is cut into two equal pieces. Magnetic moment of each is:
+        <br>
+        <input type="radio" name="q6" value="a"> a) Same<br>
+        <input type="radio" name="q6" value="b"> b) Half<br>
+        <input type="radio" name="q6" value="c"> c) Double<br>
+        <input type="radio" name="q6" value="d"> d) Zero
+      </li><br>
+
+      <li>
+        Magnetic susceptibility of diamagnetic material is:
+        <br>
+        <input type="radio" name="q7" value="a"> a) Positive and large<br>
+        <input type="radio" name="q7" value="b"> b) Positive and small<br>
+        <input type="radio" name="q7" value="c"> c) Zero<br>
+        <input type="radio" name="q7" value="d"> d) Negative
+      </li><br>
+
+      <li>
+        Field at center of current loop is:
+        <br>
+        <input type="radio" name="q8" value="a"> a) Zero<br>
+        <input type="radio" name="q8" value="b"> b) Along loop axis<br>
+        <input type="radio" name="q8" value="c"> c) Perpendicular<br>
+        <input type="radio" name="q8" value="d"> d) Tangential
+      </li><br>
+
+      <li>
+        Which has highest magnetic permeability?
+        <br>
+        <input type="radio" name="q9" value="a"> a) Vacuum<br>
+        <input type="radio" name="q9" value="b"> b) Air<br>
+        <input type="radio" name="q9" value="c"> c) Soft iron<br>
+        <input type="radio" name="q9" value="d"> d) Copper
+      </li><br>
+
+      <li>
+        A suspended magnet aligns in which direction?
+        <br>
+        <input type="radio" name="q10" value="a"> a) North-South<br>
+        <input type="radio" name="q10" value="b"> b) East-West<br>
+        <input type="radio" name="q10" value="c"> c) Vertically upward<br>
+        <input type="radio" name="q10" value="d"> d) Any direction
+      </li><br>
+
+      <li>
+        Which instrument measures angle of dip?
+        <br>
+        <input type="radio" name="q11" value="a"> a) Tangent galvanometer<br>
+        <input type="radio" name="q11" value="b"> b) Magnetometer<br>
+        <input type="radio" name="q11" value="c"> c) Dip circle<br>
+        <input type="radio" name="q11" value="d"> d) Flux meter
+      </li><br>
+
+      <li>
+        Permanent magnets are made from:
+        <br>
+        <input type="radio" name="q12" value="a"> a) Soft iron<br>
+        <input type="radio" name="q12" value="b"> b) Steel<br>
+        <input type="radio" name="q12" value="c"> c) Copper<br>
+        <input type="radio" name="q12" value="d"> d) Aluminum
+      </li><br>
+
+      <li>
+        A neutral point is where:
+        <br>
+        <input type="radio" name="q13" value="a"> a) Field is max<br>
+        <input type="radio" name="q13" value="b"> b) Field is zero<br>
+        <input type="radio" name="q13" value="c"> c) Lines are parallel<br>
+        <input type="radio" name="q13" value="d"> d) Flux is max
+      </li><br>
+
+      <li>
+        Earth’s magnetic field lines emerge from:
+        <br>
+        <input type="radio" name="q14" value="a"> a) Geographical North<br>
+        <input type="radio" name="q14" value="b"> b) Magnetic North<br>
+        <input type="radio" name="q14" value="c"> c) Magnetic South<br>
+        <input type="radio" name="q14" value="d"> d) Geographical South
+      </li><br>
+
+      <li>
+        In a bar magnet, lines go from:
+        <br>
+        <input type="radio" name="q15" value="a"> a) South to North<br>
+        <input type="radio" name="q15" value="b"> b) North to South<br>
+        <input type="radio" name="q15" value="c"> c) Circular<br>
+        <input type="radio" name="q15" value="d"> d) Random
+      </li><br>
+    </ol>
+
+   <button type="button" onclick="checkAnswersCh5()">Submit</button>
+    <div id="result5" style="font-weight:bold; margin-top:10px;"></div>
+  </form>
+</div>
+<script>
+function checkAnswersCh5() {
+  var answers = ["b", "c", "c", "d", "c", "b", "d", "b", "c", "a", "c", "b", "b", "c", "b"];
+  var form = document.getElementById("quiz-form-ch5");
+  renderQuizResult(form, answers, "result5");
+}
+
+</script>
+<div id="quiz-container-ch6">
+  <h2>Quiz: Electromagnetic Induction (15 Questions)</h2>
+  <form id="quiz-form-ch6">
+
+    <p>1. Who discovered electromagnetic induction?</p>
+    <input type="radio" name="q1" value="A"> Michael Faraday<br>
+    <input type="radio" name="q1" value="B"> James Clerk Maxwell<br>
+    <input type="radio" name="q1" value="C"> Oersted<br>
+
+    <p>2. The SI unit of magnetic flux is:</p>
+    <input type="radio" name="q2" value="A"> Tesla<br>
+    <input type="radio" name="q2" value="B"> Henry<br>
+    <input type="radio" name="q2" value="C"> Weber<br>
+
+    <p>3. Electromagnetic induction occurs when:</p>
+    <input type="radio" name="q3" value="A"> A magnetic field is constant<br>
+    <input type="radio" name="q3" value="B"> Magnetic flux changes<br>
+    <input type="radio" name="q3" value="C"> A conductor is stationary<br>
+
+    <p>4. The direction of induced current is given by:</p>
+    <input type="radio" name="q4" value="A"> Faraday’s Law<br>
+    <input type="radio" name="q4" value="B"> Lenz’s Law<br>
+    <input type="radio" name="q4" value="C"> Ohm’s Law<br>
+
+    <p>5. Lenz’s Law obeys which conservation principle?</p>
+    <input type="radio" name="q5" value="A"> Momentum<br>
+    <input type="radio" name="q5" value="B"> Charge<br>
+    <input type="radio" name="q5" value="C"> Energy<br>
+
+    <p>6. If Φ = 2t² + 3t, the induced EMF at t = 2s is:</p>
+    <input type="radio" name="q6" value="A"> 8 V<br>
+    <input type="radio" name="q6" value="B"> 11 V<br>
+    <input type="radio" name="q6" value="C"> 6 V<br>
+
+    <p>7. In motional EMF, the formula is:</p>
+    <input type="radio" name="q7" value="A"> Blv<br>
+    <input type="radio" name="q7" value="B"> Bv/l<br>
+    <input type="radio" name="q7" value="C"> Bl/v<br>
+
+    <p>8. A 500-turn coil experiences a 0.02 Wb flux change in 0.1 s. EMF is:</p>
+    <input type="radio" name="q8" value="A"> 1 V<br>
+    <input type="radio" name="q8" value="B"> 10 V<br>
+    <input type="radio" name="q8" value="C"> 100 V<br>
+
+    <p>9. Which device works on electromagnetic induction?</p>
+    <input type="radio" name="q9" value="A"> Thermometer<br>
+    <input type="radio" name="q9" value="B"> Transformer<br>
+    <input type="radio" name="q9" value="C"> Voltmeter<br>
+
+    <p>10. Magnetic field and induced current are:</p>
+    <input type="radio" name="q10" value="A"> In opposite direction<br>
+    <input type="radio" name="q10" value="B"> Mutually perpendicular<br>
+    <input type="radio" name="q10" value="C"> Independent<br>
+
+    <p>11. What happens when a bar magnet is pushed into a coil?</p>
+    <input type="radio" name="q11" value="A"> Galvanometer shows no deflection<br>
+    <input type="radio" name="q11" value="B"> Current is induced<br>
+    <input type="radio" name="q11" value="C"> Magnet heats up<br>
+
+    <p>12. Mutual induction depends on:</p>
+    <input type="radio" name="q12" value="A"> Rate of change of current in primary<br>
+    <input type="radio" name="q12" value="B"> Resistance of coil<br>
+    <input type="radio" name="q12" value="C"> Core shape<br>
+
+    <p>13. The direction of motional EMF is determined by:</p>
+    <input type="radio" name="q13" value="A"> Fleming’s Right-Hand Rule<br>
+    <input type="radio" name="q13" value="B"> Ampere’s Law<br>
+    <input type="radio" name="q13" value="C"> Lenz’s Law<br>
+
+    <p>14. Self-induction is the property of a coil to:</p>
+    <input type="radio" name="q14" value="A"> Attract charges<br>
+    <input type="radio" name="q14" value="B"> Induce EMF by its own changing current<br>
+    <input type="radio" name="q14" value="C"> Store magnetic energy<br>
+
+    <p>15. A conductor moves parallel to a magnetic field. Induced EMF is:</p>
+    <input type="radio" name="q15" value="A"> Maximum<br>
+    <input type="radio" name="q15" value="B"> Zero<br>
+    <input type="radio" name="q15" value="C"> Infinite<br>
+
+    <button type="button" onclick="checkAnswersCh6()">Submit</button>
+  </form>
+
+  <div id="result-ch6"></div>
+</div>
+
+<script>
+function checkAnswersCh6() {
+  const answers = {
+    q1: "A",
+    q2: "C",
+    q3: "B",
+    q4: "B",
+    q5: "C",
+    q6: "B",
+    q7: "A",
+    q8: "C",
+    q9: "B",
+    q10: "B",
+    q11: "B",
+    q12: "A",
+    q13: "A",
+    q14: "B",
+    q15: "B"
+  };
+  const form = document.getElementById("quiz-form-ch6");
+  renderQuizResult(form, answers, "result-ch6");
+}
+</script>
+<div id="quiz-container-ch7">
+  <h2>Quiz: Electromagnetic Waves (15 Questions)</h2>
+  <form id="quiz-form-ch7">
+
+    <p>1. Electromagnetic waves are:</p>
+    <input type="radio" name="q1" value="A"> Longitudinal waves<br>
+    <input type="radio" name="q1" value="B"> Transverse waves<br>
+    <input type="radio" name="q1" value="C"> Stationary waves<br>
+
+    <p>2. The speed of electromagnetic waves in vacuum is:</p>
+    <input type="radio" name="q2" value="A"> 3 × 10<sup>6</sup> m/s<br>
+    <input type="radio" name="q2" value="B"> 3 × 10<sup>8</sup> m/s<br>
+    <input type="radio" name="q2" value="C"> 3 × 10<sup>10</sup> m/s<br>
+
+    <p>3. Which one of the following has the highest frequency?</p>
+    <input type="radio" name="q3" value="A"> Ultraviolet rays<br>
+    <input type="radio" name="q3" value="B"> X-rays<br>
+    <input type="radio" name="q3" value="C"> Gamma rays<br>
+
+    <p>4. Which EM wave is used in radar systems?</p>
+    <input type="radio" name="q4" value="A"> Radio waves<br>
+    <input type="radio" name="q4" value="B"> Microwaves<br>
+    <input type="radio" name="q4" value="C"> Infrared<br>
+
+    <p>5. Which of the following is not a source of EM waves?</p>
+    <input type="radio" name="q5" value="A"> Accelerating charge<br>
+    <input type="radio" name="q5" value="B"> Stationary charge<br>
+    <input type="radio" name="q5" value="C"> Oscillating charge<br>
+
+    <p>6. EM waves carry:</p>
+    <input type="radio" name="q6" value="A"> Only energy<br>
+    <input type="radio" name="q6" value="B"> Only momentum<br>
+    <input type="radio" name="q6" value="C"> Both energy and momentum<br>
+
+    <p>7. In EM waves, electric and magnetic fields are:</p>
+    <input type="radio" name="q7" value="A"> Parallel<br>
+    <input type="radio" name="q7" value="B"> Perpendicular to each other<br>
+    <input type="radio" name="q7" value="C"> In same direction<br>
+
+    <p>8. Maxwell's equations predict the existence of:</p>
+    <input type="radio" name="q8" value="A"> Nuclear forces<br>
+    <input type="radio" name="q8" value="B"> Sound waves<br>
+    <input type="radio" name="q8" value="C"> Electromagnetic waves<br>
+
+    <p>9. Which electromagnetic wave is used for night vision devices?</p>
+    <input type="radio" name="q9" value="A"> Infrared<br>
+    <input type="radio" name="q9" value="B"> Ultraviolet<br>
+    <input type="radio" name="q9" value="C"> X-rays<br>
+
+    <p>10. The energy in EM waves is equally shared between:</p>
+    <input type="radio" name="q10" value="A"> Electric and magnetic fields<br>
+    <input type="radio" name="q10" value="B"> Magnetic field only<br>
+    <input type="radio" name="q10" value="C"> Electric field only<br>
+
+    <p>11. Which electromagnetic wave is used for sterilization?</p>
+    <input type="radio" name="q11" value="A"> Ultraviolet rays<br>
+    <input type="radio" name="q11" value="B"> Infrared rays<br>
+    <input type="radio" name="q11" value="C"> Microwaves<br>
+
+    <p>12. The magnetic field in an EM wave is perpendicular to:</p>
+    <input type="radio" name="q12" value="A"> Electric field<br>
+    <input type="radio" name="q12" value="B"> Direction of propagation<br>
+    <input type="radio" name="q12" value="C"> Both A and B<br>
+
+    <p>13. The wavelength of visible light is in the range of:</p>
+    <input type="radio" name="q13" value="A"> 1 nm – 10 nm<br>
+    <input type="radio" name="q13" value="B"> 400 nm – 700 nm<br>
+    <input type="radio" name="q13" value="C"> 0.01 nm – 0.1 nm<br>
+
+    <p>14. The electromagnetic waves do not require:</p>
+    <input type="radio" name="q14" value="A"> Medium<br>
+    <input type="radio" name="q14" value="B"> Frequency<br>
+    <input type="radio" name="q14" value="C"> Wavelength<br>
+
+    <p>15. Which electromagnetic wave has the lowest energy?</p>
+    <input type="radio" name="q15" value="A"> Gamma rays<br>
+    <input type="radio" name="q15" value="B"> Radio waves<br>
+    <input type="radio" name="q15" value="C"> X-rays<br>
+
+    <button type="button" onclick="checkAnswersCh7()">Submit</button>
+  </form>
+
+  <div id="result-ch7"></div>
+</div>
+
+<script>
+function checkAnswersCh7() {
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "C",
+    q4: "B",
+    q5: "B",
+    q6: "C",
+    q7: "B",
+    q8: "C",
+    q9: "A",
+    q10: "A",
+    q11: "A",
+    q12: "C",
+    q13: "B",
+    q14: "A",
+    q15: "B"
+  };
+  const form = document.getElementById("quiz-form-ch7");
+  renderQuizResult(form, answers, "result-ch7");
+}
+</script>
+<div id="quiz-container-ch8">
+  <h2>Quiz: Ray Optics and Optical Instruments (15 Questions)</h2>
+  <form id="quiz-form-ch8">
+
+    <p>1. Light travels in:</p>
+    <input type="radio" name="q1" value="A"> Circular path<br>
+    <input type="radio" name="q1" value="B"> Straight line<br>
+    <input type="radio" name="q1" value="C"> Zig-zag path<br>
+
+    <p>2. The speed of light is maximum in:</p>
+    <input type="radio" name="q2" value="A"> Water<br>
+    <input type="radio" name="q2" value="B"> Air<br>
+    <input type="radio" name="q2" value="C"> Vacuum<br>
+
+    <p>3. Laws of reflection are valid for:</p>
+    <input type="radio" name="q3" value="A"> Plane mirrors only<br>
+    <input type="radio" name="q3" value="B"> Curved mirrors only<br>
+    <input type="radio" name="q3" value="C"> All types of reflecting surfaces<br>
+
+    <p>4. Mirror formula is:</p>
+    <input type="radio" name="q4" value="A"> \( \frac{1}{v} + \frac{1}{u} = \frac{1}{f} \)<br>
+    <input type="radio" name="q4" value="B"> \( \frac{1}{v} - \frac{1}{u} = \frac{1}{f} \)<br>
+    <input type="radio" name="q4" value="C"> \( v + u = f \)<br>
+
+    <p>5. Focal length of plane mirror is:</p>
+    <input type="radio" name="q5" value="A"> Zero<br>
+    <input type="radio" name="q5" value="B"> Infinity<br>
+    <input type="radio" name="q5" value="C"> 1 m<br>
+
+    <p>6. The unit of power of a lens is:</p>
+    <input type="radio" name="q6" value="A"> Dioptre<br>
+    <input type="radio" name="q6" value="B"> Degree<br>
+    <input type="radio" name="q6" value="C"> Radian<br>
+
+    <p>7. A convex lens forms a virtual image when:</p>
+    <input type="radio" name="q7" value="A"> Object is at infinity<br>
+    <input type="radio" name="q7" value="B"> Object is at focus<br>
+    <input type="radio" name="q7" value="C"> Object is between focus and lens<br>
+
+    <p>8. Total internal reflection occurs when:</p>
+    <input type="radio" name="q8" value="A"> Light goes from rarer to denser medium<br>
+    <input type="radio" name="q8" value="B"> Light goes from denser to rarer medium<br>
+    <input type="radio" name="q8" value="C"> Light strikes at 90°<br>
+
+    <p>9. Critical angle increases when:</p>
+    <input type="radio" name="q9" value="A"> Wavelength decreases<br>
+    <input type="radio" name="q9" value="B"> Refractive index increases<br>
+    <input type="radio" name="q9" value="C"> Wavelength increases<br>
+
+    <p>10. Optical fiber works on the principle of:</p>
+    <input type="radio" name="q10" value="A"> Refraction<br>
+    <input type="radio" name="q10" value="B"> Total internal reflection<br>
+    <input type="radio" name="q10" value="C"> Diffraction<br>
+
+    <p>11. Which device is used to view distant objects?</p>
+    <input type="radio" name="q11" value="A"> Microscope<br>
+    <input type="radio" name="q11" value="B"> Telescope<br>
+    <input type="radio" name="q11" value="C"> Spectrometer<br>
+
+    <p>12. The power of a lens is positive for:</p>
+    <input type="radio" name="q12" value="A"> Convex lens<br>
+    <input type="radio" name="q12" value="B"> Concave lens<br>
+    <input type="radio" name="q12" value="C"> Plane mirror<br>
+
+    <p>13. The magnification produced by a mirror is negative when:</p>
+    <input type="radio" name="q13" value="A"> Image is real and inverted<br>
+    <input type="radio" name="q13" value="B"> Image is virtual and erect<br>
+    <input type="radio" name="q13" value="C"> Object is at focus<br>
+
+    <p>14. The resolving power of a microscope increases with:</p>
+    <input type="radio" name="q14" value="A"> Decrease in wavelength<br>
+    <input type="radio" name="q14" value="B"> Increase in aperture<br>
+    <input type="radio" name="q14" value="C"> Both A and B<br>
+
+    <p>15. Which lens is used in a simple magnifier?</p>
+    <input type="radio" name="q15" value="A"> Concave lens<br>
+    <input type="radio" name="q15" value="B"> Convex lens<br>
+    <input type="radio" name="q15" value="C"> Cylindrical lens<br>
+
+    <button type="button" onclick="checkAnswersCh8()">Submit</button>
+  </form>
+
+  <div id="result-ch8"></div>
+</div>
+
+<script>
+function checkAnswersCh8() {
+  const answers = {
+    q1: "B",
+    q2: "C",
+    q3: "C",
+    q4: "A",
+    q5: "B",
+    q6: "A",
+    q7: "C",
+    q8: "B",
+    q9: "C",
+    q10: "B",
+    q11: "B",
+    q12: "A",
+    q13: "A",
+    q14: "C",
+    q15: "B"
+  };
+  const form = document.getElementById("quiz-form-ch8");
+  renderQuizResult(form, answers, "result-ch8");
+}
+</script>
+<div id="quiz-container-ch9">
+  <h2>Quiz: Wave Optics (15 Questions)</h2>
+  <form id="quiz-form-ch9">
+
+    <p>1. Wavefront is a surface of:</p>
+    <input type="radio" name="q1" value="A"> Constant pressure<br>
+    <input type="radio" name="q1" value="B"> Constant phase<br>
+    <input type="radio" name="q1" value="C"> Constant intensity<br>
+
+    <p>2. The principle of superposition is used to explain:</p>
+    <input type="radio" name="q2" value="A"> Reflection<br>
+    <input type="radio" name="q2" value="B"> Refraction<br>
+    <input type="radio" name="q2" value="C"> Interference<br>
+
+    <p>3. Which of the following proves the wave nature of light?</p>
+    <input type="radio" name="q3" value="A"> Reflection<br>
+    <input type="radio" name="q3" value="B"> Refraction<br>
+    <input type="radio" name="q3" value="C"> Interference and diffraction<br>
+
+    <p>4. Who gave the principle of wavefront?</p>
+    <input type="radio" name="q4" value="A"> Huygens<br>
+    <input type="radio" name="q4" value="B"> Newton<br>
+    <input type="radio" name="q4" value="C"> Young<br>
+
+    <p>5. Young's double slit experiment demonstrates:</p>
+    <input type="radio" name="q5" value="A"> Polarization<br>
+    <input type="radio" name="q5" value="B"> Diffraction<br>
+    <input type="radio" name="q5" value="C"> Interference<br>
+
+    <p>6. The fringe width in YDSE is proportional to:</p>
+    <input type="radio" name="q6" value="A"> 1/λ<br>
+    <input type="radio" name="q6" value="B"> λ<br>
+    <input type="radio" name="q6" value="C"> λ²<br>
+
+    <p>7. In constructive interference, the phase difference is:</p>
+    <input type="radio" name="q7" value="A"> Odd multiple of π<br>
+    <input type="radio" name="q7" value="B"> Even multiple of π<br>
+    <input type="radio" name="q7" value="C"> π/2<br>
+
+    <p>8. The unit of fringe width is:</p>
+    <input type="radio" name="q8" value="A"> Meter<br>
+    <input type="radio" name="q8" value="B"> No unit<br>
+    <input type="radio" name="q8" value="C"> Hertz<br>
+
+    <p>9. In diffraction, the central maxima is:</p>
+    <input type="radio" name="q9" value="A"> Brightest<br>
+    <input type="radio" name="q9" value="B"> Darkest<br>
+    <input type="radio" name="q9" value="C"> Zero intensity<br>
+
+    <p>10. Which of the following cannot be polarized?</p>
+    <input type="radio" name="q10" value="A"> Sound wave<br>
+    <input type="radio" name="q10" value="B"> Light wave<br>
+    <input type="radio" name="q10" value="C"> Electromagnetic wave<br>
+
+    <p>11. Brewster’s law relates polarization angle with:</p>
+    <input type="radio" name="q11" value="A"> Refractive index<br>
+    <input type="radio" name="q11" value="B"> Wavelength<br>
+    <input type="radio" name="q11" value="C"> Frequency<br>
+
+    <p>12. Which phenomenon proves the transverse nature of light?</p>
+    <input type="radio" name="q12" value="A"> Diffraction<br>
+    <input type="radio" name="q12" value="B"> Interference<br>
+    <input type="radio" name="q12" value="C"> Polarization<br>
+
+    <p>13. If distance between slits in YDSE increases, fringe width:</p>
+    <input type="radio" name="q13" value="A"> Increases<br>
+    <input type="radio" name="q13" value="B"> Decreases<br>
+    <input type="radio" name="q13" value="C"> Remains same<br>
+
+    <p>14. The light used in YDSE should be:</p>
+    <input type="radio" name="q14" value="A"> Monochromatic<br>
+    <input type="radio" name="q14" value="B"> Polychromatic<br>
+    <input type="radio" name="q14" value="C"> Ultraviolet<br>
+
+    <p>15. Coherent sources have:</p>
+    <input type="radio" name="q15" value="A"> Constant phase difference<br>
+    <input type="radio" name="q15" value="B"> Same amplitude<br>
+    <input type="radio" name="q15" value="C"> Same energy<br>
+
+    <button type="button" onclick="checkAnswersCh9()">Submit</button>
+  </form>
+
+  <div id="result-ch9"></div>
+</div>
+
+<script>
+function checkAnswersCh9() {
+  const answers = {
+    q1: "B",
+    q2: "C",
+    q3: "C",
+    q4: "A",
+    q5: "C",
+    q6: "B",
+    q7: "B",
+    q8: "A",
+    q9: "A",
+    q10: "A",
+    q11: "A",
+    q12: "C",
+    q13: "B",
+    q14: "A",
+    q15: "A"
+  };
+  const form = document.getElementById("quiz-form-ch9");
+  renderQuizResult(form, answers, "result-ch9");
+}
+</script>
+
+<div id="quiz-container-ch10">
+  <h2>Quiz: Wave Optics (15 Questions)</h2>
+  <form id="quiz-form-ch10">
+
+    <p>1. A wavefront is defined as a surface of constant:</p>
+    <input type="radio" name="q1" value="A"> Velocity<br>
+    <input type="radio" name="q1" value="B"> Phase<br>
+    <input type="radio" name="q1" value="C"> Frequency<br>
+
+    <p>2. Who proposed the wave theory of light using wavefronts?</p>
+    <input type="radio" name="q2" value="A"> Newton<br>
+    <input type="radio" name="q2" value="B"> Huygens<br>
+    <input type="radio" name="q2" value="C"> Young<br>
+
+    <p>3. In Young’s double slit experiment, the interference fringes are:</p>
+    <input type="radio" name="q3" value="A"> Unequally spaced<br>
+    <input type="radio" name="q3" value="B"> Equally spaced<br>
+    <input type="radio" name="q3" value="C"> Random<br>
+
+    <p>4. The central fringe in Young’s double slit experiment is:</p>
+    <input type="radio" name="q4" value="A"> Bright<br>
+    <input type="radio" name="q4" value="B"> Dark<br>
+    <input type="radio" name="q4" value="C"> Coloured<br>
+
+    <p>5. The fringe width (β) is directly proportional to:</p>
+    <input type="radio" name="q5" value="A"> Slit separation<br>
+    <input type="radio" name="q5" value="B"> Distance between slits and screen<br>
+    <input type="radio" name="q5" value="C"> Wavelength of sound<br>
+
+    <p>6. Fringe width in YDSE is given by:</p>
+    <input type="radio" name="q6" value="A"> β = λ/D<br>
+    <input type="radio" name="q6" value="B"> β = λd/D<br>
+    <input type="radio" name="q6" value="C"> β = d/λ<br>
+
+    <p>7. Diffraction is most prominently observed when the obstacle is:</p>
+    <input type="radio" name="q7" value="A"> Larger than wavelength<br>
+    <input type="radio" name="q7" value="B"> Smaller than wavelength<br>
+    <input type="radio" name="q7" value="C"> Comparable to wavelength<br>
+
+    <p>8. In single-slit diffraction, the central maxima is:</p>
+    <input type="radio" name="q8" value="A"> Dark<br>
+    <input type="radio" name="q8" value="B"> Bright and wide<br>
+    <input type="radio" name="q8" value="C"> Narrow<br>
+
+    <p>9. Which phenomenon proves the transverse nature of light?</p>
+    <input type="radio" name="q9" value="A"> Reflection<br>
+    <input type="radio" name="q9" value="B"> Refraction<br>
+    <input type="radio" name="q9" value="C"> Polarization<br>
+
+    <p>10. Which wave property is used in diffraction?</p>
+    <input type="radio" name="q10" value="A"> Reflection<br>
+    <input type="radio" name="q10" value="B"> Superposition<br>
+    <input type="radio" name="q10" value="C"> Dispersion<br>
+
+    <p>11. In constructive interference, the path difference is:</p>
+    <input type="radio" name="q11" value="A"> (2n + 1) λ/2<br>
+    <input type="radio" name="q11" value="B"> (2n – 1) λ<br>
+    <input type="radio" name="q11" value="C"> nλ<br>
+
+    <p>12. The angular position of the nth bright fringe in YDSE is:</p>
+    <input type="radio" name="q12" value="A"> sin⁻¹(nλ/d)<br>
+    <input type="radio" name="q12" value="B"> nλ/d<br>
+    <input type="radio" name="q12" value="C"> d/λ<br>
+
+    <p>13. Which of the following light waves can be polarized?</p>
+    <input type="radio" name="q13" value="A"> Sound<br>
+    <input type="radio" name="q13" value="B"> Microwave<br>
+    <input type="radio" name="q13" value="C"> Water wave<br>
+
+    <p>14. Brewster’s angle is the angle of incidence at which:</p>
+    <input type="radio" name="q14" value="A"> Total internal reflection occurs<br>
+    <input type="radio" name="q14" value="B"> Reflected and refracted rays are perpendicular<br>
+    <input type="radio" name="q14" value="C"> Light disperses<br>
+
+    <p>15. The optical device that uses interference of light is:</p>
+    <input type="radio" name="q15" value="A"> Spectrometer<br>
+    <input type="radio" name="q15" value="B"> Interferometer<br>
+    <input type="radio" name="q15" value="C"> Microscope<br>
+
+    <button type="button" onclick="checkAnswersCh10()">Submit</button>
+  </form>
+
+  <div id="result-ch10"></div>
+</div>
+
+<script>
+function checkAnswersCh10() {
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "A",
+    q5: "C",
+    q6: "B",
+    q7: "C",
+    q8: "B",
+    q9: "C",
+    q10: "B",
+    q11: "C",
+    q12: "A",
+    q13: "B",
+    q14: "B",
+    q15: "B"
+  };
+  const form = document.getElementById("quiz-form-ch10");
+  renderQuizResult(form, answers, "result-ch10");
+}
+</script>
+
+
+<div id="quiz-container-ch12">
+  <h2>Quiz: Wave Optics (15 Questions)</h2>
+  <form id="quiz-form">
+
+    <p>1. A wavefront is defined as a surface of constant:</p>
+    <input type="radio" name="q1" value="A"> Velocity<br>
+    <input type="radio" name="q1" value="B"> Phase<br>
+    <input type="radio" name="q1" value="C"> Frequency<br>
+
+    <p>2. Who proposed the wave theory of light using wavefronts?</p>
+    <input type="radio" name="q2" value="A"> Newton<br>
+    <input type="radio" name="q2" value="B"> Huygens<br>
+    <input type="radio" name="q2" value="C"> Young<br>
+
+    <p>3. In Young’s double slit experiment, the interference fringes are:</p>
+    <input type="radio" name="q3" value="A"> Unequally spaced<br>
+    <input type="radio" name="q3" value="B"> Equally spaced<br>
+    <input type="radio" name="q3" value="C"> Random<br>
+
+    <p>4. The central fringe in Young’s double slit experiment is:</p>
+    <input type="radio" name="q4" value="A"> Bright<br>
+    <input type="radio" name="q4" value="B"> Dark<br>
+    <input type="radio" name="q4" value="C"> Coloured<br>
+
+    <p>5. The fringe width (β) is directly proportional to:</p>
+    <input type="radio" name="q5" value="A"> Slit separation<br>
+    <input type="radio" name="q5" value="B"> Distance between slits and screen<br>
+    <input type="radio" name="q5" value="C"> Wavelength of sound<br>
+
+    <p>6. Fringe width in YDSE is given by:</p>
+    <input type="radio" name="q6" value="A"> β = λ/D<br>
+    <input type="radio" name="q6" value="B"> β = λd/D<br>
+    <input type="radio" name="q6" value="C"> β = d/λ<br>
+
+    <p>7. Diffraction is most prominently observed when the obstacle is:</p>
+    <input type="radio" name="q7" value="A"> Larger than wavelength<br>
+    <input type="radio" name="q7" value="B"> Smaller than wavelength<br>
+    <input type="radio" name="q7" value="C"> Comparable to wavelength<br>
+
+    <p>8. In single-slit diffraction, the central maxima is:</p>
+    <input type="radio" name="q8" value="A"> Dark<br>
+    <input type="radio" name="q8" value="B"> Bright and wide<br>
+    <input type="radio" name="q8" value="C"> Narrow<br>
+
+    <p>9. Which phenomenon proves the transverse nature of light?</p>
+    <input type="radio" name="q9" value="A"> Reflection<br>
+    <input type="radio" name="q9" value="B"> Refraction<br>
+    <input type="radio" name="q9" value="C"> Polarization<br>
+
+    <p>10. Which wave property is used in diffraction?</p>
+    <input type="radio" name="q10" value="A"> Reflection<br>
+    <input type="radio" name="q10" value="B"> Superposition<br>
+    <input type="radio" name="q10" value="C"> Dispersion<br>
+
+    <p>11. In constructive interference, the path difference is:</p>
+    <input type="radio" name="q11" value="A"> (2n + 1) λ/2<br>
+    <input type="radio" name="q11" value="B"> (2n – 1) λ<br>
+    <input type="radio" name="q11" value="C"> nλ<br>
+
+    <p>12. The angular position of the nth bright fringe in YDSE is:</p>
+    <input type="radio" name="q12" value="A"> sin⁻¹(nλ/d)<br>
+    <input type="radio" name="q12" value="B"> nλ/d<br>
+    <input type="radio" name="q12" value="C"> d/λ<br>
+
+    <p>13. Which of the following light waves can be polarized?</p>
+    <input type="radio" name="q13" value="A"> Sound<br>
+    <input type="radio" name="q13" value="B"> Microwave<br>
+    <input type="radio" name="q13" value="C"> Water wave<br>
+
+    <p>14. Brewster’s angle is the angle of incidence at which:</p>
+    <input type="radio" name="q14" value="A"> Total internal reflection occurs<br>
+    <input type="radio" name="q14" value="B"> Reflected and refracted rays are perpendicular<br>
+    <input type="radio" name="q14" value="C"> Light disperses<br>
+
+    <p>15. The optical device that uses interference of light is:</p>
+    <input type="radio" name="q15" value="A"> Spectrometer<br>
+    <input type="radio" name="q15" value="B"> Interferometer<br>
+    <input type="radio" name="q15" value="C"> Microscope<br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "B",
+    q7: "C",
+    q8: "B",
+    q9: "C",
+    q10: "B",
+    q11: "C",
+    q12: "A",
+    q13: "B",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form"];
+  for (let i = 1; i <= 15; i++) {
+    if (form[`q${i}`].value === answers[`q${i}`]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    `<h3>Your Score: ${score}/15</h3>`;
+}
+</script>
+<div id="quiz-container-ch13">
+  <h2>Quiz: Dual Nature of Radiation and Matter (15 Questions)</h2>
+  <form id="quiz-form">
+
+    <p>1. Who discovered the photoelectric effect?</p>
+    <input type="radio" name="q1" value="A"> Max Planck<br>
+    <input type="radio" name="q1" value="B"> Albert Einstein<br>
+    <input type="radio" name="q1" value="C"> J.J. Thomson<br>
+
+    <p>2. Which quantity of light affects the number of photoelectrons emitted?</p>
+    <input type="radio" name="q2" value="A"> Frequency<br>
+    <input type="radio" name="q2" value="B"> Intensity<br>
+    <input type="radio" name="q2" value="C"> Wavelength<br>
+
+    <p>3. Which theory explains the photoelectric effect?</p>
+    <input type="radio" name="q3" value="A"> Wave theory<br>
+    <input type="radio" name="q3" value="B"> Quantum theory<br>
+    <input type="radio" name="q3" value="C"> Relativity theory<br>
+
+    <p>4. The energy of a photon is given by:</p>
+    <input type="radio" name="q4" value="A"> E = mc²<br>
+    <input type="radio" name="q4" value="B"> E = hf<br>
+    <input type="radio" name="q4" value="C"> E = h/λ<br>
+
+    <p>5. Work function is the:</p>
+    <input type="radio" name="q5" value="A"> Minimum energy to emit an electron<br>
+    <input type="radio" name="q5" value="B"> Energy of the nucleus<br>
+    <input type="radio" name="q5" value="C"> Kinetic energy of an electron<br>
+
+    <p>6. If frequency of incident light is less than threshold frequency:</p>
+    <input type="radio" name="q6" value="A"> No electrons are emitted<br>
+    <input type="radio" name="q6" value="B"> More electrons are emitted<br>
+    <input type="radio" name="q6" value="C"> Electrons move faster<br>
+
+    <p>7. Which particle shows both particle and wave nature?</p>
+    <input type="radio" name="q7" value="A"> Proton<br>
+    <input type="radio" name="q7" value="B"> Photon<br>
+    <input type="radio" name="q7" value="C"> Electron<br>
+
+    <p>8. De Broglie wavelength is given by:</p>
+    <input type="radio" name="q8" value="A"> λ = h/mv<br>
+    <input type="radio" name="q8" value="B"> λ = mv/h<br>
+    <input type="radio" name="q8" value="C"> λ = hmv<br>
+
+    <p>9. The momentum of a photon is:</p>
+    <input type="radio" name="q9" value="A"> h/λ<br>
+    <input type="radio" name="q9" value="B"> hv<br>
+    <input type="radio" name="q9" value="C"> mc²<br>
+
+    <p>10. What does the photoelectric current depend on?</p>
+    <input type="radio" name="q10" value="A"> Frequency<br>
+    <input type="radio" name="q10" value="B"> Intensity<br>
+    <input type="radio" name="q10" value="C"> Work function<br>
+
+    <p>11. In photoelectric effect, maximum kinetic energy is given by:</p>
+    <input type="radio" name="q11" value="A"> hf<br>
+    <input type="radio" name="q11" value="B"> hf – φ<br>
+    <input type="radio" name="q11" value="C"> φ – hf<br>
+
+    <p>12. Which experiment supports wave nature of electrons?</p>
+    <input type="radio" name="q12" value="A"> Photoelectric experiment<br>
+    <input type="radio" name="q12" value="B"> Electron diffraction<br>
+    <input type="radio" name="q12" value="C"> Cathode ray experiment<br>
+
+    <p>13. Which factor does not affect de Broglie wavelength?</p>
+    <input type="radio" name="q13" value="A"> Mass<br>
+    <input type="radio" name="q13" value="B"> Velocity<br>
+    <input type="radio" name="q13" value="C"> Charge<br>
+
+    <p>14. Threshold frequency is:</p>
+    <input type="radio" name="q14" value="A"> The max frequency for emission<br>
+    <input type="radio" name="q14" value="B"> The min frequency to emit electrons<br>
+    <input type="radio" name="q14" value="C"> Frequency with max wavelength<br>
+
+    <p>15. Wave-particle duality is explained by:</p>
+    <input type="radio" name="q15" value="A"> Einstein<br>
+    <input type="radio" name="q15" value="B"> De Broglie<br>
+    <input type="radio" name="q15" value="C"> Planck<br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "B",
+    q5: "A",
+    q6: "A",
+    q7: "C",
+    q8: "A",
+    q9: "A",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "C",
+    q14: "B",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form"];
+  for (let i = 1; i <= 15; i++) {
+    if (form[`q${i}`].value === answers[`q${i}`]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    `<h3>Your Score: ${score}/15</h3>`;
+}
+</script>
+<div id="quiz-container-ch14">
+  <h2>Quiz: Atoms (15 Questions)</h2>
+  <form id="quiz-form">
+
+    <p>1. Which model explains the quantized nature of atomic energy levels?</p>
+    <input type="radio" name="q1" value="A"> Rutherford Model<br>
+    <input type="radio" name="q1" value="B"> Bohr’s Model<br>
+    <input type="radio" name="q1" value="C"> Thomson’s Model<br>
+
+    <p>2. What is the main drawback of Rutherford’s model?</p>
+    <input type="radio" name="q2" value="A"> It can't explain atom’s stability<br>
+    <input type="radio" name="q2" value="B"> It predicts circular orbits<br>
+    <input type="radio" name="q2" value="C"> It explains spectra<br>
+
+    <p>3. Bohr's model is based on which principle?</p>
+    <input type="radio" name="q3" value="A"> Heisenberg’s uncertainty<br>
+    <input type="radio" name="q3" value="B"> Energy quantization<br>
+    <input type="radio" name="q3" value="C"> Nuclear force<br>
+
+    <p>4. What is the radius of the first Bohr orbit for hydrogen?</p>
+    <input type="radio" name="q4" value="A"> 5.29 × 10⁻¹¹ m<br>
+    <input type="radio" name="q4" value="B"> 1.06 × 10⁻¹⁰ m<br>
+    <input type="radio" name="q4" value="C"> 3.14 × 10⁻¹⁰ m<br>
+
+    <p>5. Which quantity is quantized in Bohr’s model?</p>
+    <input type="radio" name="q5" value="A"> Energy<br>
+    <input type="radio" name="q5" value="B"> Angular momentum<br>
+    <input type="radio" name="q5" value="C"> Frequency<br>
+
+    <p>6. The energy of the nth orbit in hydrogen atom is proportional to:</p>
+    <input type="radio" name="q6" value="A"> 1/n<br>
+    <input type="radio" name="q6" value="B"> n<br>
+    <input type="radio" name="q6" value="C"> 1/n²<br>
+
+    <p>7. In hydrogen atom, the energy difference between n=2 and n=1 gives:</p>
+    <input type="radio" name="q7" value="A"> Lyman series<br>
+    <input type="radio" name="q7" value="B"> Balmer series<br>
+    <input type="radio" name="q7" value="C"> Paschen series<br>
+
+    <p>8. The angular momentum of electron in Bohr orbit is:</p>
+    <input type="radio" name="q8" value="A"> nh<br>
+    <input type="radio" name="q8" value="B"> nh/2π<br>
+    <input type="radio" name="q8" value="C"> 2πn/h<br>
+
+    <p>9. The line spectrum of hydrogen is explained by:</p>
+    <input type="radio" name="q9" value="A"> Rutherford model<br>
+    <input type="radio" name="q9" value="B"> Bohr model<br>
+    <input type="radio" name="q9" value="C"> Classical theory<br>
+
+    <p>10. Which orbit corresponds to the Balmer series?</p>
+    <input type="radio" name="q10" value="A"> Final n = 2<br>
+    <input type="radio" name="q10" value="B"> Final n = 3<br>
+    <input type="radio" name="q10" value="C"> Final n = 1<br>
+
+    <p>11. The energy of an electron in nth orbit is:</p>
+    <input type="radio" name="q11" value="A"> Positive<br>
+    <input type="radio" name="q11" value="B"> Zero<br>
+    <input type="radio" name="q11" value="C"> Negative<br>
+
+    <p>12. What causes emission of radiation in atoms?</p>
+    <input type="radio" name="q12" value="A"> Electron absorption<br>
+    <input type="radio" name="q12" value="B"> Electron transition to lower level<br>
+    <input type="radio" name="q12" value="C"> Nuclear change<br>
+
+    <p>13. Lyman series lies in which part of spectrum?</p>
+    <input type="radio" name="q13" value="A"> Visible<br>
+    <input type="radio" name="q13" value="B"> Infrared<br>
+    <input type="radio" name="q13" value="C"> Ultraviolet<br>
+
+    <p>14. The frequency of radiation emitted is given by:</p>
+    <input type="radio" name="q14" value="A"> ΔE/h<br>
+    <input type="radio" name="q14" value="B"> h/ΔE<br>
+    <input type="radio" name="q14" value="C"> ΔE × h<br>
+
+    <p>15. The maximum number of electrons in an orbit is:</p>
+    <input type="radio" name="q15" value="A"> 2n<br>
+    <input type="radio" name="q15" value="B"> 2n²<br>
+    <input type="radio" name="q15" value="C"> n²<br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "A",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "C",
+    q7: "A",
+    q8: "B",
+    q9: "B",
+    q10: "A",
+    q11: "C",
+    q12: "B",
+    q13: "C",
+    q14: "A",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form"];
+  for (let i = 1; i <= 15; i++) {
+    if (form[`q${i}`].value === answers[`q${i}`]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    `<h3>Your Score: ${score}/15</h3>`;
+}
+</script>
+<div id="quiz-container-ch15">
+  <h2>Quiz: Nuclei (15 Questions)</h2>
+  <form id="quiz-form">
+
+    <p>1. Which of the following is a property of the nucleus?</p>
+    <input type="radio" name="q1" value="A"> Has no mass<br>
+    <input type="radio" name="q1" value="B"> Very high density<br>
+    <input type="radio" name="q1" value="C"> Positively charged electrons<br>
+
+    <p>2. What is the approximate radius of a nucleus?</p>
+    <input type="radio" name="q2" value="A"> 10⁻⁸ m<br>
+    <input type="radio" name="q2" value="B"> 10⁻¹⁰ m<br>
+    <input type="radio" name="q2" value="C"> 10⁻¹⁵ m<br>
+
+    <p>3. The binding energy per nucleon is maximum for:</p>
+    <input type="radio" name="q3" value="A"> Uranium<br>
+    <input type="radio" name="q3" value="B"> Iron<br>
+    <input type="radio" name="q3" value="C"> Hydrogen<br>
+
+    <p>4. What is the unit of nuclear radius constant ‘r₀’?</p>
+    <input type="radio" name="q4" value="A"> m<br>
+    <input type="radio" name="q4" value="B"> m²<br>
+    <input type="radio" name="q4" value="C"> m³<br>
+
+    <p>5. Which force is responsible for holding nucleons together?</p>
+    <input type="radio" name="q5" value="A"> Gravitational force<br>
+    <input type="radio" name="q5" value="B"> Nuclear force<br>
+    <input type="radio" name="q5" value="C"> Electrostatic force<br>
+
+    <p>6. Mass defect is:</p>
+    <input type="radio" name="q6" value="A"> Gain in mass<br>
+    <input type="radio" name="q6" value="B"> Loss in mass<br>
+    <input type="radio" name="q6" value="C"> Sum of proton and neutron mass<br>
+
+    <p>7. Binding energy is related to:</p>
+    <input type="radio" name="q7" value="A"> Mass number<br>
+    <input type="radio" name="q7" value="B"> Mass defect<br>
+    <input type="radio" name="q7" value="C"> Atomic number<br>
+
+    <p>8. In nuclear fission:</p>
+    <input type="radio" name="q8" value="A"> Light nucleus splits<br>
+    <input type="radio" name="q8" value="B"> Heavy nucleus splits<br>
+    <input type="radio" name="q8" value="C"> Two nuclei combine<br>
+
+    <p>9. Nuclear fusion takes place in:</p>
+    <input type="radio" name="q9" value="A"> Nuclear reactor<br>
+    <input type="radio" name="q9" value="B"> Sun<br>
+    <input type="radio" name="q9" value="C"> Thermometer<br>
+
+    <p>10. Which of the following is conserved in nuclear reactions?</p>
+    <input type="radio" name="q10" value="A"> Charge<br>
+    <input type="radio" name="q10" value="B"> Nucleon number<br>
+    <input type="radio" name="q10" value="C"> All of the above<br>
+
+    <p>11. The energy released in a nuclear reaction is due to:</p>
+    <input type="radio" name="q11" value="A"> Mass defect<br>
+    <input type="radio" name="q11" value="B"> Heat<br>
+    <input type="radio" name="q11" value="C"> Light<br>
+
+    <p>12. The process of combining lighter nuclei is called:</p>
+    <input type="radio" name="q12" value="A"> Fission<br>
+    <input type="radio" name="q12" value="B"> Fusion<br>
+    <input type="radio" name="q12" value="C"> Decay<br>
+
+    <p>13. What is the mass number of a nucleus?</p>
+    <input type="radio" name="q13" value="A"> Number of protons<br>
+    <input type="radio" name="q13" value="B"> Number of neutrons<br>
+    <input type="radio" name="q13" value="C"> Sum of protons and neutrons<br>
+
+    <p>14. Alpha particle is:</p>
+    <input type="radio" name="q14" value="A"> 2 protons and 2 neutrons<br>
+    <input type="radio" name="q14" value="B"> 2 electrons and 2 neutrons<br>
+    <input type="radio" name="q14" value="C"> 1 proton and 1 neutron<br>
+
+    <p>15. The equation E = mc² relates:</p>
+    <input type="radio" name="q15" value="A"> Energy and mass<br>
+    <input type="radio" name="q15" value="B"> Energy and time<br>
+    <input type="radio" name="q15" value="C"> Mass and time<br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "C",
+    q3: "B",
+    q4: "A",
+    q5: "B",
+    q6: "B",
+    q7: "B",
+    q8: "B",
+    q9: "B",
+    q10: "C",
+    q11: "A",
+    q12: "B",
+    q13: "C",
+    q14: "A",
+    q15: "A"
+  };
+
+  const form = document.forms["quiz-form"];
+  for (let i = 1; i <= 15; i++) {
+    if (form[`q${i}`].value === answers[`q${i}`]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    `<h3>Your Score: ${score}/15</h3>`;
+}
+</script>
+<div id="quiz-container-ch16">
+  <h2>Quiz: Semiconductor Electronics (15 Questions)</h2>
+  <form id="quiz-form">
+
+    <p>1. Which of the following is a semiconductor?</p>
+    <input type="radio" name="q1" value="A"> Copper<br>
+    <input type="radio" name="q1" value="B"> Silicon<br>
+    <input type="radio" name="q1" value="C"> Silver<br>
+
+    <p>2. The energy band gap in a semiconductor is:</p>
+    <input type="radio" name="q2" value="A"> 0 eV<br>
+    <input type="radio" name="q2" value="B"> 1 to 2 eV<br>
+    <input type="radio" name="q2" value="C"> More than 5 eV<br>
+
+    <p>3. In an intrinsic semiconductor, the number of electrons is:</p>
+    <input type="radio" name="q3" value="A"> Greater than holes<br>
+    <input type="radio" name="q3" value="B"> Less than holes<br>
+    <input type="radio" name="q3" value="C"> Equal to holes<br>
+
+    <p>4. Doping increases:</p>
+    <input type="radio" name="q4" value="A"> Energy gap<br>
+    <input type="radio" name="q4" value="B"> Conductivity<br>
+    <input type="radio" name="q4" value="C"> Resistance<br>
+
+    <p>5. An n-type semiconductor is formed by doping with:</p>
+    <input type="radio" name="q5" value="A"> Trivalent atom<br>
+    <input type="radio" name="q5" value="B"> Pentavalent atom<br>
+    <input type="radio" name="q5" value="C"> Divalent atom<br>
+
+    <p>6. Majority carriers in p-type semiconductors are:</p>
+    <input type="radio" name="q6" value="A"> Electrons<br>
+    <input type="radio" name="q6" value="B"> Holes<br>
+    <input type="radio" name="q6" value="C"> Ions<br>
+
+    <p>7. In a p-n junction diode under forward bias, the resistance is:</p>
+    <input type="radio" name="q7" value="A"> High<br>
+    <input type="radio" name="q7" value="B"> Low<br>
+    <input type="radio" name="q7" value="C"> Infinite<br>
+
+    <p>8. Which device converts AC to DC?</p>
+    <input type="radio" name="q8" value="A"> Transistor<br>
+    <input type="radio" name="q8" value="B"> Rectifier<br>
+    <input type="radio" name="q8" value="C"> Amplifier<br>
+
+    <p>9. A Zener diode is used as:</p>
+    <input type="radio" name="q9" value="A"> Switch<br>
+    <input type="radio" name="q9" value="B"> Voltage regulator<br>
+    <input type="radio" name="q9" value="C"> Amplifier<br>
+
+    <p>10. In a transistor, current flows from:</p>
+    <input type="radio" name="q10" value="A"> Collector to base<br>
+    <input type="radio" name="q10" value="B"> Emitter to base<br>
+    <input type="radio" name="q10" value="C"> Collector to emitter<br>
+
+    <p>11. Transistors are used as:</p>
+    <input type="radio" name="q11" value="A"> Oscillators<br>
+    <input type="radio" name="q11" value="B"> Amplifiers<br>
+    <input type="radio" name="q11" value="C"> Both A and B<br>
+
+    <p>12. The region between p and n sides in a p-n junction is called:</p>
+    <input type="radio" name="q12" value="A"> Neutral region<br>
+    <input type="radio" name="q12" value="B"> Depletion region<br>
+    <input type="radio" name="q12" value="C"> Doping zone<br>
+
+    <p>13. A transistor has:</p>
+    <input type="radio" name="q13" value="A"> Two layers<br>
+    <input type="radio" name="q13" value="B"> Three terminals<br>
+    <input type="radio" name="q13" value="C"> One junction<br>
+
+    <p>14. Which material is commonly used in IC fabrication?</p>
+    <input type="radio" name="q14" value="A"> Silicon<br>
+    <input type="radio" name="q14" value="B"> Copper<br>
+    <input type="radio" name="q14" value="C"> Aluminum<br>
+
+    <p>15. In logic gates, the basic building blocks are:</p>
+    <input type="radio" name="q15" value="A"> Resistors<br>
+    <input type="radio" name="q15" value="B"> Semiconductors<br>
+    <input type="radio" name="q15" value="C"> Inductors<br>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+  const answers = {
+    q1: "B",
+    q2: "B",
+    q3: "C",
+    q4: "B",
+    q5: "B",
+    q6: "B",
+    q7: "B",
+    q8: "B",
+    q9: "B",
+    q10: "B",
+    q11: "C",
+    q12: "B",
+    q13: "B",
+    q14: "A",
+    q15: "B"
+  };
+
+  const form = document.forms["quiz-form"];
+  for (let i = 1; i <= 15; i++) {
+    if (form[`q${i}`].value === answers[`q${i}`]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    `<h3>Your Score: ${score}/15</h3>`;
+}
+</script>
+
+</div>
+</body>
+</html>
+
+
+

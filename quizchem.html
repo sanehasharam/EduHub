@@ -1,0 +1,1589 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+  <title>Electric Charges and Fields Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff9f9;
+      padding: 30px;
+    }
+    #quiz-container {
+      max-width: 100%;
+      margin: auto;
+      background-color: #ffe6ec;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #ccc;
+    }
+    h2 {
+      text-align: center;
+      color: #cc0066;
+    }
+    button {
+      background-color: #ff66a3;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 15px;
+    }
+    #result {
+      font-size: 20px;
+      font-weight: bold;
+      color: #009900;
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="quiz-container">
+    <div id="quiz-container-ch1">
+  <h2>Quiz: The Solid State (15 Questions)</h2>
+  <form id="quiz-form-ch1">
+
+    <p>1. Which type of solid has high melting point and conducts electricity in molten state?</p>
+    <input type="radio" name="q1" value="A"> Molecular solids<br>
+    <input type="radio" name="q1" value="B"> Ionic solids<br>
+    <input type="radio" name="q1" value="C"> Metallic solids<br>
+
+    <p>2. Which of the following is a crystalline solid?</p>
+    <input type="radio" name="q2" value="A"> Glass<br>
+    <input type="radio" name="q2" value="B"> Quartz<br>
+    <input type="radio" name="q2" value="C"> Rubber<br>
+
+    <p>3. Which defect reduces the density of a crystal?</p>
+    <input type="radio" name="q3" value="A"> Frenkel defect<br>
+    <input type="radio" name="q3" value="B"> Schottky defect<br>
+    <input type="radio" name="q3" value="C"> Metal excess defect<br>
+
+    <p>4. Coordination number in FCC unit cell is:</p>
+    <input type="radio" name="q4" value="A"> 6<br>
+    <input type="radio" name="q4" value="B"> 8<br>
+    <input type="radio" name="q4" value="C"> 12<br>
+
+    <p>5. Packing efficiency of simple cubic unit cell is:</p>
+    <input type="radio" name="q5" value="A"> 68%<br>
+    <input type="radio" name="q5" value="B"> 74%<br>
+    <input type="radio" name="q5" value="C"> 52.4%<br>
+
+    <p>6. Example of a covalent network solid is:</p>
+    <input type="radio" name="q6" value="A"> NaCl<br>
+    <input type="radio" name="q6" value="B"> Diamond<br>
+    <input type="radio" name="q6" value="C"> Ice<br>
+
+    <p>7. In body centered cubic structure, number of atoms per unit cell is:</p>
+    <input type="radio" name="q7" value="A"> 1<br>
+    <input type="radio" name="q7" value="B"> 2<br>
+    <input type="radio" name="q7" value="C"> 4<br>
+
+    <p>8. Anisotropy is observed in:</p>
+    <input type="radio" name="q8" value="A"> Crystalline solids<br>
+    <input type="radio" name="q8" value="B"> Amorphous solids<br>
+    <input type="radio" name="q8" value="C"> Liquids<br>
+
+    <p>9. Which unit cell has atoms only at the corners?</p>
+    <input type="radio" name="q9" value="A"> FCC<br>
+    <input type="radio" name="q9" value="B"> BCC<br>
+    <input type="radio" name="q9" value="C"> Simple cubic<br>
+
+    <p>10. In Frenkel defect:</p>
+    <input type="radio" name="q10" value="A"> An ion is missing from the lattice<br>
+    <input type="radio" name="q10" value="B"> An ion leaves its site and occupies an interstitial site<br>
+    <input type="radio" name="q10" value="C"> Extra ion is added<br>
+
+    <p>11. Edge length of a unit cell is denoted by:</p>
+    <input type="radio" name="q11" value="A"> R<br>
+    <input type="radio" name="q11" value="B"> a<br>
+    <input type="radio" name="q11" value="C"> d<br>
+
+    <p>12. Which solid is isotropic?</p>
+    <input type="radio" name="q12" value="A"> Quartz<br>
+    <input type="radio" name="q12" value="B"> Glass<br>
+    <input type="radio" name="q12" value="C"> NaCl<br>
+
+    <p>13. Number of octahedral voids in ‘n’ spheres is:</p>
+    <input type="radio" name="q13" value="A"> n<br>
+    <input type="radio" name="q13" value="B"> 2n<br>
+    <input type="radio" name="q13" value="C"> n/2<br>
+
+    <p>14. The type of solid defect that leads to color in crystals is:</p>
+    <input type="radio" name="q14" value="A"> Frenkel defect<br>
+    <input type="radio" name="q14" value="B"> Metal excess defect<br>
+    <input type="radio" name="q14" value="C"> Vacancy defect<br>
+
+    <p>15. A metal crystallizes in BCC structure. The number of nearest neighbors is:</p>
+    <input type="radio" name="q15" value="A"> 6<br>
+    <input type="radio" name="q15" value="B"> 8<br>
+    <input type="radio" name="q15" value="C"> 12<br>
+
+    <button type="button" onclick="checkAnswersCh1()">Submit</button>
+  </form>
+
+  <div id="result-ch1"></div>
+</div>
+
+<script>
+function getOptionText(form, qName, value) {
+  const inputs = form.querySelectorAll(`input[name="${qName}"]`);
+  for (const input of inputs) {
+    if (input.value === value) {
+      const labelText = input.nextSibling && input.nextSibling.nodeType === Node.TEXT_NODE
+        ? input.nextSibling.textContent.trim()
+        : "";
+      return labelText || value;
+    }
+  }
+  return value;
+}
+
+function getQuestionText(form, index) {
+  const questions = form.querySelectorAll("p");
+  return questions[index - 1] ? questions[index - 1].textContent.trim() : `Question ${index}`;
+}
+
+function renderQuizResult(resultId, score, wrongItems) {
+  let html = `<h3>Your Score: ${score}/15</h3>`;
+  if (wrongItems.length) {
+    html += `<h4>Wrong questions</h4><ul>`;
+    wrongItems.forEach(item => {
+      html += `<li><strong>Question ${item.question}:</strong> ${item.questionText}<br>` +
+        `Your answer: <strong>${item.selectedText}</strong> — Correct answer: <strong>${item.correctText}</strong></li>`;
+    });
+    html += `</ul>`;
+  }
+  document.getElementById(resultId).innerHTML = html;
+}
+
+function checkAnswers(resultId, formName, answers) {
+  const form = document.forms[formName];
+  let score = 0;
+  const wrongItems = [];
+  const total = Object.keys(answers).length;
+
+  for (let i = 1; i <= total; i++) {
+    const qName = `q${i}`;
+    const selected = form[qName].value;
+    const correct = answers[qName];
+
+    if (selected === correct) {
+      score++;
+    } else {
+      wrongItems.push({
+        question: i,
+        questionText: getQuestionText(form, i),
+        selectedText: selected ? getOptionText(form, qName, selected) : "No answer",
+        correctText: getOptionText(form, qName, correct)
+      });
+    }
+  }
+
+  renderQuizResult(resultId, score, wrongItems);
+}
+
+function checkAnswersCh1() {
+  checkAnswers("result-ch1", "quiz-form-ch1", {
+    q1: "B",
+    q2: "B",
+    q3: "B",
+    q4: "C",
+    q5: "C",
+    q6: "B",
+    q7: "B",
+    q8: "A",
+    q9: "C",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "A",
+    q14: "B",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch2">
+  <h2>Quiz: Chapter 2 – Solutions (15 Questions)</h2>
+  <form id="quiz-form-ch2">
+
+    <p>1. Which of the following is a colligative property?</p>
+    <input type="radio" name="q1" value="A"> Refractive index<br>
+    <input type="radio" name="q1" value="B"> Boiling point<br>
+    <input type="radio" name="q1" value="C"> Relative lowering of vapor pressure<br>
+
+    <p>2. Which unit is used for expressing molality?</p>
+    <input type="radio" name="q2" value="A"> mol/L<br>
+    <input type="radio" name="q2" value="B"> mol/kg<br>
+    <input type="radio" name="q2" value="C"> g/L<br>
+
+    <p>3. Which solution shows a negative deviation from Raoult's law?</p>
+    <input type="radio" name="q3" value="A"> Acetone + Chloroform<br>
+    <input type="radio" name="q3" value="B"> Benzene + Toluene<br>
+    <input type="radio" name="q3" value="C"> Ethanol + Water<br>
+
+    <p>4. The Van’t Hoff factor for NaCl is approximately:</p>
+    <input type="radio" name="q4" value="A"> 1<br>
+    <input type="radio" name="q4" value="B"> 2<br>
+    <input type="radio" name="q4" value="C"> 3<br>
+
+    <p>5. Which law governs the solubility of gases in liquids?</p>
+    <input type="radio" name="q5" value="A"> Raoult’s law<br>
+    <input type="radio" name="q5" value="B"> Henry’s law<br>
+    <input type="radio" name="q5" value="C"> Dalton’s law<br>
+
+    <p>6. Molality is independent of:</p>
+    <input type="radio" name="q6" value="A"> Temperature<br>
+    <input type="radio" name="q6" value="B"> Pressure<br>
+    <input type="radio" name="q6" value="C"> Both A and B<br>
+
+    <p>7. Which of the following is expressed as mass percentage?</p>
+    <input type="radio" name="q7" value="A"> (Mass of solute / Volume of solution) × 100<br>
+    <input type="radio" name="q7" value="B"> (Mass of solute / Mass of solution) × 100<br>
+    <input type="radio" name="q7" value="C"> (Moles of solute / Volume of solvent) × 100<br>
+
+    <p>8. What is the effect of pressure on solubility of gases in liquids?</p>
+    <input type="radio" name="q8" value="A"> Increases<br>
+    <input type="radio" name="q8" value="B"> Decreases<br>
+    <input type="radio" name="q8" value="C"> No effect<br>
+
+    <p>9. Boiling point elevation is directly proportional to:</p>
+    <input type="radio" name="q9" value="A"> Molarity<br>
+    <input type="radio" name="q9" value="B"> Molality<br>
+    <input type="radio" name="q9" value="C"> Normality<br>
+
+    <p>10. Which solution shows ideal behavior?</p>
+    <input type="radio" name="q10" value="A"> Acetone + Water<br>
+    <input type="radio" name="q10" value="B"> Benzene + Toluene<br>
+    <input type="radio" name="q10" value="C"> HCl + Water<br>
+
+    <p>11. Depression in freezing point is used to determine:</p>
+    <input type="radio" name="q11" value="A"> Molar mass<br>
+    <input type="radio" name="q11" value="B"> Volume<br>
+    <input type="radio" name="q11" value="C"> Density<br>
+
+    <p>12. Azeotropes are formed by:</p>
+    <input type="radio" name="q12" value="A"> Ideal solutions<br>
+    <input type="radio" name="q12" value="B"> Non-ideal solutions<br>
+    <input type="radio" name="q12" value="C"> Supersaturated solutions<br>
+
+    <p>13. Henry's constant increases with:</p>
+    <input type="radio" name="q13" value="A"> Decreasing temperature<br>
+    <input type="radio" name="q13" value="B"> Increasing temperature<br>
+    <input type="radio" name="q13" value="C"> Constant temperature<br>
+
+    <p>14. Osmosis is the movement of solvent from:</p>
+    <input type="radio" name="q14" value="A"> Lower concentration to higher concentration<br>
+    <input type="radio" name="q14" value="B"> Higher concentration to lower concentration<br>
+    <input type="radio" name="q14" value="C"> Both directions equally<br>
+
+    <p>15. Van’t Hoff factor for K<sub>2</sub>SO<sub>4</sub> is:</p>
+    <input type="radio" name="q15" value="A"> 2<br>
+    <input type="radio" name="q15" value="B"> 3<br>
+    <input type="radio" name="q15" value="C"> 1<br>
+
+    <button type="button" onclick="checkAnswersCh2()">Submit</button>
+  </form>
+
+  <div id="result-ch2"></div>
+</div>
+
+<script>
+function checkAnswersCh2() {
+  checkAnswers("result-ch2", "quiz-form-ch2", {
+    q1: "C",
+    q2: "B",
+    q3: "A",
+    q4: "B",
+    q5: "B",
+    q6: "C",
+    q7: "B",
+    q8: "A",
+    q9: "B",
+    q10: "B",
+    q11: "A",
+    q12: "B",
+    q13: "B",
+    q14: "A",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch3">
+  <h2>Quiz: Chapter 3 – Electrochemistry (15 Questions)</h2>
+  <form id="quiz-form-ch3">
+
+    <p>1. Electrolysis of molten NaCl produces:</p>
+    <input type="radio" name="q1" value="A"> Na at cathode, Cl₂ at anode<br>
+    <input type="radio" name="q1" value="B"> Cl₂ at cathode, Na at anode<br>
+    <input type="radio" name="q1" value="C"> NaCl at both electrodes<br>
+
+    <p>2. Which of the following is not a unit of conductivity?</p>
+    <input type="radio" name="q2" value="A"> S m⁻¹<br>
+    <input type="radio" name="q2" value="B"> ohm⁻¹ cm⁻¹<br>
+    <input type="radio" name="q2" value="C"> ohm cm<br>
+
+    <p>3. Which electrode is used as reference electrode?</p>
+    <input type="radio" name="q3" value="A"> Platinum<br>
+    <input type="radio" name="q3" value="B"> Standard hydrogen electrode<br>
+    <input type="radio" name="q3" value="C"> Zinc<br>
+
+    <p>4. The cell in which electrical energy is used to drive a non-spontaneous reaction is:</p>
+    <input type="radio" name="q4" value="A"> Electrolytic cell<br>
+    <input type="radio" name="q4" value="B"> Galvanic cell<br>
+    <input type="radio" name="q4" value="C"> Voltaic cell<br>
+
+    <p>5. The standard electrode potential of hydrogen electrode is:</p>
+    <input type="radio" name="q5" value="A"> +1.0 V<br>
+    <input type="radio" name="q5" value="B"> -1.0 V<br>
+    <input type="radio" name="q5" value="C"> 0.0 V<br>
+
+    <p>6. Nernst equation is used to calculate:</p>
+    <input type="radio" name="q6" value="A"> Free energy<br>
+    <input type="radio" name="q6" value="B"> Cell potential<br>
+    <input type="radio" name="q6" value="C"> EMF of battery<br>
+
+    <p>7. Electrochemical cells convert:</p>
+    <input type="radio" name="q7" value="A"> Mechanical energy to chemical<br>
+    <input type="radio" name="q7" value="B"> Electrical energy to chemical<br>
+    <input type="radio" name="q7" value="C"> Chemical energy to electrical<br>
+
+    <p>8. Which of the following does not affect conductivity?</p>
+    <input type="radio" name="q8" value="A"> Temperature<br>
+    <input type="radio" name="q8" value="B"> Concentration<br>
+    <input type="radio" name="q8" value="C"> Color of electrolyte<br>
+
+    <p>9. The relation between Gibbs free energy and EMF is:</p>
+    <input type="radio" name="q9" value="A"> ΔG = nFE<sup>cell</sup><br>
+    <input type="radio" name="q9" value="B"> ΔG = -nFE<sup>cell</sup><br>
+    <input type="radio" name="q9" value="C"> ΔG = RTlnK<br>
+
+    <p>10. The SI unit of molar conductivity is:</p>
+    <input type="radio" name="q10" value="A"> S m² mol⁻¹<br>
+    <input type="radio" name="q10" value="B"> ohm⁻¹ m⁻¹<br>
+    <input type="radio" name="q10" value="C"> S mol⁻¹ m⁻²<br>
+
+    <p>11. The metal which does not liberate H₂ from acid is:</p>
+    <input type="radio" name="q11" value="A"> Mg<br>
+    <input type="radio" name="q11" value="B"> Zn<br>
+    <input type="radio" name="q11" value="C"> Cu<br>
+
+    <p>12. EMF of the cell can be calculated using:</p>
+    <input type="radio" name="q12" value="A"> Nernst equation<br>
+    <input type="radio" name="q12" value="B"> Arrhenius equation<br>
+    <input type="radio" name="q12" value="C"> Clausius equation<br>
+
+    <p>13. A salt bridge is used to:</p>
+    <input type="radio" name="q13" value="A"> Allow gas transfer<br>
+    <input type="radio" name="q13" value="B"> Maintain electrical neutrality<br>
+    <input type="radio" name="q13" value="C"> Block the flow of ions<br>
+
+    <p>14. The EMF of a cell becomes zero when:</p>
+    <input type="radio" name="q14" value="A"> Temperature is raised<br>
+    <input type="radio" name="q14" value="B"> Cell reaction reaches equilibrium<br>
+    <input type="radio" name="q14" value="C"> Electrodes dissolve<br>
+
+    <p>15. Faraday’s first law relates:</p>
+    <input type="radio" name="q15" value="A"> Amount of heat and voltage<br>
+    <input type="radio" name="q15" value="B"> Amount of electricity and mass<br>
+    <input type="radio" name="q15" value="C"> Temperature and resistance<br>
+
+    <button type="button" onclick="checkAnswersCh3()">Submit</button>
+  </form>
+
+  <div id="result-ch3"></div>
+</div>
+
+<script>
+function checkAnswersCh3() {
+  checkAnswers("result-ch3", "quiz-form-ch3", {
+    q1: "A",
+    q2: "C",
+    q3: "B",
+    q4: "A",
+    q5: "C",
+    q6: "B",
+    q7: "C",
+    q8: "C",
+    q9: "B",
+    q10: "A",
+    q11: "C",
+    q12: "A",
+    q13: "B",
+    q14: "B",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch4">
+  <h2>Quiz: Chapter 4 – Chemical Kinetics (15 Questions)</h2>
+  <form id="quiz-form-ch4">
+
+    <p>1. The rate of a reaction is expressed as:</p>
+    <input type="radio" name="q1" value="A"> Change in concentration per unit time<br>
+    <input type="radio" name="q1" value="B"> Time per change in concentration<br>
+    <input type="radio" name="q1" value="C"> Moles x Time<br>
+
+    <p>2. Unit of rate constant for a first order reaction is:</p>
+    <input type="radio" name="q2" value="A"> mol⁻¹ L s⁻¹<br>
+    <input type="radio" name="q2" value="B"> s⁻¹<br>
+    <input type="radio" name="q2" value="C"> mol L⁻¹ s⁻¹<br>
+
+    <p>3. Half-life of a first order reaction is:</p>
+    <input type="radio" name="q3" value="A"> Directly proportional to initial concentration<br>
+    <input type="radio" name="q3" value="B"> Inversely proportional to initial concentration<br>
+    <input type="radio" name="q3" value="C"> Independent of initial concentration<br>
+
+    <p>4. In a zero-order reaction, rate is:</p>
+    <input type="radio" name="q4" value="A"> Constant<br>
+    <input type="radio" name="q4" value="B"> Depends on concentration<br>
+    <input type="radio" name="q4" value="C"> Depends on time<br>
+
+    <p>5. Activation energy is:</p>
+    <input type="radio" name="q5" value="A"> Minimum energy required for a reaction<br>
+    <input type="radio" name="q5" value="B"> Energy released during reaction<br>
+    <input type="radio" name="q5" value="C"> Energy of reactants<br>
+
+    <p>6. Arrhenius equation relates rate constant with:</p>
+    <input type="radio" name="q6" value="A"> Temperature<br>
+    <input type="radio" name="q6" value="B"> Pressure<br>
+    <input type="radio" name="q6" value="C"> Concentration<br>
+
+    <p>7. Which of the following increases reaction rate?</p>
+    <input type="radio" name="q7" value="A"> Catalyst<br>
+    <input type="radio" name="q7" value="B"> Impurity<br>
+    <input type="radio" name="q7" value="C"> Product<br>
+
+    <p>8. The slope of log[R] vs time graph for first order is:</p>
+    <input type="radio" name="q8" value="A"> Positive<br>
+    <input type="radio" name="q8" value="B"> Zero<br>
+    <input type="radio" name="q8" value="C"> Negative<br>
+
+    <p>9. Rate law is determined by:</p>
+    <input type="radio" name="q9" value="A"> Balanced equation<br>
+    <input type="radio" name="q9" value="B"> Experimental data<br>
+    <input type="radio" name="q9" value="C"> Product concentration<br>
+
+    <p>10. Molecularity of a reaction can be:</p>
+    <input type="radio" name="q10" value="A"> Fractional<br>
+    <input type="radio" name="q10" value="B"> Whole number only<br>
+    <input type="radio" name="q10" value="C"> Zero<br>
+
+    <p>11. The value of rate constant changes with:</p>
+    <input type="radio" name="q11" value="A"> Time<br>
+    <input type="radio" name="q11" value="B"> Temperature<br>
+    <input type="radio" name="q11" value="C"> Concentration<br>
+
+    <p>12. Which one is not correct for first-order reactions?</p>
+    <input type="radio" name="q12" value="A"> Half-life is constant<br>
+    <input type="radio" name="q12" value="B"> Rate depends on concentration<br>
+    <input type="radio" name="q12" value="C"> Rate is independent of concentration<br>
+
+    <p>13. A catalyst:</p>
+    <input type="radio" name="q13" value="A"> Changes equilibrium position<br>
+    <input type="radio" name="q13" value="B"> Decreases activation energy<br>
+    <input type="radio" name="q13" value="C"> Increases ΔH<br>
+
+    <p>14. Units of rate constant for zero-order reaction:</p>
+    <input type="radio" name="q14" value="A"> mol L⁻¹ s⁻¹<br>
+    <input type="radio" name="q14" value="B"> s⁻¹<br>
+    <input type="radio" name="q14" value="C"> L mol⁻¹ s⁻¹<br>
+
+    <p>15. Which expression represents Arrhenius equation?</p>
+    <input type="radio" name="q15" value="A"> k = Ae<sup>-Ea/RT</sup><br>
+    <input type="radio" name="q15" value="B"> k = A + EaT<br>
+    <input type="radio" name="q15" value="C"> k = A/T<br>
+
+    <button type="button" onclick="checkAnswersCh4()">Submit</button>
+  </form>
+
+  <div id="result-ch4"></div>
+</div>
+
+<script>
+function checkAnswersCh4() {
+  checkAnswers("result-ch4", "quiz-form-ch4", {
+    q1: "A",
+    q2: "B",
+    q3: "C",
+    q4: "A",
+    q5: "A",
+    q6: "A",
+    q7: "A",
+    q8: "C",
+    q9: "B",
+    q10: "B",
+    q11: "B",
+    q12: "C",
+    q13: "B",
+    q14: "A",
+    q15: "A"
+  });
+}
+</script>
+<div id="quiz-container-ch5">
+  <h2>Quiz: Chapter 5 – Surface Chemistry (15 Questions)</h2>
+  <form id="quiz-form-ch5">
+
+    <p>1. The process of settling of colloidal particles is called:</p>
+    <input type="radio" name="q1" value="A"> Peptization<br>
+    <input type="radio" name="q1" value="B"> Coagulation<br>
+    <input type="radio" name="q1" value="C"> Dialysis<br>
+
+    <p>2. Which of the following is a lyophobic colloid?</p>
+    <input type="radio" name="q2" value="A"> Gum<br>
+    <input type="radio" name="q2" value="B"> Starch<br>
+    <input type="radio" name="q2" value="C"> Gold sol<br>
+
+    <p>3. Which method is used to purify colloids?</p>
+    <input type="radio" name="q3" value="A"> Filtration<br>
+    <input type="radio" name="q3" value="B"> Dialysis<br>
+    <input type="radio" name="q3" value="C"> Distillation<br>
+
+    <p>4. Tyndall effect is observed in:</p>
+    <input type="radio" name="q4" value="A"> True solution<br>
+    <input type="radio" name="q4" value="B"> Suspension<br>
+    <input type="radio" name="q4" value="C"> Colloidal solution<br>
+
+    <p>5. The scattering of light by colloidal particles is called:</p>
+    <input type="radio" name="q5" value="A"> Brownian movement<br>
+    <input type="radio" name="q5" value="B"> Tyndall effect<br>
+    <input type="radio" name="q5" value="C"> Coagulation<br>
+
+    <p>6. Adsorption is accompanied by:</p>
+    <input type="radio" name="q6" value="A"> Increase in enthalpy<br>
+    <input type="radio" name="q6" value="B"> Decrease in enthalpy<br>
+    <input type="radio" name="q6" value="C"> No change in enthalpy<br>
+
+    <p>7. Physical adsorption is also called:</p>
+    <input type="radio" name="q7" value="A"> Chemisorption<br>
+    <input type="radio" name="q7" value="B"> Van der Waals adsorption<br>
+    <input type="radio" name="q7" value="C"> Hydrogen bonding<br>
+
+    <p>8. Which enzyme is used in the manufacture of ethyl alcohol from molasses?</p>
+    <input type="radio" name="q8" value="A"> Zymase<br>
+    <input type="radio" name="q8" value="B"> Maltase<br>
+    <input type="radio" name="q8" value="C"> Diastase<br>
+
+    <p>9. Which of the following increases the rate of adsorption?</p>
+    <input type="radio" name="q9" value="A"> Increase in temperature (chemisorption)<br>
+    <input type="radio" name="q9" value="B"> Decrease in surface area<br>
+    <input type="radio" name="q9" value="C"> Low pressure<br>
+
+    <p>10. Which is true for chemisorption?</p>
+    <input type="radio" name="q10" value="A"> It is reversible<br>
+    <input type="radio" name="q10" value="B"> It is highly specific<br>
+    <input type="radio" name="q10" value="C"> Occurs at low temperature<br>
+
+    <p>11. What is Brownian movement?</p>
+    <input type="radio" name="q11" value="A"> Sedimentation<br>
+    <input type="radio" name="q11" value="B"> Scattering of light<br>
+    <input type="radio" name="q11" value="C"> Random motion of colloidal particles<br>
+
+    <p>12. Which factor affects the adsorption of a gas on a solid?</p>
+    <input type="radio" name="q12" value="A"> Pressure<br>
+    <input type="radio" name="q12" value="B"> Surface area<br>
+    <input type="radio" name="q12" value="C"> Both A and B<br>
+
+    <p>13. Which of the following is not a characteristic of colloids?</p>
+    <input type="radio" name="q13" value="A"> Tyndall effect<br>
+    <input type="radio" name="q13" value="B"> Brownian movement<br>
+    <input type="radio" name="q13" value="C"> Crystallinity<br>
+
+    <p>14. The charge on sol particles is due to:</p>
+    <input type="radio" name="q14" value="A"> Preferential adsorption<br>
+    <input type="radio" name="q14" value="B"> Brownian motion<br>
+    <input type="radio" name="q14" value="C"> Coagulation<br>
+
+    <p>15. Gold number is:</p>
+    <input type="radio" name="q15" value="A"> Amount of lyophilic colloid protecting gold sol<br>
+    <input type="radio" name="q15" value="B"> Amount of electrolyte required for coagulation<br>
+    <input type="radio" name="q15" value="C"> Number of gold atoms<br>
+
+    <button type="button" onclick="checkAnswersCh5()">Submit</button>
+  </form>
+
+  <div id="result-ch5"></div>
+</div>
+
+<script>
+function checkAnswersCh5() {
+  checkAnswers("result-ch5", "quiz-form-ch5", {
+    q1: "B",
+    q2: "C",
+    q3: "B",
+    q4: "C",
+    q5: "B",
+    q6: "B",
+    q7: "B",
+    q8: "A",
+    q9: "A",
+    q10: "B",
+    q11: "C",
+    q12: "C",
+    q13: "C",
+    q14: "A",
+    q15: "A"
+  });
+}
+</script>
+<div id="quiz-container-ch6">
+  <h2>Quiz: Chapter 6 – General Principles and Processes of Isolation of Elements (15 Questions)</h2>
+  <form id="quiz-form-ch6">
+
+    <p>1. The process of heating the ore strongly in the presence of air is called:</p>
+    <input type="radio" name="q1" value="A"> Calcination<br>
+    <input type="radio" name="q1" value="B"> Roasting<br>
+    <input type="radio" name="q1" value="C"> Smelting<br>
+
+    <p>2. The removal of gangue from the ore is known as:</p>
+    <input type="radio" name="q2" value="A"> Froth flotation<br>
+    <input type="radio" name="q2" value="B"> Concentration<br>
+    <input type="radio" name="q2" value="C"> Roasting<br>
+
+    <p>3. The ore of aluminium is:</p>
+    <input type="radio" name="q3" value="A"> Bauxite<br>
+    <input type="radio" name="q3" value="B"> Hematite<br>
+    <input type="radio" name="q3" value="C"> Galena<br>
+
+    <p>4. Which process is used to extract a metal in its molten state using electricity?</p>
+    <input type="radio" name="q4" value="A"> Reduction<br>
+    <input type="radio" name="q4" value="B"> Electrolysis<br>
+    <input type="radio" name="q4" value="C"> Roasting<br>
+
+    <p>5. The principle of zone refining is based on:</p>
+    <input type="radio" name="q5" value="A"> Sublimation<br>
+    <input type="radio" name="q5" value="B"> Boiling point<br>
+    <input type="radio" name="q5" value="C"> Differences in solubility<br>
+
+    <p>6. Which of the following is used in the froth flotation process?</p>
+    <input type="radio" name="q6" value="A"> Pine oil<br>
+    <input type="radio" name="q6" value="B"> Kerosene<br>
+    <input type="radio" name="q6" value="C"> Diesel<br>
+
+    <p>7. Which metal is refined using Mond's process?</p>
+    <input type="radio" name="q7" value="A"> Zinc<br>
+    <input type="radio" name="q7" value="B"> Nickel<br>
+    <input type="radio" name="q7" value="C"> Copper<br>
+
+    <p>8. Which method is used for the concentration of sulphide ores?</p>
+    <input type="radio" name="q8" value="A"> Hydraulic washing<br>
+    <input type="radio" name="q8" value="B"> Froth flotation<br>
+    <input type="radio" name="q8" value="C"> Magnetic separation<br>
+
+    <p>9. In metallurgy, flux is used to:</p>
+    <input type="radio" name="q9" value="A"> Remove volatile impurities<br>
+    <input type="radio" name="q9" value="B"> Reduce metal oxide<br>
+    <input type="radio" name="q9" value="C"> Remove gangue as slag<br>
+
+    <p>10. Which of the following is a carbonate ore?</p>
+    <input type="radio" name="q10" value="A"> Bauxite<br>
+    <input type="radio" name="q10" value="B"> Malachite<br>
+    <input type="radio" name="q10" value="C"> Magnetite<br>
+
+    <p>11. Which metal is obtained by electrolytic reduction of fused bauxite?</p>
+    <input type="radio" name="q11" value="A"> Iron<br>
+    <input type="radio" name="q11" value="B"> Zinc<br>
+    <input type="radio" name="q11" value="C"> Aluminium<br>
+
+    <p>12. Which of the following is a sulphide ore?</p>
+    <input type="radio" name="q12" value="A"> Haematite<br>
+    <input type="radio" name="q12" value="B"> Galena<br>
+    <input type="radio" name="q12" value="C"> Bauxite<br>
+
+    <p>13. Which of these processes is used to refine zirconium?</p>
+    <input type="radio" name="q13" value="A"> Distillation<br>
+    <input type="radio" name="q13" value="B"> Van Arkel Method<br>
+    <input type="radio" name="q13" value="C"> Liquation<br>
+
+    <p>14. Liquation method is used for refining:</p>
+    <input type="radio" name="q14" value="A"> Tin<br>
+    <input type="radio" name="q14" value="B"> Copper<br>
+    <input type="radio" name="q14" value="C"> Iron<br>
+
+    <p>15. The temperature at which metal melts is:</p>
+    <input type="radio" name="q15" value="A"> Boiling point<br>
+    <input type="radio" name="q15" value="B"> Freezing point<br>
+    <input type="radio" name="q15" value="C"> Melting point<br>
+
+    <button type="button" onclick="checkAnswersCh6()">Submit</button>
+  </form>
+
+  <div id="result-ch6"></div>
+</div>
+
+<script>
+function checkAnswersCh6() {
+  checkAnswers("result-ch6", "quiz-form-ch6", {
+    q1: "B",
+    q2: "B",
+    q3: "A",
+    q4: "B",
+    q5: "C",
+    q6: "A",
+    q7: "B",
+    q8: "B",
+    q9: "C",
+    q10: "B",
+    q11: "C",
+    q12: "B",
+    q13: "B",
+    q14: "A",
+    q15: "C"
+  });
+}
+</script>
+<div id="quiz-container-ch7">
+  <h2>Quiz: Chapter 7 – The p-Block Elements (15 Questions)</h2>
+  <form id="quiz-form-ch7">
+
+    <p>1. The oxidation state of nitrogen in nitric acid (HNO₃) is:</p>
+    <input type="radio" name="q1" value="A"> +3<br>
+    <input type="radio" name="q1" value="B"> +5<br>
+    <input type="radio" name="q1" value="C"> +2<br>
+
+    <p>2. Which of the following is a brown ring compound?</p>
+    <input type="radio" name="q2" value="A"> [Fe(H₂O)₅NO]²⁺<br>
+    <input type="radio" name="q2" value="B"> NO₂⁻<br>
+    <input type="radio" name="q2" value="C"> NO₃⁻<br>
+
+    <p>3. Which is the strongest oxidizing agent?</p>
+    <input type="radio" name="q3" value="A"> HNO₃<br>
+    <input type="radio" name="q3" value="B"> H₂SO₄<br>
+    <input type="radio" name="q3" value="C"> HCl<br>
+
+    <p>4. Which form of phosphorus is the most reactive?</p>
+    <input type="radio" name="q4" value="A"> White<br>
+    <input type="radio" name="q4" value="B"> Red<br>
+    <input type="radio" name="q4" value="C"> Black<br>
+
+    <p>5. Which is used in the manufacture of fertilizers and explosives?</p>
+    <input type="radio" name="q5" value="A"> Nitric acid<br>
+    <input type="radio" name="q5" value="B"> Hydrochloric acid<br>
+    <input type="radio" name="q5" value="C"> Sulphuric acid<br>
+
+    <p>6. Which gas is responsible for the reddish-brown fumes?</p>
+    <input type="radio" name="q6" value="A"> NO<br>
+    <input type="radio" name="q6" value="B"> NO₂<br>
+    <input type="radio" name="q6" value="C"> N₂O<br>
+
+    <p>7. Which element shows +3 and +5 oxidation states?</p>
+    <input type="radio" name="q7" value="A"> Phosphorus<br>
+    <input type="radio" name="q7" value="B"> Nitrogen<br>
+    <input type="radio" name="q7" value="C"> Both A and B<br>
+
+    <p>8. The structure of PCl₅ is:</p>
+    <input type="radio" name="q8" value="A"> Trigonal bipyramidal<br>
+    <input type="radio" name="q8" value="B"> Octahedral<br>
+    <input type="radio" name="q8" value="C"> Tetrahedral<br>
+
+    <p>9. Which is used in the preparation of aqua regia?</p>
+    <input type="radio" name="q9" value="A"> HNO₃ + HCl<br>
+    <input type="radio" name="q9" value="B"> H₂SO₄ + HCl<br>
+    <input type="radio" name="q9" value="C"> HNO₃ + H₂SO₄<br>
+
+    <p>10. Which oxyacid of phosphorus is tribasic?</p>
+    <input type="radio" name="q10" value="A"> H₃PO₂<br>
+    <input type="radio" name="q10" value="B"> H₃PO₄<br>
+    <input type="radio" name="q10" value="C"> H₄P₂O₇<br>
+
+    <p>11. Oxidation state of sulphur in H₂SO₄ is:</p>
+    <input type="radio" name="q11" value="A"> +4<br>
+    <input type="radio" name="q11" value="B"> +6<br>
+    <input type="radio" name="q11" value="C"> +2<br>
+
+    <p>12. Which of the following is a dimeric molecule?</p>
+    <input type="radio" name="q12" value="A"> N₂O₅<br>
+    <input type="radio" name="q12" value="B"> NO₂<br>
+    <input type="radio" name="q12" value="C"> P₄O₁₀<br>
+
+    <p>13. The only acid which is stored in wax-coated bottles is:</p>
+    <input type="radio" name="q13" value="A"> Nitric acid<br>
+    <input type="radio" name="q13" value="B"> Hydrofluoric acid<br>
+    <input type="radio" name="q13" value="C"> Hydrochloric acid<br>
+
+    <p>14. Group 15 elements are known as:</p>
+    <input type="radio" name="q14" value="A"> Halogens<br>
+    <input type="radio" name="q14" value="B"> Noble gases<br>
+    <input type="radio" name="q14" value="C"> Nitrogen family<br>
+
+    <p>15. Which acid is a monobasic acid of phosphorus?</p>
+    <input type="radio" name="q15" value="A"> H₃PO₃<br>
+    <input type="radio" name="q15" value="B"> H₃PO₂<br>
+    <input type="radio" name="q15" value="C"> H₃PO₄<br>
+
+    <button type="button" onclick="checkAnswersCh7()">Submit</button>
+  </form>
+
+  <div id="result-ch7"></div>
+</div>
+
+<script>
+function checkAnswersCh7() {
+  checkAnswers("result-ch7", "quiz-form-ch7", {
+    q1: "B",
+    q2: "A",
+    q3: "A",
+    q4: "A",
+    q5: "A",
+    q6: "B",
+    q7: "C",
+    q8: "A",
+    q9: "A",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "B",
+    q14: "C",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch8">
+  <h2>Quiz: Chapter 8 – The d- and f-Block Elements (15 Questions)</h2>
+  <form id="quiz-form-ch8">
+
+    <p>1. Which of the following is a d-block element?</p>
+    <input type="radio" name="q1" value="A"> Calcium<br>
+    <input type="radio" name="q1" value="B"> Iron<br>
+    <input type="radio" name="q1" value="C"> Aluminium<br>
+
+    <p>2. Which transition metal is liquid at room temperature?</p>
+    <input type="radio" name="q2" value="A"> Mercury<br>
+    <input type="radio" name="q2" value="B"> Zinc<br>
+    <input type="radio" name="q2" value="C"> Copper<br>
+
+    <p>3. The highest oxidation state shown by manganese is:</p>
+    <input type="radio" name="q3" value="A"> +4<br>
+    <input type="radio" name="q3" value="B"> +6<br>
+    <input type="radio" name="q3" value="C"> +7<br>
+
+    <p>4. Which of the following shows variable oxidation states?</p>
+    <input type="radio" name="q4" value="A"> Sodium<br>
+    <input type="radio" name="q4" value="B"> Iron<br>
+    <input type="radio" name="q4" value="C"> Magnesium<br>
+
+    <p>5. The color of transition metal compounds is mainly due to:</p>
+    <input type="radio" name="q5" value="A"> s-s transitions<br>
+    <input type="radio" name="q5" value="B"> d-d transitions<br>
+    <input type="radio" name="q5" value="C"> p-p transitions<br>
+
+    <p>6. Which element has completely filled d-orbitals in its ground state?</p>
+    <input type="radio" name="q6" value="A"> Zn<br>
+    <input type="radio" name="q6" value="B"> Fe<br>
+    <input type="radio" name="q6" value="C"> Cu<br>
+
+    <p>7. Lanthanides belong to which block?</p>
+    <input type="radio" name="q7" value="A"> s-block<br>
+    <input type="radio" name="q7" value="B"> d-block<br>
+    <input type="radio" name="q7" value="C"> f-block<br>
+
+    <p>8. Which of the following has the lowest ionization energy?</p>
+    <input type="radio" name="q8" value="A"> Lanthanum<br>
+    <input type="radio" name="q8" value="B"> Lutetium<br>
+    <input type="radio" name="q8" value="C"> Cerium<br>
+
+    <p>9. Which of these is NOT a property of transition metals?</p>
+    <input type="radio" name="q9" value="A"> High melting point<br>
+    <input type="radio" name="q9" value="B"> Colorless compounds<br>
+    <input type="radio" name="q9" value="C"> Variable oxidation states<br>
+
+    <p>10. Which oxidation state is most common for iron?</p>
+    <input type="radio" name="q10" value="A"> +2<br>
+    <input type="radio" name="q10" value="B"> +3<br>
+    <input type="radio" name="q10" value="C"> Both A and B<br>
+
+    <p>11. The actinoids show greater range of oxidation states due to:</p>
+    <input type="radio" name="q11" value="A"> Large atomic size<br>
+    <input type="radio" name="q11" value="B"> More f-electrons<br>
+    <input type="radio" name="q11" value="C"> Poor shielding<br>
+
+    <p>12. Which of these is used as a catalyst in the Contact process?</p>
+    <input type="radio" name="q12" value="A"> Cu<br>
+    <input type="radio" name="q12" value="B"> V₂O₅<br>
+    <input type="radio" name="q12" value="C"> MnO₂<br>
+
+    <p>13. Which is the most common oxidation state of Scandium?</p>
+    <input type="radio" name="q13" value="A"> +2<br>
+    <input type="radio" name="q13" value="B"> +3<br>
+    <input type="radio" name="q13" value="C"> +4<br>
+
+    <p>14. Lanthanide contraction is due to:</p>
+    <input type="radio" name="q14" value="A"> Poor shielding of 4f electrons<br>
+    <input type="radio" name="q14" value="B"> Increase in atomic size<br>
+    <input type="radio" name="q14" value="C"> Increase in oxidation state<br>
+
+    <p>15. Which one is not a transition element?</p>
+    <input type="radio" name="q15" value="A"> Zn<br>
+    <input type="radio" name="q15" value="B"> Fe<br>
+    <input type="radio" name="q15" value="C"> Cr<br>
+
+    <button type="button" onclick="checkAnswersCh8()">Submit</button>
+  </form>
+
+  <div id="result-ch8"></div>
+</div>
+
+<script>
+function checkAnswersCh8() {
+  checkAnswers("result-ch8", "quiz-form-ch8", {
+    q1: "B",
+    q2: "A",
+    q3: "C",
+    q4: "B",
+    q5: "B",
+    q6: "A",
+    q7: "C",
+    q8: "A",
+    q9: "B",
+    q10: "C",
+    q11: "B",
+    q12: "B",
+    q13: "B",
+    q14: "A",
+    q15: "A"
+  });
+}
+</script>
+<div id="quiz-container-ch9">
+  <h2>Quiz: Chapter 9 – Coordination Compounds (15 Questions)</h2>
+  <form id="quiz-form-ch9">
+
+    <p>1. What is the coordination number of the central metal in [Cr(NH₃)₆]³⁺?</p>
+    <input type="radio" name="q1" value="A"> 3<br>
+    <input type="radio" name="q1" value="B"> 6<br>
+    <input type="radio" name="q1" value="C"> 4<br>
+
+    <p>2. Which of the following is a bidentate ligand?</p>
+    <input type="radio" name="q2" value="A"> NH₃<br>
+    <input type="radio" name="q2" value="B"> Cl⁻<br>
+    <input type="radio" name="q2" value="C"> Ethylenediamine<br>
+
+    <p>3. The oxidation number of Co in [Co(CN)₆]³⁻ is:</p>
+    <input type="radio" name="q3" value="A"> +3<br>
+    <input type="radio" name="q3" value="B"> +6<br>
+    <input type="radio" name="q3" value="C"> 0<br>
+
+    <p>4. Which ligand is ambidentate?</p>
+    <input type="radio" name="q4" value="A"> NO₃⁻<br>
+    <input type="radio" name="q4" value="B"> SCN⁻<br>
+    <input type="radio" name="q4" value="C"> NH₄⁺<br>
+
+    <p>5. IUPAC name of [Pt(NH₃)₂Cl₂] is:</p>
+    <input type="radio" name="q5" value="A"> Diamminedichloroplatinum(II)<br>
+    <input type="radio" name="q5" value="B"> Dichlorodiamineplatinum(II)<br>
+    <input type="radio" name="q5" value="C"> Platinum(II) diamminedichloride<br>
+
+    <p>6. Which type of isomerism is shown by [Co(NH₃)₄Cl₂]⁺?</p>
+    <input type="radio" name="q6" value="A"> Linkage<br>
+    <input type="radio" name="q6" value="B"> Geometrical<br>
+    <input type="radio" name="q6" value="C"> Ionisation<br>
+
+    <p>7. Ligands donate electron pairs to form:</p>
+    <input type="radio" name="q7" value="A"> Ionic bonds<br>
+    <input type="radio" name="q7" value="B"> Coordinate bonds<br>
+    <input type="radio" name="q7" value="C"> Covalent bonds<br>
+
+    <p>8. Which compound does not follow Werner’s theory?</p>
+    <input type="radio" name="q8" value="A"> [Co(NH₃)₆]Cl₃<br>
+    <input type="radio" name="q8" value="B"> [Cr(H₂O)₆]Cl₃<br>
+    <input type="radio" name="q8" value="C"> CH₃COONa<br>
+
+    <p>9. A coordination compound in which the donor atom is O is:</p>
+    <input type="radio" name="q9" value="A"> H₂O<br>
+    <input type="radio" name="q9" value="B"> CN⁻<br>
+    <input type="radio" name="q9" value="C"> NO⁺<br>
+
+    <p>10. Which compound shows ionisation isomerism?</p>
+    <input type="radio" name="q10" value="A"> [Co(NH₃)₅Br]SO₄<br>
+    <input type="radio" name="q10" value="B"> [Cr(NH₃)₄Cl₂]Cl<br>
+    <input type="radio" name="q10" value="C"> [Fe(CN)₆]⁴⁻<br>
+
+    <p>11. What is the charge on the complex [Fe(CN)₆]³⁻ if CN⁻ is -1 and Fe is x?</p>
+    <input type="radio" name="q11" value="A"> +3<br>
+    <input type="radio" name="q11" value="B"> +4<br>
+    <input type="radio" name="q11" value="C"> +6<br>
+
+    <p>12. The number of ions produced by [Co(NH₃)₅Br]Cl₂ in aqueous solution is:</p>
+    <input type="radio" name="q12" value="A"> 1<br>
+    <input type="radio" name="q12" value="B"> 2<br>
+    <input type="radio" name="q12" value="C"> 3<br>
+
+    <p>13. Which of the following shows optical isomerism?</p>
+    <input type="radio" name="q13" value="A"> [Cr(en)₃]³⁺<br>
+    <input type="radio" name="q13" value="B"> [Cu(NH₃)₄]²⁺<br>
+    <input type="radio" name="q13" value="C"> [Ni(CO)₄]<br>
+
+    <p>14. Which one is a chelating ligand?</p>
+    <input type="radio" name="q14" value="A"> en<br>
+    <input type="radio" name="q14" value="B"> NH₃<br>
+    <input type="radio" name="q14" value="C"> H₂O<br>
+
+    <p>15. In coordination compounds, the central metal atom acts as:</p>
+    <input type="radio" name="q15" value="A"> Lewis base<br>
+    <input type="radio" name="q15" value="B"> Lewis acid<br>
+    <input type="radio" name="q15" value="C"> Bronsted acid<br>
+
+    <button type="button" onclick="checkAnswersCh9()">Submit</button>
+  </form>
+
+  <div id="result-ch9"></div>
+</div>
+
+<script>
+function checkAnswersCh9() {
+  checkAnswers("result-ch9", "quiz-form-ch9", {
+    q1: "B",
+    q2: "C",
+    q3: "A",
+    q4: "B",
+    q5: "A",
+    q6: "B",
+    q7: "B",
+    q8: "C",
+    q9: "A",
+    q10: "A",
+    q11: "A",
+    q12: "C",
+    q13: "A",
+    q14: "A",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch10">
+  <h2>Quiz: Chapter 10 – Haloalkanes and Haloarenes (15 Questions)</h2>
+  <form id="quiz-form-ch10">
+
+    <p>1. The general formula of haloalkanes is:</p>
+    <input type="radio" name="q1" value="A"> CₙH₂ₙ₊₂X<br>
+    <input type="radio" name="q1" value="B"> CₙH₂ₙX<br>
+    <input type="radio" name="q1" value="C"> CₙH₂ₙ₋₂X<br>
+
+    <p>2. Which of the following is a secondary alkyl halide?</p>
+    <input type="radio" name="q2" value="A"> 1-bromobutane<br>
+    <input type="radio" name="q2" value="B"> 2-bromobutane<br>
+    <input type="radio" name="q2" value="C"> tert-butyl chloride<br>
+
+    <p>3. In SN1 reactions, the rate-determining step involves:</p>
+    <input type="radio" name="q3" value="A"> Formation of carbocation<br>
+    <input type="radio" name="q3" value="B"> Attack by nucleophile<br>
+    <input type="radio" name="q3" value="C"> Removal of leaving group<br>
+
+    <p>4. Which compound undergoes nucleophilic substitution fastest?</p>
+    <input type="radio" name="q4" value="A"> Methyl bromide<br>
+    <input type="radio" name="q4" value="B"> Tert-butyl bromide<br>
+    <input type="radio" name="q4" value="C"> Ethyl bromide<br>
+
+    <p>5. Which halogen compound is used in fire extinguishers?</p>
+    <input type="radio" name="q5" value="A"> Chloroform<br>
+    <input type="radio" name="q5" value="B"> Carbon tetrachloride<br>
+    <input type="radio" name="q5" value="C"> Bromoethane<br>
+
+    <p>6. What is the hybridisation of carbon in CCl₄?</p>
+    <input type="radio" name="q6" value="A"> sp<br>
+    <input type="radio" name="q6" value="B"> sp²<br>
+    <input type="radio" name="q6" value="C"> sp³<br>
+
+    <p>7. Chlorobenzene is less reactive towards nucleophilic substitution because:</p>
+    <input type="radio" name="q7" value="A"> Cl is strongly electronegative<br>
+    <input type="radio" name="q7" value="B"> Resonance stabilizes the molecule<br>
+    <input type="radio" name="q7" value="C"> Benzene ring is electron-deficient<br>
+
+    <p>8. The major product of reaction between chloromethane and KOH (aq) is:</p>
+    <input type="radio" name="q8" value="A"> Methanol<br>
+    <input type="radio" name="q8" value="B"> Ethanol<br>
+    <input type="radio" name="q8" value="C"> Methane<br>
+
+    <p>9. Which test is used to detect halogen in organic compounds?</p>
+    <input type="radio" name="q9" value="A"> Beilstein test<br>
+    <input type="radio" name="q9" value="B"> Tollen's test<br>
+    <input type="radio" name="q9" value="C"> Benedict's test<br>
+
+    <p>10. Which of the following is an aryl halide?</p>
+    <input type="radio" name="q10" value="A"> Chlorobenzene<br>
+    <input type="radio" name="q10" value="B"> Methyl chloride<br>
+    <input type="radio" name="q10" value="C"> Ethyl bromide<br>
+
+    <p>11. Which is not formed in the reaction of chloroform with air and sunlight?</p>
+    <input type="radio" name="q11" value="A"> Phosgene<br>
+    <input type="radio" name="q11" value="B"> Carbon monoxide<br>
+    <input type="radio" name="q11" value="C"> HCl<br>
+
+    <p>12. The decreasing order of reactivity of halides in SN1 is:</p>
+    <input type="radio" name="q12" value="A"> Tertiary > Secondary > Primary<br>
+    <input type="radio" name="q12" value="B"> Primary > Secondary > Tertiary<br>
+    <input type="radio" name="q12" value="C"> Secondary > Tertiary > Primary<br>
+
+    <p>13. In Wurtz reaction, the product formed is:</p>
+    <input type="radio" name="q13" value="A"> Alkene<br>
+    <input type="radio" name="q13" value="B"> Alkane<br>
+    <input type="radio" name="q13" value="C"> Alkyne<br>
+
+    <p>14. Which of the following is least reactive in SN2 reaction?</p>
+    <input type="radio" name="q14" value="A"> Methyl bromide<br>
+    <input type="radio" name="q14" value="B"> Ethyl iodide<br>
+    <input type="radio" name="q14" value="C"> Tert-butyl chloride<br>
+
+    <p>15. A reaction in which halogen atom is replaced by another group is called:</p>
+    <input type="radio" name="q15" value="A"> Elimination<br>
+    <input type="radio" name="q15" value="B"> Substitution<br>
+    <input type="radio" name="q15" value="C"> Addition<br>
+
+    <button type="button" onclick="checkAnswersCh10()">Submit</button>
+  </form>
+
+  <div id="result-ch10"></div>
+</div>
+
+<script>
+function checkAnswersCh10() {
+  checkAnswers("result-ch10", "quiz-form-ch10", {
+    q1: "A",
+    q2: "B",
+    q3: "A",
+    q4: "B",
+    q5: "B",
+    q6: "C",
+    q7: "B",
+    q8: "A",
+    q9: "A",
+    q10: "A",
+    q11: "B",
+    q12: "A",
+    q13: "B",
+    q14: "C",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch11">
+  <h2>Quiz: Chapter 11 – Alcohols, Phenols and Ethers (15 Questions)</h2>
+  <form id="quiz-form-ch11">
+
+    <p>1. The functional group in alcohols is:</p>
+    <input type="radio" name="q1" value="A"> –COOH<br>
+    <input type="radio" name="q1" value="B"> –OH<br>
+    <input type="radio" name="q1" value="C"> –CHO<br>
+
+    <p>2. Which of the following is a primary alcohol?</p>
+    <input type="radio" name="q2" value="A"> 2-propanol<br>
+    <input type="radio" name="q2" value="B"> 2-methyl-2-propanol<br>
+    <input type="radio" name="q2" value="C"> Ethanol<br>
+
+    <p>3. The IUPAC name of CH₃CH(OH)CH₃ is:</p>
+    <input type="radio" name="q3" value="A"> 1-propanol<br>
+    <input type="radio" name="q3" value="B"> 2-propanol<br>
+    <input type="radio" name="q3" value="C"> Methanol<br>
+
+    <p>4. Phenol is:</p>
+    <input type="radio" name="q4" value="A"> Aromatic alcohol<br>
+    <input type="radio" name="q4" value="B"> Aliphatic alcohol<br>
+    <input type="radio" name="q4" value="C"> Aromatic compound with –OH<br>
+
+    <p>5. Which reagent is used to distinguish alcohol from phenol?</p>
+    <input type="radio" name="q5" value="A"> NaOH<br>
+    <input type="radio" name="q5" value="B"> Na<br>
+    <input type="radio" name="q5" value="C"> FeCl₃<br>
+
+    <p>6. Ethers are generally:</p>
+    <input type="radio" name="q6" value="A"> Acidic<br>
+    <input type="radio" name="q6" value="B"> Basic<br>
+    <input type="radio" name="q6" value="C"> Neutral<br>
+
+    <p>7. The dehydration of alcohols gives:</p>
+    <input type="radio" name="q7" value="A"> Alkanes<br>
+    <input type="radio" name="q7" value="B"> Alkenes<br>
+    <input type="radio" name="q7" value="C"> Alkynes<br>
+
+    <p>8. Williamson synthesis is used for the preparation of:</p>
+    <input type="radio" name="q8" value="A"> Alcohols<br>
+    <input type="radio" name="q8" value="B"> Ethers<br>
+    <input type="radio" name="q8" value="C"> Phenols<br>
+
+    <p>9. Phenol reacts with bromine water to give:</p>
+    <input type="radio" name="q9" value="A"> m-bromophenol<br>
+    <input type="radio" name="q9" value="B"> 2,4,6-tribromophenol<br>
+    <input type="radio" name="q9" value="C"> o-bromophenol<br>
+
+    <p>10. Which alcohol reacts fastest with Lucas reagent?</p>
+    <input type="radio" name="q10" value="A"> 1° alcohol<br>
+    <input type="radio" name="q10" value="B"> 2° alcohol<br>
+    <input type="radio" name="q10" value="C"> 3° alcohol<br>
+
+    <p>11. Which one is most acidic?</p>
+    <input type="radio" name="q11" value="A"> Ethanol<br>
+    <input type="radio" name="q11" value="B"> Water<br>
+    <input type="radio" name="q11" value="C"> Phenol<br>
+
+    <p>12. What is the product of dehydration of ethanol?</p>
+    <input type="radio" name="q12" value="A"> Ethene<br>
+    <input type="radio" name="q12" value="B"> Acetylene<br>
+    <input type="radio" name="q12" value="C"> Methane<br>
+
+    <p>13. Diethyl ether is also called:</p>
+    <input type="radio" name="q13" value="A"> Methyl ether<br>
+    <input type="radio" name="q13" value="B"> Ethoxyethane<br>
+    <input type="radio" name="q13" value="C"> Dimethoxyethane<br>
+
+    <p>14. Which reagent is used for oxidation of alcohols?</p>
+    <input type="radio" name="q14" value="A"> FeCl₃<br>
+    <input type="radio" name="q14" value="B"> K₂Cr₂O₇<br>
+    <input type="radio" name="q14" value="C"> NH₃<br>
+
+    <p>15. Ortho and para directing group in phenol is:</p>
+    <input type="radio" name="q15" value="A"> –OH<br>
+    <input type="radio" name="q15" value="B"> –NO₂<br>
+    <input type="radio" name="q15" value="C"> –COOH<br>
+
+    <button type="button" onclick="checkAnswersCh11()">Submit</button>
+  </form>
+
+  <div id="result-ch11"></div>
+</div>
+
+<script>
+function checkAnswersCh11() {
+  checkAnswers("result-ch11", "quiz-form-ch11", {
+    q1: "B",
+    q2: "C",
+    q3: "B",
+    q4: "C",
+    q5: "C",
+    q6: "C",
+    q7: "B",
+    q8: "B",
+    q9: "B",
+    q10: "C",
+    q11: "C",
+    q12: "A",
+    q13: "B",
+    q14: "B",
+    q15: "A"
+  });
+}
+</script>
+<div id="quiz-container-ch12">
+  <h2>Quiz: Chapter 12 – Aldehydes, Ketones and Carboxylic Acids (15 Questions)</h2>
+  <form id="quiz-form-ch12">
+
+    <p>1. The functional group of an aldehyde is:</p>
+    <input type="radio" name="q1" value="A"> –COOH<br>
+    <input type="radio" name="q1" value="B"> –CHO<br>
+    <input type="radio" name="q1" value="C"> –C=O<br>
+
+    <p>2. Which of the following is a ketone?</p>
+    <input type="radio" name="q2" value="A"> Propanal<br>
+    <input type="radio" name="q2" value="B"> Acetone<br>
+    <input type="radio" name="q2" value="C"> Methanoic acid<br>
+
+    <p>3. IUPAC name of CH₃COCH₃ is:</p>
+    <input type="radio" name="q3" value="A"> Propanone<br>
+    <input type="radio" name="q3" value="B"> Propanal<br>
+    <input type="radio" name="q3" value="C"> Butanone<br>
+
+    <p>4. Which one is a carboxylic acid?</p>
+    <input type="radio" name="q4" value="A"> Acetone<br>
+    <input type="radio" name="q4" value="B"> Acetic acid<br>
+    <input type="radio" name="q4" value="C"> Ethanal<br>
+
+    <p>5. Tollen’s reagent is used to test for:</p>
+    <input type="radio" name="q5" value="A"> Ketones<br>
+    <input type="radio" name="q5" value="B"> Aldehydes<br>
+    <input type="radio" name="q5" value="C"> Acids<br>
+
+    <p>6. Aldehydes and ketones can be reduced to:</p>
+    <input type="radio" name="q6" value="A"> Alcohols<br>
+    <input type="radio" name="q6" value="B"> Esters<br>
+    <input type="radio" name="q6" value="C"> Alkenes<br>
+
+    <p>7. Which acid is present in vinegar?</p>
+    <input type="radio" name="q7" value="A"> Formic acid<br>
+    <input type="radio" name="q7" value="B"> Acetic acid<br>
+    <input type="radio" name="q7" value="C"> Benzoic acid<br>
+
+    <p>8. Fehling’s solution gives a red precipitate with:</p>
+    <input type="radio" name="q8" value="A"> Ketones<br>
+    <input type="radio" name="q8" value="B"> Carboxylic acids<br>
+    <input type="radio" name="q8" value="C"> Aldehydes<br>
+
+    <p>9. Which compound does not reduce Fehling’s solution?</p>
+    <input type="radio" name="q9" value="A"> Formaldehyde<br>
+    <input type="radio" name="q9" value="B"> Acetone<br>
+    <input type="radio" name="q9" value="C"> Acetaldehyde<br>
+
+    <p>10. Aldol condensation involves:</p>
+    <input type="radio" name="q10" value="A"> Aldehydes only<br>
+    <input type="radio" name="q10" value="B"> Ketones only<br>
+    <input type="radio" name="q10" value="C"> Both aldehydes and ketones<br>
+
+    <p>11. Acidic nature of carboxylic acids is due to:</p>
+    <input type="radio" name="q11" value="A"> –OH group<br>
+    <input type="radio" name="q11" value="B"> –COOH group<br>
+    <input type="radio" name="q11" value="C"> –CH₃ group<br>
+
+    <p>12. The oxidation of aldehydes gives:</p>
+    <input type="radio" name="q12" value="A"> Alcohols<br>
+    <input type="radio" name="q12" value="B"> Ketones<br>
+    <input type="radio" name="q12" value="C"> Carboxylic acids<br>
+
+    <p>13. Which compound contains both aldehyde and alcohol group?</p>
+    <input type="radio" name="q13" value="A"> Glycol<br>
+    <input type="radio" name="q13" value="B"> Glyceraldehyde<br>
+    <input type="radio" name="q13" value="C"> Acetic acid<br>
+
+    <p>14. Which of the following is most acidic?</p>
+    <input type="radio" name="q14" value="A"> Ethanol<br>
+    <input type="radio" name="q14" value="B"> Ethanal<br>
+    <input type="radio" name="q14" value="C"> Ethanoic acid<br>
+
+    <p>15. Cannizzaro reaction occurs with:</p>
+    <input type="radio" name="q15" value="A"> Aldehydes having α-hydrogen<br>
+    <input type="radio" name="q15" value="B"> Aldehydes without α-hydrogen<br>
+    <input type="radio" name="q15" value="C"> Ketones<br>
+
+    <button type="button" onclick="checkAnswersCh12()">Submit</button>
+  </form>
+
+  <div id="result-ch12"></div>
+</div>
+
+<script>
+function checkAnswersCh12() {
+  checkAnswers("result-ch12", "quiz-form-ch12", {
+    q1: "B",
+    q2: "B",
+    q3: "A",
+    q4: "B",
+    q5: "B",
+    q6: "A",
+    q7: "B",
+    q8: "C",
+    q9: "B",
+    q10: "C",
+    q11: "B",
+    q12: "C",
+    q13: "B",
+    q14: "C",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch13">
+  <h2>Quiz: Chapter 13 – Amines (15 Questions)</h2>
+  <form id="quiz-form-ch13">
+
+    <p>1. The general formula for aliphatic primary amines is:</p>
+    <input type="radio" name="q1" value="A"> R₂NH<br>
+    <input type="radio" name="q1" value="B"> RNH₂<br>
+    <input type="radio" name="q1" value="C"> R₃N<br>
+
+    <p>2. Aniline is:</p>
+    <input type="radio" name="q2" value="A"> Aromatic alcohol<br>
+    <input type="radio" name="q2" value="B"> Aromatic amine<br>
+    <input type="radio" name="q2" value="C"> Aliphatic amine<br>
+
+    <p>3. Which of the following is a secondary amine?</p>
+    <input type="radio" name="q3" value="A"> Diethylamine<br>
+    <input type="radio" name="q3" value="B"> Ethylamine<br>
+    <input type="radio" name="q3" value="C"> Triethylamine<br>
+
+    <p>4. Hinsberg’s reagent is used to distinguish between:</p>
+    <input type="radio" name="q4" value="A"> Primary, secondary, and tertiary amines<br>
+    <input type="radio" name="q4" value="B"> Aldehydes and ketones<br>
+    <input type="radio" name="q4" value="C"> Alcohols and amines<br>
+
+    <p>5. Gabriel phthalimide synthesis is used for preparation of:</p>
+    <input type="radio" name="q5" value="A"> Secondary amines<br>
+    <input type="radio" name="q5" value="B"> Primary aromatic amines<br>
+    <input type="radio" name="q5" value="C"> Primary aliphatic amines<br>
+
+    <p>6. Aromatic amines are basic due to:</p>
+    <input type="radio" name="q6" value="A"> Resonance<br>
+    <input type="radio" name="q6" value="B"> Lone pair on nitrogen<br>
+    <input type="radio" name="q6" value="C"> Both A and B<br>
+
+    <p>7. Acylation of amines involves reaction with:</p>
+    <input type="radio" name="q7" value="A"> Carboxylic acid<br>
+    <input type="radio" name="q7" value="B"> Acid chloride<br>
+    <input type="radio" name="q7" value="C"> Alcohol<br>
+
+    <p>8. Diazotization involves reaction of amine with:</p>
+    <input type="radio" name="q8" value="A"> NaNO₂ + HCl<br>
+    <input type="radio" name="q8" value="B"> H₂SO₄<br>
+    <input type="radio" name="q8" value="C"> Br₂ + NaOH<br>
+
+    <p>9. Primary amines can be identified by:</p>
+    <input type="radio" name="q9" value="A"> Carbylamine test<br>
+    <input type="radio" name="q9" value="B"> Lucas test<br>
+    <input type="radio" name="q9" value="C"> Fehling’s test<br>
+
+    <p>10. In carbylamine reaction, amine reacts with:</p>
+    <input type="radio" name="q10" value="A"> CHCl₃ + KOH<br>
+    <input type="radio" name="q10" value="B"> CH₃COCl + NH₃<br>
+    <input type="radio" name="q10" value="C"> HCl + Zn<br>
+
+    <p>11. Aniline reacts with bromine water to give:</p>
+    <input type="radio" name="q11" value="A"> Mono-bromoaniline<br>
+    <input type="radio" name="q11" value="B"> Tri-bromoaniline<br>
+    <input type="radio" name="q11" value="C"> Nitroaniline<br>
+
+    <p>12. Which amine does not respond to Hinsberg test?</p>
+    <input type="radio" name="q12" value="A"> Primary<br>
+    <input type="radio" name="q12" value="B"> Secondary<br>
+    <input type="radio" name="q12" value="C"> Tertiary<br>
+
+    <p>13. Reduction of nitrobenzene gives:</p>
+    <input type="radio" name="q13" value="A"> Benzene<br>
+    <input type="radio" name="q13" value="B"> Aniline<br>
+    <input type="radio" name="q13" value="C"> Benzaldehyde<br>
+
+    <p>14. Amines are:</p>
+    <input type="radio" name="q14" value="A"> Acidic<br>
+    <input type="radio" name="q14" value="B"> Basic<br>
+    <input type="radio" name="q14" value="C"> Neutral<br>
+
+    <p>15. Which of the following has the highest basic strength?</p>
+    <input type="radio" name="q15" value="A"> Aniline<br>
+    <input type="radio" name="q15" value="B"> Methylamine<br>
+    <input type="radio" name="q15" value="C"> Ammonia<br>
+
+    <button type="button" onclick="checkAnswersCh13()">Submit</button>
+  </form>
+
+  <div id="result-ch13"></div>
+</div>
+
+<script>
+function checkAnswersCh13() {
+  checkAnswers("result-ch13", "quiz-form-ch13", {
+    q1: "B",
+    q2: "B",
+    q3: "A",
+    q4: "A",
+    q5: "C",
+    q6: "C",
+    q7: "B",
+    q8: "A",
+    q9: "A",
+    q10: "A",
+    q11: "B",
+    q12: "C",
+    q13: "B",
+    q14: "B",
+    q15: "B"
+  });
+}
+</script>
+<div id="quiz-container-ch14">
+  <h2>Quiz: Chapter 14 – Biomolecules (15 Questions)</h2>
+  <form id="quiz-form-ch14">
+
+    <p>1. The building blocks of proteins are:</p>
+    <input type="radio" name="q1" value="A"> Nucleotides<br>
+    <input type="radio" name="q1" value="B"> Fatty acids<br>
+    <input type="radio" name="q1" value="C"> Amino acids<br>
+
+    <p>2. Which of the following is a disaccharide?</p>
+    <input type="radio" name="q2" value="A"> Glucose<br>
+    <input type="radio" name="q2" value="B"> Maltose<br>
+    <input type="radio" name="q2" value="C"> Fructose<br>
+
+    <p>3. Which one is a fibrous protein?</p>
+    <input type="radio" name="q3" value="A"> Insulin<br>
+    <input type="radio" name="q3" value="B"> Hemoglobin<br>
+    <input type="radio" name="q3" value="C"> Keratin<br>
+
+    <p>4. The sugar present in RNA is:</p>
+    <input type="radio" name="q4" value="A"> Glucose<br>
+    <input type="radio" name="q4" value="B"> Deoxyribose<br>
+    <input type="radio" name="q4" value="C"> Ribose<br>
+
+    <p>5. Enzymes are chemically:</p>
+    <input type="radio" name="q5" value="A"> Fats<br>
+    <input type="radio" name="q5" value="B"> Carbohydrates<br>
+    <input type="radio" name="q5" value="C"> Proteins<br>
+
+    <p>6. Which vitamin is water-soluble?</p>
+    <input type="radio" name="q6" value="A"> Vitamin D<br>
+    <input type="radio" name="q6" value="B"> Vitamin B<br>
+    <input type="radio" name="q6" value="C"> Vitamin K<br>
+
+    <p>7. Non-essential amino acids are:</p>
+    <input type="radio" name="q7" value="A"> Synthesized in body<br>
+    <input type="radio" name="q7" value="B"> Not required<br>
+    <input type="radio" name="q7" value="C"> Obtained from food<br>
+
+    <p>8. In DNA, adenine pairs with:</p>
+    <input type="radio" name="q8" value="A"> Thymine<br>
+    <input type="radio" name="q8" value="B"> Guanine<br>
+    <input type="radio" name="q8" value="C"> Cytosine<br>
+
+    <p>9. The simplest amino acid is:</p>
+    <input type="radio" name="q9" value="A"> Alanine<br>
+    <input type="radio" name="q9" value="B"> Glycine<br>
+    <input type="radio" name="q9" value="C"> Valine<br>
+
+    <p>10. Which of the following is a polysaccharide?</p>
+    <input type="radio" name="q10" value="A"> Sucrose<br>
+    <input type="radio" name="q10" value="B"> Starch<br>
+    <input type="radio" name="q10" value="C"> Glucose<br>
+
+    <p>11. Denaturation of proteins results in:</p>
+    <input type="radio" name="q11" value="A"> Primary structure destroyed<br>
+    <input type="radio" name="q11" value="B"> Tertiary structure disturbed<br>
+    <input type="radio" name="q11" value="C"> Both A and B<br>
+
+    <p>12. The vitamin necessary for blood clotting is:</p>
+    <input type="radio" name="q12" value="A"> Vitamin C<br>
+    <input type="radio" name="q12" value="B"> Vitamin K<br>
+    <input type="radio" name="q12" value="C"> Vitamin B12<br>
+
+    <p>13. DNA differs from RNA in:</p>
+    <input type="radio" name="q13" value="A"> Sugar molecule<br>
+    <input type="radio" name="q13" value="B"> Nitrogen base<br>
+    <input type="radio" name="q13" value="C"> Both A and B<br>
+
+    <p>14. The bond between two amino acids is called:</p>
+    <input type="radio" name="q14" value="A"> Hydrogen bond<br>
+    <input type="radio" name="q14" value="B"> Peptide bond<br>
+    <input type="radio" name="q14" value="C"> Glycosidic bond<br>
+
+    <p>15. Which of the following is a reducing sugar?</p>
+    <input type="radio" name="q15" value="A"> Sucrose<br>
+    <input type="radio" name="q15" value="B"> Glucose<br>
+    <input type="radio" name="q15" value="C"> Cellulose<br>
+
+    <button type="button" onclick="checkAnswersCh14()">Submit</button>
+  </form>
+
+  <div id="result-ch14"></div>
+</div>
+
+<script>
+function checkAnswersCh14() {
+  checkAnswers("result-ch14", "quiz-form-ch14", {
+    q1: "C",
+    q2: "B",
+    q3: "C",
+    q4: "C",
+    q5: "C",
+    q6: "B",
+    q7: "A",
+    q8: "A",
+    q9: "B",
+    q10: "B",
+    q11: "B",
+    q12: "B",
+    q13: "C",
+    q14: "B",
+    q15: "B"
+  });
+}
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book Session - EduHub</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(-45deg, #ecf0f1, #d5dbdb, #bdc3c7, #e8eef2);
+  background-size: 400% 400%;
+  animation: heroGradient 8s ease-in-out infinite;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+@keyframes heroGradient {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(135deg, #4b7bfe, #43d1af);
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  opacity: 0.9;
+}
+
+.booking-form {
+  padding: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.time-slots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.time-slot {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+}
+
+.time-slot:hover {
+  border-color: #3498db;
+}
+
+.time-slot.selected {
+  background-color: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.payment-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.payment-section h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.price-tag {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.price-tag .label {
+  font-size: 16px;
+  color: #333;
+}
+
+.price-tag .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #27ae60;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.payment-methods {
+  margin-top: 15px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.payment-option:hover {
+  border-color: #3498db;
+}
+
+.payment-option.selected {
+  border-color: #3498db;
+  background-color: #e8f4fc;
+}
+
+.payment-option input {
+  margin-right: 12px;
+}
+
+.payment-option .icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 20px;
+}
+
+.book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.book-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.success-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.success-modal.show {
+  display: flex;
+}
+
+.success-content {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #27ae60;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  font-size: 40px;
+  color: white;
+}
+
+.success-content h2 {
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+.success-content p {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.success-content .details {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.success-content .details p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.success-content button {
+  padding: 12px 30px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-link {
+  display: inline-block;
+  margin: 20px;
+  color: #3498db;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 4px;
+  display: none;
+}
+
+.form-group input.error,
+.form-group select.error {
+  border-color: #e74c3c !important;
+  background-color: #fde8e8;
+}
+</style>
+</head>
+<body>
+<a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+
+<div class="container">
+  <div class="header">
+    <h1>📅 Book Your Session</h1>
+    <p>Select a date and time that works for you</p>
+  </div>
+  
+  <form class="booking-form" id="booking-form">
+    <div class="form-group">
+      <label for="mentor">Mentor</label>
+      <input type="text" id="mentor" readonly />
+    </div>
+    
+    <div class="form-group">
+      <label for="date">Select Date</label>
+      <input type="date" id="date" required />
+      <span class="error-message">Please select a date</span>
+    </div>
+    
+    <div class="form-group">
+      <label>Select Time Slot</label>
+      <div class="time-slots">
+        <div class="time-slot" data-time="09:00 AM">09:00 AM</div>
+        <div class="time-slot" data-time="10:00 AM">10:00 AM</div>
+        <div class="time-slot" data-time="11:00 AM">11:00 AM</div>
+        <div class="time-slot" data-time="02:00 PM">02:00 PM</div>
+        <div class="time-slot" data-time="03:00 PM">03:00 PM</div>
+        <div class="time-slot" data-time="04:00 PM">04:00 PM</div>
+        <div class="time-slot" data-time="05:00 PM">05:00 PM</div>
+        <div class="time-slot" data-time="06:00 PM">06:00 PM</div>
+        <div class="time-slot" data-time="07:00 PM">07:00 PM</div>
+      </div>
+      <span class="error-message" id="time-error">Please select a time slot</span>
+    </div>
+    
+    <div class="form-group">
+      <label for="student-name">Your Name</label>
+      <input type="text" id="student-name" required />
+    </div>
+    
+    <div class="form-group">
+      <label for="student-email">Email</label>
+      <input type="email" id="student-email" required />
+    </div>
+    
+    <div class="form-group">
+      <label for="student-phone">Phone Number</label>
+      <input type="tel" id="student-phone" required />
+    </div>
+    
+    <div class="payment-section">
+      <h3>💳 Payment Details</h3>
+      
+      <div class="price-tag">
+        <span class="label">Session Fee (per session)</span>
+        <span class="price">₹50</span>
+      </div>
+      
+      <div class="total">
+        <span>Total Amount</span>
+        <span>₹50</span>
+      </div>
+      
+      <div class="payment-methods">
+        <label>Select Payment Method</label>
+        
+        <label class="payment-option">
+          <input type="radio" name="payment" value="upi" />
+          <span class="icon">📱</span>
+          <span>UPI / Google Pay / PhonePe</span>
+        </label>
+        
+        <label class="payment-option">
+          <input type="radio" name="payment" value="card" />
+          <span class="icon">💳</span>
+          <span>Debit/Credit Card</span>
+        </label>
+        
+        <label class="payment-option">
+          <input type="radio" name="payment" value="netbanking" />
+          <span class="icon">🏦</span>
+          <span>Net Banking</span>
+        </label>
+      </div>
+    </div>
+    
+    <button type="submit" class="book-btn">Pay ₹50 & Book Session</button>
+  </form>
+</div>
+
+<!-- Success Modal -->
+<div class="success-modal" id="success-modal">
+  <div class="success-content">
+    <div class="success-icon">✓</div>
+    <h2>Payment Successful!</h2>
+    <p>Your session has been booked successfully.</p>
+    <div class="details">
+      <p><strong>Mentor:</strong> <span id="confirm-mentor"></span></p>
+      <p><strong>Date:</strong> <span id="confirm-date"></span></p>
+      <p><strong>Time:</strong> <span id="confirm-time"></span></p>
+      <p><strong>Amount Paid:</strong> ₹50</p>
+    </div>
+    <button onclick="goToDashboard()">Go to Dashboard</button>
+  </div>
+</div>
+
+<script>
+  // Get mentor name from URL parameter
+  const urlParams = new URLSearchParams(window.location.search);
+  const mentorName = urlParams.get('mentor') || 'Dr. Rahul Sharma';
+  document.getElementById('mentor').value = mentorName;
+  
+  // Set minimum date to today
+  const dateInput = document.getElementById('date');
+  const today = new Date().toISOString().split('T')[0];
+  dateInput.setAttribute('min', today);
+  
+  // Time slot selection
+  const timeSlots = document.querySelectorAll('.time-slot');
+  let selectedTime = '';
+  
+  timeSlots.forEach(slot => {
+    slot.addEventListener('click', function() {
+      timeSlots.forEach(s => s.classList.remove('selected'));
+      this.classList.add('selected');
+      selectedTime = this.getAttribute('data-time');
+      document.getElementById('time-error').style.display = 'none';
+    });
+  });
+  
+  // Load user data if logged in
+  const currentUser = JSON.parse(localStorage.getItem('eduHubCurrentUser'));
+  if (currentUser) {
+    document.getElementById('student-name').value = currentUser.name || '';
+    document.getElementById('student-email').value = currentUser.email || '';
+    document.getElementById('student-phone').value = currentUser.phone || '';
+  }
+  
+  // Payment method selection
+  const paymentOptions = document.querySelectorAll('.payment-option');
+  paymentOptions.forEach(option => {
+    option.addEventListener('click', function() {
+      paymentOptions.forEach(o => o.classList.remove('selected'));
+      this.classList.add('selected');
+      this.querySelector('input').checked = true;
+    });
+  });
+  
+  // Form submission
+  document.getElementById('booking-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    let isValid = true;
+    
+    // Validate date
+    const dateValue = document.getElementById('date').value;
+    if (!dateValue) {
+      document.getElementById('date').classList.add('error');
+      isValid = false;
+    } else {
+      document.getElementById('date').classList.remove('error');
+    }
+    
+    // Validate time slot
+    if (!selectedTime) {
+      document.getElementById('time-error').style.display = 'block';
+      isValid = false;
+    }
+    
+    // Validate payment method
+    const paymentMethod = document.querySelector('input[name="payment"]:checked');
+    if (!paymentMethod) {
+      alert('Please select a payment method');
+      isValid = false;
+    }
+    
+    if (!isValid) {
+      return;
+    }
+    
+    // Show success modal
+    document.getElementById('confirm-mentor').textContent = mentorName;
+    document.getElementById('confirm-date').textContent = dateValue;
+    document.getElementById('confirm-time').textContent = selectedTime;
+    document.getElementById('success-modal').classList.add('show');
+    
+    // Store booking in localStorage
+    const bookings = JSON.parse(localStorage.getItem('eduHubBookings') || '[]');
+    bookings.push({
+      mentor: mentorName,
+      date: dateValue,
+      time: selectedTime,
+      studentName: document.getElementById('student-name').value,
+      studentEmail: document.getElementById('student-email').value,
+      studentPhone: document.getElementById('student-phone').value,
+      amount: 50,
+      bookingDate: new Date().toISOString()
+    });
+    localStorage.setItem('eduHubBookings', JSON.stringify(bookings));
+  });
+  
+  function goToDashboard() {
+    window.location.href = 'dashboard.html';
+  }
+</script>
+</body>
+</html>
