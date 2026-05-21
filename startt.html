@@ -167,6 +167,11 @@ section {
       margin-top: 4px;
       display: none;
     }
+    .hint-text {
+      color: #5d5d5d;
+      font-size: 13px;
+      margin: 6px 0 14px;
+    }
     .login-section input.error,
     .login-section select.error {
       border-color: #e74c3c !important;
@@ -743,339 +748,301 @@ EduHub is a comprehensive online learning platform created especially for Class 
   </section>
 
   <script>
-    document.getElementById('signup-form').addEventListener('submit', function (event) {
-      event.preventDefault();
-      
-      // Clear previous errors
-      clearErrors();
-      
-      // Validate form
-      let isValid = true;
-      
-      // Name validation
-      const nameInput = document.getElementById('name');
-      const nameValue = nameInput.value.trim();
-      if (nameValue === '') {
-        showError(nameInput, 'Please enter your full name');
-        isValid = false;
-      } else if (nameValue.length < 2) {
-        showError(nameInput, 'Name must be at least 2 characters');
-        isValid = false;
-      } else if (!/^[a-zA-Z\s]+$/.test(nameValue)) {
-        showError(nameInput, 'Name should only contain letters and spaces');
-        isValid = false;
-      }
-      
-      // Email validation
-      const emailInput = document.getElementById('email');
-      const emailValue = emailInput.value.trim();
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (emailValue === '') {
-        showError(emailInput, 'Please enter your email address');
-        isValid = false;
-      } else if (!emailRegex.test(emailValue)) {
-        showError(emailInput, 'Please enter a valid email address');
-        isValid = false;
-      }
-      
-      // Class validation
-      const classInput = document.getElementById('class');
-      if (classInput.value === '') {
-        showError(classInput, 'Please select your class');
-        isValid = false;
-      }
-      
-      // Board validation
-      const boardInput = document.getElementById('board');
-      if (boardInput.value === '') {
-        showError(boardInput, 'Please select your board');
-        isValid = false;
-      }
-      
-      // Phone validation
-      const phoneInput = document.getElementById('phone');
-      const phoneValue = phoneInput.value.trim();
-      const phoneRegex = /^[6-9]\d{9}$/;
-      if (phoneValue === '') {
-        showError(phoneInput, 'Please enter your phone number');
-        isValid = false;
-      } else if (!phoneRegex.test(phoneValue)) {
-        showError(phoneInput, 'Please enter a valid 10-digit phone number');
-        isValid = false;
-      }
-      
-      // Password validation
-      const passwordInput = document.getElementById('password');
-      const passwordValue = passwordInput.value;
-      if (passwordValue === '') {
-        showError(passwordInput, 'Please create a password');
-        isValid = false;
-      } else if (passwordValue.length < 6) {
-        showError(passwordInput, 'Password must be at least 6 characters');
-        isValid = false;
-      }
-      
-      // Confirm password validation
-      const confirmPasswordInput = document.getElementById('confirm-password');
-      const confirmPasswordValue = confirmPasswordInput.value;
-      if (confirmPasswordValue === '') {
-        showError(confirmPasswordInput, 'Please confirm your password');
-        isValid = false;
-      } else if (confirmPasswordValue !== passwordValue) {
-        showError(confirmPasswordInput, 'Passwords do not match');
-        isValid = false;
-      }
-      
-      if (!isValid) {
-        return;
-      }
-      
-      // Check if email already exists
-      const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
-      const emailExists = users.some(u => u.email.toLowerCase() === emailValue.toLowerCase());
-      
-      if (emailExists) {
-        showError(emailInput, 'An account with this email already exists. Please login.');
-        return;
-      }
-      
-      const displayName = nameValue || 'Student';
-      
-      // Create user object
-      const newUser = {
-        name: displayName,
-        email: emailValue,
-        password: passwordValue,
-        class: classInput.value,
-        board: boardInput.value,
-        phone: phoneValue,
-        signupDate: new Date().toISOString()
+    document.addEventListener('DOMContentLoaded', function () {
+      const signupForm = document.getElementById('signup-form');
+      const loginForm = document.getElementById('login-form');
+      const showSignupLink = document.getElementById('show-signup');
+      const showLoginLink = document.getElementById('show-login');
+      const formTitle = document.getElementById('form-title');
+
+      const fieldIds = [
+        'name',
+        'email',
+        'class',
+        'board',
+        'phone',
+        'password',
+        'confirm-password',
+        'login-email',
+        'login-password'
+      ];
+
+      const fields = fieldIds.reduce((acc, id) => {
+        acc[id] = document.getElementById(id);
+        return acc;
+      }, {});
+
+      const patterns = {
+        email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+        phone: /^\d{10}$/,
+        password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*[^A-Za-z0-9]).{6,}$/
       };
-      
-      // Add to users array and store
-      users.push(newUser);
-      localStorage.setItem('eduHubUsers', JSON.stringify(users));
-      
-      // Also store current user session
-      localStorage.setItem('eduHubCurrentUser', JSON.stringify({
-        name: displayName,
-        email: emailValue,
-        class: classInput.value,
-        board: boardInput.value,
-        phone: phoneValue
-      }));
-      
-      alert(`Hello ${displayName}! Welcome to EduHub. Your account has been created successfully!`);
-      
-      // Redirect to dashboard
-      window.location.href = 'dashboard.html';
-    });
-    
-    // Login form handling
-    document.getElementById('login-form').addEventListener('submit', function(event) {
-      event.preventDefault();
-      
-      // Clear previous errors
-      clearErrors();
-      
-      // Get form values
-      const loginEmailInput = document.getElementById('login-email');
-      const loginPasswordInput = document.getElementById('login-password');
-      const emailValue = loginEmailInput.value.trim();
-      const passwordValue = loginPasswordInput.value;
-      
-      let isValid = true;
-      
-      // Email validation
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (emailValue === '') {
-        showError(loginEmailInput, 'Please enter your email address');
-        isValid = false;
-      } else if (!emailRegex.test(emailValue)) {
-        showError(loginEmailInput, 'Please enter a valid email address');
-        isValid = false;
-      }
-      
-      // Password validation
-      if (passwordValue === '') {
-        showError(loginPasswordInput, 'Please enter your password');
-        isValid = false;
-      }
-      
-      if (!isValid) {
-        return;
-      }
-      
-      // Get stored users from localStorage
-      const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
-      
-      // Find user with matching email
-      const user = users.find(u => u.email.toLowerCase() === emailValue.toLowerCase());
-      
-      if (!user) {
-        showError(loginEmailInput, 'No account found with this email. Please sign up first.');
-        return;
-      }
-      
-      // Verify password
-      if (user.password !== passwordValue) {
-        showError(loginPasswordInput, 'Incorrect password. Please try again.');
-        return;
-      }
-      
-      // Login successful - store current user session
-      localStorage.setItem('eduHubCurrentUser', JSON.stringify({
-        name: user.name,
-        email: user.email,
-        class: user.class,
-        board: user.board,
-        phone: user.phone
-      }));
-      
-      alert(`Welcome back ${user.name}! Redirecting to your dashboard...`);
-      
-      // Redirect to dashboard
-      window.location.href = 'dashboard.html';
-    });
-    
-    // Toggle between login and signup forms
-    document.getElementById('show-signup').addEventListener('click', function(e) {
-      e.preventDefault();
-      document.getElementById('signup-form').style.display = 'block';
-      document.getElementById('login-form').style.display = 'none';
-      document.getElementById('form-title').textContent = '🔐 Join EduHub';
-    });
-    
-    document.getElementById('show-login').addEventListener('click', function(e) {
-      e.preventDefault();
-      document.getElementById('signup-form').style.display = 'none';
-      document.getElementById('login-form').style.display = 'block';
-      document.getElementById('form-title').textContent = '🔑 EduHub Login';
-    });
-    
-    // Real-time validation on input blur
-    function setupRealTimeValidation() {
-      const fields = ['name', 'email', 'class', 'board', 'phone'];
-      
-      fields.forEach(fieldId => {
-        const input = document.getElementById(fieldId);
-        input.addEventListener('blur', function() {
-          validateField(this);
+
+      addHint(fields.phone, 'Phone number must be exactly 10 digits.');
+      addHint(fields.password, 'Password must be at least 6 characters and include uppercase, lowercase, and a special character.');
+
+      signupForm.addEventListener('submit', handleSignup);
+      loginForm.addEventListener('submit', handleLogin);
+      showSignupLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        showSignup();
+      });
+      showLoginLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        showLogin();
+      });
+
+      const signupFieldIds = ['name', 'email', 'class', 'board', 'phone', 'password', 'confirm-password'];
+      signupFieldIds.forEach(function (fieldId) {
+        const input = fields[fieldId];
+        if (!input) return;
+        input.addEventListener('blur', function () {
+          validateField(input);
         });
-        input.addEventListener('input', function() {
-          // Remove error state when user starts typing
-          if (this.classList.contains('error')) {
-            clearFieldError(this);
+        input.addEventListener('input', function () {
+          if (input.classList.contains('error')) {
+            clearFieldError(input);
           }
         });
       });
-    }
-    
-    function validateField(input) {
-      const fieldId = input.id;
-      const value = input.value.trim();
-      let isValid = true;
-      let errorMessage = '';
-      
-      switch(fieldId) {
-        case 'name':
-          if (value === '') {
-            errorMessage = 'Please enter your full name';
-            isValid = false;
-          } else if (value.length < 2) {
-            errorMessage = 'Name must be at least 2 characters';
-            isValid = false;
-          } else if (!/^[a-zA-Z\s]+$/.test(value)) {
-            errorMessage = 'Name should only contain letters and spaces';
-            isValid = false;
-          }
-          break;
-        case 'email':
-          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-          if (value === '') {
-            errorMessage = 'Please enter your email address';
-            isValid = false;
-          } else if (!emailRegex.test(value)) {
-            errorMessage = 'Please enter a valid email address';
-            isValid = false;
-          }
-          break;
-        case 'class':
-          if (value === '') {
-            errorMessage = 'Please select your class';
-            isValid = false;
-          }
-          break;
-        case 'board':
-          if (value === '') {
-            errorMessage = 'Please select your board';
-            isValid = false;
-          }
-          break;
-        case 'phone':
-          const phoneRegex = /^[6-9]\d{9}$/;
-          if (value === '') {
-            errorMessage = 'Please enter your phone number';
-            isValid = false;
-          } else if (!phoneRegex.test(value)) {
-            errorMessage = 'Please enter a valid 10-digit phone number';
-            isValid = false;
-          }
-          break;
+
+      function handleSignup(event) {
+        event.preventDefault();
+        clearErrors(signupForm);
+
+        const signupValid = signupFieldIds.reduce(function (valid, fieldId) {
+          return validateField(fields[fieldId]) && valid;
+        }, true);
+
+        if (!signupValid) {
+          return;
+        }
+
+        const nameValue = fields.name.value.trim();
+        const emailValue = fields.email.value.trim();
+        const passwordValue = fields.password.value;
+        const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
+        const emailExists = users.some(function (user) {
+          return user.email.toLowerCase() === emailValue.toLowerCase();
+        });
+
+        if (emailExists) {
+          showError(fields.email, 'An account with this email already exists. Please login.');
+          return;
+        }
+
+        const newUser = {
+          name: nameValue || 'Student',
+          email: emailValue,
+          password: passwordValue,
+          class: fields.class.value,
+          board: fields.board.value,
+          phone: fields.phone.value.trim(),
+          signupDate: new Date().toISOString()
+        };
+
+        users.push(newUser);
+        localStorage.setItem('eduHubUsers', JSON.stringify(users));
+        localStorage.setItem('eduHubCurrentUser', JSON.stringify({
+          name: newUser.name,
+          email: newUser.email,
+          class: newUser.class,
+          board: newUser.board,
+          phone: newUser.phone
+        }));
+
+        alert('Hello ' + newUser.name + '! Welcome to EduHub. Your account has been created successfully!');
+        window.location.href = 'dashboard.html';
       }
-      
-      if (isValid) {
-        input.classList.remove('error');
-        input.classList.add('valid');
-        removeErrorMessage(input);
-      } else {
-        showError(input, errorMessage);
+
+      function handleLogin(event) {
+        event.preventDefault();
+        clearErrors(loginForm);
+
+        const emailValue = fields['login-email'].value.trim();
+        const passwordValue = fields['login-password'].value;
+        let isValid = true;
+
+        if (emailValue === '') {
+          showError(fields['login-email'], 'Please enter your email address');
+          isValid = false;
+        } else if (!patterns.email.test(emailValue)) {
+          showError(fields['login-email'], 'Please enter a valid email address');
+          isValid = false;
+        }
+
+        if (passwordValue === '') {
+          showError(fields['login-password'], 'Please enter your password');
+          isValid = false;
+        }
+
+        if (!isValid) {
+          return;
+        }
+
+        const users = JSON.parse(localStorage.getItem('eduHubUsers') || '[]');
+        const user = users.find(function (userRecord) {
+          return userRecord.email.toLowerCase() === emailValue.toLowerCase();
+        });
+
+        if (!user) {
+          showError(fields['login-email'], 'No account found with this email. Please sign up first.');
+          return;
+        }
+
+        if (user.password !== passwordValue) {
+          showError(fields['login-password'], 'Incorrect password. Please try again.');
+          return;
+        }
+
+        localStorage.setItem('eduHubCurrentUser', JSON.stringify({
+          name: user.name,
+          email: user.email,
+          class: user.class,
+          board: user.board,
+          phone: user.phone
+        }));
+
+        alert('Welcome back ' + user.name + '! Redirecting to your dashboard...');
+        window.location.href = 'dashboard.html';
       }
-      
-      return isValid;
-    }
-    
-    function showError(input, message) {
-      input.classList.add('error');
-      input.classList.remove('valid');
-      
-      // Remove existing error message
-      let errorDiv = input.nextElementSibling;
-      if (!errorDiv || !errorDiv.classList.contains('error-message')) {
-        errorDiv = document.createElement('div');
-        errorDiv.className = 'error-message';
-        input.parentNode.insertBefore(errorDiv, input.nextSibling);
+
+      function showSignup() {
+        signupForm.style.display = 'block';
+        loginForm.style.display = 'none';
+        formTitle.textContent = '🔐 Join EduHub';
       }
-      errorDiv.textContent = message;
-      errorDiv.style.display = 'block';
-    }
-    
-    function clearFieldError(input) {
-      input.classList.remove('error');
-      const errorDiv = input.nextElementSibling;
-      if (errorDiv && errorDiv.classList.contains('error-message')) {
-        errorDiv.style.display = 'none';
+
+      function showLogin() {
+        signupForm.style.display = 'none';
+        loginForm.style.display = 'block';
+        formTitle.textContent = '🔑 EduHub Login';
       }
-    }
-    
-    function removeErrorMessage(input) {
-      const errorDiv = input.nextElementSibling;
-      if (errorDiv && errorDiv.classList.contains('error-message')) {
-        errorDiv.style.display = 'none';
+
+      function validateField(input) {
+        const value = input.value.trim();
+        let isValid = true;
+        let message = '';
+
+        switch (input.id) {
+          case 'name':
+            if (value === '') {
+              message = 'Please enter your full name';
+              isValid = false;
+            } else if (value.length < 2) {
+              message = 'Name must be at least 2 characters';
+              isValid = false;
+            } else if (!/^[a-zA-Z\s]+$/.test(value)) {
+              message = 'Name should only contain letters and spaces';
+              isValid = false;
+            }
+            break;
+          case 'email':
+            if (value === '') {
+              message = 'Please enter your email address';
+              isValid = false;
+            } else if (!patterns.email.test(value)) {
+              message = 'Please enter a valid email address';
+              isValid = false;
+            }
+            break;
+          case 'class':
+            if (value === '') {
+              message = 'Please select your class';
+              isValid = false;
+            }
+            break;
+          case 'board':
+            if (value === '') {
+              message = 'Please select your board';
+              isValid = false;
+            }
+            break;
+          case 'phone':
+            if (value === '') {
+              message = 'Please enter your phone number';
+              isValid = false;
+            } else if (!patterns.phone.test(value)) {
+              message = 'Please enter a valid 10-digit phone number';
+              isValid = false;
+            }
+            break;
+          case 'password':
+            if (value === '') {
+              message = 'Please create a password';
+              isValid = false;
+            } else if (!patterns.password.test(value)) {
+              message = 'Password must be 6+ chars and include uppercase, lowercase, and a special character';
+              isValid = false;
+            }
+            break;
+          case 'confirm-password':
+            const passwordValue = fields.password.value;
+            if (value === '') {
+              message = 'Please confirm your password';
+              isValid = false;
+            } else if (value !== passwordValue) {
+              message = 'Passwords do not match';
+              isValid = false;
+            }
+            break;
+        }
+
+        if (isValid) {
+          clearFieldError(input);
+          input.classList.add('valid');
+          input.classList.remove('error');
+        } else {
+          showError(input, message);
+        }
+
+        return isValid;
       }
-    }
-    
-    function clearErrors() {
-      const inputs = document.querySelectorAll('.login-section input, .login-section select');
-      inputs.forEach(input => {
-        input.classList.remove('error');
+
+      function addHint(input, text) {
+        if (!input) return;
+        const hint = document.createElement('div');
+        hint.className = 'hint-text';
+        hint.textContent = text;
+        if (input.nextElementSibling && input.nextElementSibling.classList.contains('hint-text')) {
+          input.parentNode.removeChild(input.nextElementSibling);
+        }
+        input.parentNode.insertBefore(hint, input.nextSibling);
+      }
+
+      function showError(input, message) {
+        input.classList.add('error');
         input.classList.remove('valid');
-        removeErrorMessage(input);
-      });
-    }
-    
-    // Initialize real-time validation
-    setupRealTimeValidation();
+        let errorDiv = input.nextElementSibling;
+        if (!errorDiv || !errorDiv.classList.contains('error-message')) {
+          errorDiv = document.createElement('div');
+          errorDiv.className = 'error-message';
+          input.parentNode.insertBefore(errorDiv, input.nextSibling);
+        }
+        errorDiv.textContent = message;
+        errorDiv.style.display = 'block';
+      }
+
+      function clearFieldError(input) {
+        input.classList.remove('error');
+        const errorDiv = input.nextElementSibling;
+        if (errorDiv && errorDiv.classList.contains('error-message')) {
+          errorDiv.style.display = 'none';
+        }
+      }
+
+      function clearErrors(form) {
+        const inputs = form.querySelectorAll('input, select');
+        inputs.forEach(function (input) {
+          input.classList.remove('error');
+          input.classList.remove('valid');
+          const errorDiv = input.nextElementSibling;
+          if (errorDiv && errorDiv.classList.contains('error-message')) {
+            errorDiv.style.display = 'none';
+          }
+        });
+      }
+    });
   </script>
 
   </body>
